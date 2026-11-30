@@ -1,18 +1,24 @@
 name: National dealership candidate acquisition
 on:
   workflow_dispatch:
+    inputs:
+      rights_approved:
+        description: 'Source reuse and attribution reviewed and approved'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
       - 'src/national_seed.py'
       - 'src/national_compare.py'
+      - 'src/promote_candidates.py'
       - '.github/workflows/national-seed.yml'
   schedule:
     - cron: '17 9 1 * *'
 permissions:
-  contents: read
+  contents: write
 concurrency:
-  group: national-dealership-seed
+  group: autopilot-dealer-inventory-discovery
   cancel-in-progress: false
 jobs:
   seed:
@@ -26,6 +32,23 @@ jobs:
       - run: pip install 'duckdb>=1.2,<2'
       - run: python src/national_seed.py
       - run: python src/national_compare.py
+      - name: Prepare append-only research queue
+        env:
+          APPROVED: ${{ inputs.rights_approved || false }}
+        run: |
+          set -euo pipefail
+          if [[ "$APPROVED" == "true" ]]; then
+            python src/promote_candidates.py --limit 1000 --rights-approved
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add data/
+            if ! git diff --cached --quiet; then
+              git commit -m "Append approved dealership research candidates"
+              git push
+            fi
+          else
+            python src/promote_candidates.py --limit 1000
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: overture-us-candidates

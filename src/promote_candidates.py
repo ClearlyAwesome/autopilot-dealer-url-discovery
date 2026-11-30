@@ -12,7 +12,8 @@ def norm(value):
 
 def host(value):
     try:
-        u=urlsplit(value or '')
+        value=(value or '').strip()
+        u=urlsplit(value if '://' in value else 'https://'+value)
         if u.scheme not in ('http','https') or u.username or u.password or u.port not in (None,80,443):
             return ''
         h=(u.hostname or '').lower().removeprefix('www.')
@@ -42,13 +43,18 @@ def main():
     names={norm(r.get('Dealership')) for r in existing}-{''}
     candidates=read('expansion/review-queue.csv')
     selected=[]
+    next_id=max(nums)+1
     for r in candidates:
         if len(selected)>=max(0,min(args.limit,5000)): break
         h=host(r.get('Website')); n=norm(r.get('Dealership')); sid=r.get('Source ID')
         if r.get('Status')!='candidate_with_website' or not h or not n or not sid or sid in ids or h in hosts or n in names: continue
-        if not r.get('Address') or not r.get('City') or not r.get('State') or not r.get('Source Provenance'): continue
+        if not r.get('City') or not r.get('State') or not r.get('Source Provenance'): continue
+        provenance=r['Source Provenance'].lower()
+        if 'foursquare' in provenance: continue
+        if not ('cdla-permissive-2.0' in provenance or 'cc0-1.0' in provenance): continue
+        r['Website']='https://'+h
         ids.add(sid); hosts.add(h); names.add(n)
-        selected.append(dict(r,**{'Sheet Row':str(max(nums)+len(selected)+1),'Status':'unverified_research_candidate','Verification':'unverified_research_candidate'}))
+        selected.append(dict(r,**{'Sheet Row':str(next_id+len(selected)),'Status':'unverified_research_candidate','Verification':'unverified_research_candidate'}))
     report={'existing':len(existing),'eligible_selected':len(selected),'rights_approved':args.rights_approved,'added':0}
     if args.rights_approved and selected:
         dest=Path('data')/('dealers-expansion-'+selected[0]['Sheet Row']+'.csv')

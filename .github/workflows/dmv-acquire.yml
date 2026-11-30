@@ -1,0 +1,31 @@
+name: State dealer licensing acquisition
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/dmv_acquire.py'
+      - '.github/workflows/dmv-acquire.yml'
+  schedule:
+    - cron: '41 10 * * 1'
+permissions:
+  contents: read
+concurrency:
+  group: dmv-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python src/dmv_acquire.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: state-licensing-source-snapshots
+          path: dmv-staging/
+          retention-days: 90

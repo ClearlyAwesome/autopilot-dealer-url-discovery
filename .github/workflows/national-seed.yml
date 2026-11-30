@@ -1,0 +1,26 @@
+name: National dealership candidate acquisition
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 1 * *'
+permissions:
+  contents: read
+concurrency:
+  group: national-dealership-seed
+  cancel-in-progress: false
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'duckdb>=1.2,<2'
+      - run: python src/national_seed.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: overture-us-candidates
+          path: expansion/
+          retention-days: 90

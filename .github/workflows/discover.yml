@@ -2,7 +2,7 @@ name: Auto Pilot inventory URL discovery
 
 on:
   schedule:
-    - cron: '23,53 * * * *'
+    - cron: '8,23,38,53 * * * *'
   workflow_dispatch:
     inputs:
       batch_size:

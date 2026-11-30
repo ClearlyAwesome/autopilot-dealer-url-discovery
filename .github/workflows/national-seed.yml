@@ -1,6 +1,12 @@
 name: National dealership candidate acquisition
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/national_seed.py'
+      - 'src/national_compare.py'
+      - '.github/workflows/national-seed.yml'
   schedule:
     - cron: '17 9 1 * *'
 permissions:
@@ -19,6 +25,7 @@ jobs:
           python-version: '3.12'
       - run: pip install 'duckdb>=1.2,<2'
       - run: python src/national_seed.py
+      - run: python src/national_compare.py
       - uses: actions/upload-artifact@v4
         with:
           name: overture-us-candidates

@@ -27,6 +27,7 @@ def main():
     hosts = {host(r.get('Website')) for r in existing} - {''}
     names = {norm(r.get('Dealership')) for r in existing} - {''}
     ids = set()
+    location_keys = set()
     counts = Counter()
     states = Counter()
     base = Path('expansion')
@@ -45,10 +46,19 @@ def main():
             if not n:
                 counts['missing_name'] += 1
                 continue
+            state = (r.get('state') or '').upper().removeprefix('US-')
+            zip_code = (r.get('zip') or '').strip()[:5]
+            street = norm(r.get('street'))
+            key = (n, street, norm(r.get('city')), state, zip_code)
+            if street and state and (zip_code or key[2]):
+                if key in location_keys:
+                    counts['duplicate_candidate_location'] += 1
+                    continue
+                location_keys.add(key)
             status = 'possible_existing_match' if h in hosts or n in names else 'candidate_with_website' if h else 'candidate_needs_website'
             counts[status] += 1
-            states[r.get('state') or 'unknown'] += 1
-            w.writerow({'Source ID':'overture:'+sid,'Dealership':r.get('name'),'Website':r.get('website'),'Address':r.get('street'),'City':r.get('city'),'State':r.get('state'),'ZIP':r.get('zip'),'Country':r.get('country'),'Phone':r.get('phone'),'Email':r.get('email'),'Email Evidence':'Overture source; unverified' if r.get('email') else '', 'Verification':'candidate_unverified','Status':status,'Source Release':r.get('release'),'Source Provenance':r.get('provenance')})
+            states[state or 'unknown'] += 1
+            w.writerow({'Source ID':'overture:'+sid,'Dealership':r.get('name'),'Website':r.get('website'),'Address':r.get('street'),'City':r.get('city'),'State':state,'ZIP':zip_code,'Country':r.get('country'),'Phone':r.get('phone'),'Email':r.get('email'),'Email Evidence':'Overture source; unverified' if r.get('email') else '', 'Verification':'candidate_unverified','Status':status,'Source Release':r.get('release'),'Source Provenance':r.get('provenance')})
     p=base/'progress.json'
     report=json.loads(p.read_text())
     report.update(existing_records=len(existing),review_counts=dict(counts),state_counts=dict(states),production_queue_changed=False)

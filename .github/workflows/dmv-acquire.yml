@@ -7,7 +7,7 @@ on:
       - 'src/dmv_acquire.py'
       - '.github/workflows/dmv-acquire.yml'
   schedule:
-    - cron: '41 10 * * 1'
+    - cron: '41 */6 * * *'
 permissions:
   contents: read
 concurrency:

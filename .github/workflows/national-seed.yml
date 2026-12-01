@@ -40,7 +40,7 @@ jobs:
         run: |
           set -euo pipefail
           if [[ "$APPROVED" == "true" ]]; then
-            python src/promote_candidates.py --limit 5000 --rights-approved
+            python src/promote_candidates.py --limit 30000 --rights-approved
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git add data/

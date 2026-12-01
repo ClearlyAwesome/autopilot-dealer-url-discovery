@@ -26,6 +26,8 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -44,12 +46,14 @@ jobs:
             git add data/
             if ! git diff --cached --quiet; then
               git commit -m "Append approved dealership research candidates"
+              git pull --rebase origin main
               git push
             fi
           else
             python src/promote_candidates.py --limit 1000
           fi
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: overture-us-candidates
           path: expansion/

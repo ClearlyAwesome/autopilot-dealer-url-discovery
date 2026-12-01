@@ -81,7 +81,7 @@ def main():
     todo = [(number, row) for number, row in rows
             if eligible(number, row, history, now, lease_checked=number in lease_checked)]
     # Prioritize first-time coverage before retries; never waste the primary queue on repeat failures.
-    todo.sort(key=lambda item: (item[0] in history, item[0]))
+    todo.sort(key=lambda item: (item[0] in history, not bool(item[1].get("New Inventory URL") or item[1].get("Used Inventory URL")), len(history.get(item[0], [])), item[0]))
     selected = todo[:min(250, max(1, args.batch_size))]
     checked = []
     with ThreadPoolExecutor(max_workers=min(10, max(1, args.workers))) as pool:
@@ -91,18 +91,21 @@ def main():
             checked.append(result)
             print(f"Row {result.number}: {result.status}", flush=True)
     contact_fields = ["Sheet Row", "Source ID", "Dealership", "Website", "Email", "Role", "Email Source URL", "Email Evidence", "Contact Form URL", "Checked At UTC", "Verification"]
-    contacts = {int(x["Sheet Row"]): x for x in read_csv("results/contacts.csv") if x.get("Sheet Row", "").isdigit()}
+    contact_rows = read_csv("results/contacts.csv")
+    contacts = {int(x["Sheet Row"]): x for x in contact_rows if x.get("Sheet Row", "").isdigit()}
+    if len(contacts) != len(contact_rows) or len(by_row) != len(found):
+        raise RuntimeError("Existing duplicate or malformed records; refusing to rewrite")
     for result in checked:
         if result.contact_email or result.contact_form:
             old = contacts.get(result.number, {})
             contacts[result.number] = {
                 "Sheet Row": str(result.number), "Source ID": result.row.get("Source ID", ""),
                 "Dealership": result.row.get("Dealership", ""), "Website": result.row.get("Website", ""),
-                "Email": result.contact_email or old.get("Email", ""),
+                "Email": old.get("Email") or result.contact_email,
                 "Role": result.contact_role or old.get("Role", ""),
                 "Email Source URL": result.contact_source or old.get("Email Source URL", ""),
                 "Email Evidence": "public website; mailbox not verified" if result.contact_email else old.get("Email Evidence", ""),
-                "Contact Form URL": result.contact_form or old.get("Contact Form URL", ""),
+                "Contact Form URL": old.get("Contact Form URL") or result.contact_form,
                 "Checked At UTC": result.checked,
                 "Verification": "published_only_not_deliverability_verified" if result.contact_email else "form_url_only"
             }
@@ -131,6 +134,8 @@ def main():
                 "Lease Checked At UTC": result.checked
             }
     audit.extend(dict(zip(FIELDS, result.audit())) for result in sorted(checked, key=lambda x: x.number))
+    if not {x["Sheet Row"] for x in found}.issubset({str(k) for k in by_row}):
+        raise RuntimeError("Discovery record preservation check failed")
     write_csv("results/audit.csv", FIELDS, audit)
     write_csv("results/discoveries.csv", RESULT_FIELDS, sorted(by_row.values(), key=lambda x: int(x["Sheet Row"])))
 

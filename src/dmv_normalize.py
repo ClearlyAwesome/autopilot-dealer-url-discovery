@@ -1,0 +1,43 @@
+"""Preserve every licensing row; stage retail candidates for source review."""
+import csv, json, re, glob
+from pathlib import Path
+from collections import Counter, defaultdict
+
+def norm(s):
+    return re.sub(r'[^a-z0-9]', '', str(s or '').lower())
+
+def pick(row, *names):
+    return next((row[norm(n)] for n in names if row.get(norm(n))), '')
+
+def main():
+    out=Path('dmv-staging')
+    index=defaultdict(list)
+    for p in glob.glob('data/dealers-*.csv'):
+        with open(p,encoding='utf-8-sig',newline='') as f:
+            for r in csv.DictReader(f):
+                index[(norm(r.get('Dealership')),norm(r.get('City')),norm(r.get('State')))].append(r)
+    counts=Counter()
+    fields=['state','name','city','zip','address','license_type','license_status','classification','matched_row','website','source_file','source_row','raw_json']
+    with (out/'classified.csv').open('w',encoding='utf-8',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=fields); w.writeheader()
+        for p in sorted(out.glob('??.csv')):
+            with p.open(encoding='utf-8-sig',newline='') as source:
+                for i,raw in enumerate(csv.DictReader(source),2):
+                    r={norm(k):v for k,v in raw.items() if k}
+                    name=pick(r,'business name','facility name','licensee name','name','dba','doing business as','businessname')
+                    city=pick(r,'city','business city','facility city')
+                    typ=pick(r,'license type','facility type','business type','license category','type','facility type description')
+                    status=pick(r,'license status','status')
+                    t=typ.lower()
+                    classification='review_required'
+                    if re.search(r'inactive|expired|revoked|suspended|closed',status.lower()): classification='inactive'
+                    elif re.search(r'wholesale|repair|inspection|salvage|dismantl|motorcycle',t): classification='other_automotive'
+                    elif re.search(r'dealer|dealership',t): classification='retail_candidate_review'
+                    matches=index.get((norm(name),norm(city),norm(p.stem)),[]) if name and city else []
+                    match=matches[0] if len(matches)==1 else {}
+                    counts[classification]+=1
+                    counts['matched_existing']+=bool(match)
+                    w.writerow(dict(state=p.stem,name=name,city=city,zip=pick(r,'zip','zip code','postal code'),address=pick(r,'address','street address','business address','facility address'),license_type=typ,license_status=status,classification=classification,matched_row=match.get('Sheet Row',''),website=match.get('Website','') or pick(r,'website','web site','url'),source_file=p.name,source_row=i,raw_json=json.dumps(raw,ensure_ascii=False)))
+    (out/'classification-progress.json').write_text(json.dumps(dict(counts),indent=2))
+    print(json.dumps(dict(counts)))
+if __name__=='__main__': main()

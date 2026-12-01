@@ -61,6 +61,7 @@ jobs:
             git add results/
             if ! git diff --cached --quiet; then
               git commit -m "Update dealership inventory URL discoveries (batch $i)"
+              git pull --rebase origin main
               git push
             fi
             if python -c 'import json,sys; sys.exit(0 if json.load(open("results/progress.json"))["remaining_to_research"] == 0 else 1)'; then

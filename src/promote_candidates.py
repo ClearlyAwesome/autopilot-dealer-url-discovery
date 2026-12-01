@@ -45,7 +45,7 @@ def main():
     selected=[]
     next_id=max(nums)+1
     for r in candidates:
-        if len(selected)>=max(0,min(args.limit,5000)): break
+        if len(selected)>=max(0,min(args.limit,30000)): break
         h=host(r.get('Website')); n=norm(r.get('Dealership')); sid=r.get('Source ID')
         if r.get('Status')!='candidate_with_website' or not h or not n or not sid or sid in ids or h in hosts or n in names: continue
         if not r.get('City') or not r.get('State') or not r.get('Source Provenance'): continue

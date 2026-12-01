@@ -18,7 +18,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: autopilot-dealer-inventory-discovery
+  group: autopilot-national-acquisition
   cancel-in-progress: false
 jobs:
   seed:
@@ -42,8 +42,13 @@ jobs:
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git add data/
+            mkdir -p results/acquisition
+            cp expansion/progress.json results/acquisition/overture-progress.json
+            cp expansion/promotion.json results/acquisition/overture-promotion.json
+            git add results/acquisition/
             if ! git diff --cached --quiet; then
               git commit -m "Append approved dealership research candidates"
+              git pull --rebase origin main
               git push
             fi
           else

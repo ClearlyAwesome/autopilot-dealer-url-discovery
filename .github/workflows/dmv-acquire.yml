@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'src/dmv_acquire.py'
+      - 'src/dmv_normalize.py'
       - '.github/workflows/dmv-acquire.yml'
   schedule:
     - cron: '41 */6 * * *'
@@ -23,6 +24,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python src/dmv_acquire.py
+      - run: python src/dmv_normalize.py
+        if: always()
       - uses: actions/upload-artifact@v4
         if: always()
         with:

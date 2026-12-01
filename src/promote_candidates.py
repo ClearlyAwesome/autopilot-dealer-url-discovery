@@ -17,7 +17,7 @@ def host(value):
         if u.scheme not in ('http','https') or u.username or u.password or u.port not in (None,80,443):
             return ''
         h=(u.hostname or '').lower().removeprefix('www.')
-        if not re.fullmatch(r'[a-z0-9.-]+\\.[a-z]{2,63}',h) or h.endswith(('.local','.internal')):
+        if not re.fullmatch(r'[a-z0-9.-]+\.[a-z]{2,63}',h) or h.endswith(('.local','.internal')):
             return ''
         if h in {'facebook.com','instagram.com','yelp.com','google.com','linkedin.com','cars.com','autotrader.com'}:
             return ''

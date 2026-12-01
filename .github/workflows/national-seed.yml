@@ -14,7 +14,7 @@ on:
       - 'src/promote_candidates.py'
       - '.github/workflows/national-seed.yml'
   schedule:
-    - cron: '17 */4 * * *'
+    - cron: '17,47 * * * *'
 permissions:
   contents: write
 concurrency:

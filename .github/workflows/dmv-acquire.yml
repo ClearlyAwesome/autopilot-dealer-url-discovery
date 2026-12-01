@@ -8,7 +8,7 @@ on:
       - 'src/dmv_normalize.py'
       - '.github/workflows/dmv-acquire.yml'
   schedule:
-    - cron: '41 */6 * * *'
+    - cron: '11,41 * * * *'
 permissions:
   contents: read
 concurrency:

@@ -165,7 +165,7 @@ def robots_allowed(url):
             else:
                 cached = True
         except requests.RequestException as exc:
-            raise FetchError("robots_unavailable: " + str(exc)[:100]) from exc
+            raise FetchError("robots_unavailable: " + type(exc).__name__ + ": " + str(exc)[:100]) from exc
         with LOCK:
             ROBOTS[root] = cached
     return cached if isinstance(cached, bool) else cached.can_fetch(UA, url)
@@ -343,6 +343,22 @@ def public_contacts(html, base):
     return emails, form, pages[:3]
 
 
+def platform_candidates(html, base):
+    """Suggest bounded platform-specific paths; normal fetch and validation still apply."""
+    signatures = [
+        (("dealer.com", "ddc.com"), ("/new-inventory/index.htm", "/used-inventory/index.htm")),
+        (("dealerinspire",), ("/new-vehicles/", "/used-vehicles/")),
+        (("dealeron",), ("/searchnew.aspx", "/searchused.aspx")),
+        (("dealereprocess",), ("/search/new/", "/search/used/")),
+        (("dealerfire",), ("/new-vehicles", "/used-vehicles")),
+    ]
+    lower = html.lower()
+    for markers, paths in signatures:
+        if any(marker in lower for marker in markers):
+            return [(urllib.parse.urljoin(base, path), "", "platform candidate") for path in paths]
+    return []
+
+
 def inspect(number, row):
     out = Result(number, row, now_utc().isoformat(timespec="seconds"))
     home = url_clean(row.get("Website", ""))
@@ -371,6 +387,7 @@ def inspect(number, row):
             out.contact_role = "sales_candidate" if re.search(r"sales|internet|bdc|leads|manager", out.contact_email, re.I) else "general"
             out.contact_source = out.contact_source or actual
         found = links(html, actual)
+        found.extend(platform_candidates(html, actual))
         if any(not row.get(column) and not any(score(u, label, kind) for u, label, _ in found)
                for column, kind in (("New Inventory URL", "new"), ("Used Inventory URL", "used"),
                                     ("Lease Specials URL", "lease"))):
@@ -475,7 +492,7 @@ def eligible(number, row, history, now, lease_checked=False):
     if status in RETRYABLE:
         # Longer cooldown for access denials; avoid hammering restricted websites.
         cooldown = 168 if status == "homepage_blocked" else 72 if "rate_limited" in status else 48
-        return hours >= cooldown and len(past) < 4
+        return hours >= cooldown * (2 ** max(0, len(past) - 1)) and len(past) < 4
     if status in ("found_new_only", "found_used_only"):
         return hours >= 168 and len(past) < 2
     if status == "no_matching_links":

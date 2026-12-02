@@ -9,7 +9,10 @@ import os
 from pathlib import Path
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from discover import inspect, eligible, now_utc
+from discover import inspect, eligible, now_utc, Result
+from dataclasses import asdict
+from urllib.parse import urlsplit
+import hashlib
 
 FIELDS = ["Sheet Row", "Source ID", "Dealership", "Website", "Checked At UTC", "Status",
           "New Inventory URL", "Used Inventory URL", "New Evidence", "Used Evidence",
@@ -40,7 +43,14 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--batch-size", type=int, default=100)
     p.add_argument("--workers", type=int, default=10)
+    p.add_argument('--partition', type=int, default=0)
+    p.add_argument('--partitions', type=int, default=1)
+    p.add_argument('--research-output')
     args = p.parse_args()
+    if not 0 <= args.partition < args.partitions <= 3:
+        p.error('Invalid partition configuration')
+    if args.partitions > 1 and not args.research_output:
+        p.error('Partitioned research must use artifact-only output')
     sources = sorted(glob.glob("data/dealers-*.csv"))
     if not sources:
         raise RuntimeError("No data/dealers-*.csv source files found")
@@ -82,6 +92,12 @@ def main():
             if eligible(number, row, history, now, lease_checked=number in lease_checked)]
     # Prioritize first-time coverage before retries; never waste the primary queue on repeat failures.
     todo.sort(key=lambda item: (item[0] in history, item[0]))
+    if args.partitions > 1:
+        def partition(item):
+            host = urlsplit(item[1].get('Website', '') or '').hostname or ''
+            host = host.lower().removeprefix('www.')
+            return int(hashlib.sha256(host.encode()).hexdigest(), 16) % args.partitions
+        todo = [item for item in todo if partition(item) == args.partition]
     selected = todo[:min(500, max(1, args.batch_size))]
     checked = []
     with ThreadPoolExecutor(max_workers=min(20, max(1, args.workers))) as pool:
@@ -90,6 +106,12 @@ def main():
             result = future.result()
             checked.append(result)
             print(f"Row {result.number}: {result.status}", flush=True)
+    if args.research_output:
+        output = Path(args.research_output)
+        output.parent.mkdir(parents=True, exist_ok=True)
+        with output.open("x", encoding="utf-8") as f:
+            json.dump([asdict(result) for result in checked], f)
+        return
     contact_fields = ["Sheet Row", "Source ID", "Dealership", "Website", "Email", "Role", "Email Source URL", "Email Evidence", "Contact Form URL", "Checked At UTC", "Verification"]
     contact_rows = read_csv("results/contacts.csv")
     contacts = {int(x["Sheet Row"]): x for x in contact_rows if x.get("Sheet Row", "").isdigit()}

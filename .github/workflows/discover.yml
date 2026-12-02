@@ -59,12 +59,14 @@ jobs:
           started=$SECONDS
           for ((i=1; i<=BATCH_COUNT; i++)); do
             remaining=$((2700 - (SECONDS - started)))
-            if (( remaining < 300 )); then
+            minimum=$(( BATCH_SIZE * 3 / 10 + 120 ))
+            if (( minimum < 300 )); then minimum=300; fi
+            if (( remaining < minimum )); then
               echo 'Stopping before job timeout; completed batches already saved.'
               break
             fi
             echo "Batch $i of $BATCH_COUNT"
-            timeout --kill-after=15s "${remaining}s" python src/repo_worker.py --batch-size "$BATCH_SIZE" --workers 20
+            timeout --kill-after=15s "$((remaining - 60))s" python src/repo_worker.py --batch-size "$BATCH_SIZE" --workers 20
             python src/integrity_check.py
             python src/preservation_check.py
             git add results/

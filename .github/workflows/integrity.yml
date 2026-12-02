@@ -1,0 +1,34 @@
+name: Production data integrity
+on:
+  schedule:
+    - cron: '5,35 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/integrity_check.py'
+      - '.github/workflows/integrity.yml'
+permissions:
+  contents: read
+concurrency:
+  group: production-integrity-readonly
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit production records
+        run: |
+          set -o pipefail
+          python src/integrity_check.py | tee integrity-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: integrity-report-${{ github.run_id }}
+          path: integrity-report.json
+          retention-days: 90

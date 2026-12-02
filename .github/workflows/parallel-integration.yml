@@ -13,7 +13,18 @@ concurrency:
   group: autopilot-dealer-inventory-discovery
   cancel-in-progress: false
 jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      baseline: ${{ steps.baseline.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: baseline
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
   research:
+    needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
@@ -23,6 +34,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ needs.prepare.outputs.baseline }}
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
@@ -37,11 +49,14 @@ jobs:
   merge-test:
     permissions:
       contents: write
-    needs: research
+    needs: [prepare, research]
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.prepare.outputs.baseline }}
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

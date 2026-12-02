@@ -38,3 +38,9 @@ pip install -r requirements.txt
 PYTHONPATH=src python -m unittest discover -s tests -p 'test_*.py' -v
 PYTHONPATH=src python src/repo_worker.py --batch-size 5
 ```
+
+## Overture Places data authorization
+
+On 2026-12-01 the repository operator authorized recurring ingestion of eligible Overture Places records, conditional on applicable licensing and attribution. Scope: release 2026-11-18.0, CDLA-Permissive-2.0 and CC0-1.0 production candidates only; Foursquare remains excluded from promotion. Records retain source provenance and are unverified research candidates. Review-only runs remain available.
+
+Source: Overture Maps Foundation, https://overturemaps.org/. Licensing and provider attribution: https://docs.overturemaps.org/attribution/. License agreements: https://cdla.dev/permissive-2-0/ and https://creativecommons.org/publicdomain/zero/1.0/. Include applicable license agreements with redistributed data. Raw staging artifacts may contain other licenses and are not covered by production promotion approval; retain applicable notices and review before redistribution. Reassess authorization when source release or license scope changes.

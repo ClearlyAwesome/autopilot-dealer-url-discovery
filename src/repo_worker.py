@@ -82,9 +82,9 @@ def main():
             if eligible(number, row, history, now, lease_checked=number in lease_checked)]
     # Prioritize first-time coverage before retries; never waste the primary queue on repeat failures.
     todo.sort(key=lambda item: (item[0] in history, item[0]))
-    selected = todo[:min(250, max(1, args.batch_size))]
+    selected = todo[:min(500, max(1, args.batch_size))]
     checked = []
-    with ThreadPoolExecutor(max_workers=min(10, max(1, args.workers))) as pool:
+    with ThreadPoolExecutor(max_workers=min(20, max(1, args.workers))) as pool:
         futures = [pool.submit(inspect, number, row) for number, row in selected]
         for future in as_completed(futures):
             result = future.result()

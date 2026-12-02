@@ -20,6 +20,8 @@ jobs:
         partition: [0, 1, 2]
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -31,6 +33,8 @@ jobs:
           path: staging/
           retention-days: 90
   merge-test:
+    permissions:
+      contents: write
     needs: research
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -45,6 +49,10 @@ jobs:
           pattern: partition-*
           path: staging
           merge-multiple: true
+      - name: Run offline tests
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
+        env:
+          PYTHONPATH: ${{ github.workspace }}/src
       - name: Validate and merge locally
         run: |
           set -euo pipefail
@@ -56,6 +64,19 @@ jobs:
           python src/integrity_check.py
           python src/preservation_check.py
           git diff --exit-code -- data/
+      - name: Commit validated results
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch origin main
+          git diff --quiet HEAD origin/main -- data/ results/ src/ .github/workflows/ || { echo 'Baseline changed; refusing stale production write'; exit 1; }
+          git add results/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Merge validated parallel inventory research'
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

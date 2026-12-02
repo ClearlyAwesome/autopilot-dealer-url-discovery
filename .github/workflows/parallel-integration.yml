@@ -13,7 +13,7 @@ concurrency:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
@@ -24,7 +24,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      - run: python src/repo_worker.py --partition ${{ matrix.partition }} --partitions 3 --batch-size 25 --workers 5 --research-output staging/partition-${{ matrix.partition }}.json
+      - run: python src/repo_worker.py --partition ${{ matrix.partition }} --partitions 3 --batch-size 500 --workers 20 --research-output staging/partition-${{ matrix.partition }}.json
       - uses: actions/upload-artifact@v4
         with:
           name: partition-${{ matrix.partition }}
@@ -54,6 +54,7 @@ jobs:
           python src/integrity_check.py
           python src/repo_worker.py --merge-artifacts staging/partition-0.json staging/partition-1.json staging/partition-2.json
           python src/integrity_check.py
+          python src/preservation_check.py
           git diff --exit-code -- data/
       - uses: actions/upload-artifact@v4
         if: always()

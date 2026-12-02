@@ -46,7 +46,10 @@ def main():
     p.add_argument('--partition', type=int, default=0)
     p.add_argument('--partitions', type=int, default=1)
     p.add_argument('--research-output')
+    p.add_argument('--merge-artifacts', nargs='+')
     args = p.parse_args()
+    if args.merge_artifacts and (args.research_output or args.partitions != 1):
+        p.error('Merge mode cannot be combined with partitioned research')
     if not 0 <= args.partition < args.partitions <= 3:
         p.error('Invalid partition configuration')
     if args.partitions > 1 and not args.research_output:
@@ -100,12 +103,40 @@ def main():
         todo = [item for item in todo if partition(item) == args.partition]
     selected = todo[:min(500, max(1, args.batch_size))]
     checked = []
-    with ThreadPoolExecutor(max_workers=min(20, max(1, args.workers))) as pool:
-        futures = [pool.submit(inspect, number, row) for number, row in selected]
-        for future in as_completed(futures):
-            result = future.result()
-            checked.append(result)
-            print(f"Row {result.number}: {result.status}", flush=True)
+    if args.merge_artifacts:
+        directory = dict(rows)
+        seen = set()
+        previous = {(int(a["Sheet Row"]), a.get("Checked At UTC")) for a in audit}
+        for filename in args.merge_artifacts:
+            payload = json.loads(Path(filename).read_text(encoding="utf-8"))
+            if not isinstance(payload, list):
+                raise RuntimeError("Invalid research artifact")
+            for item in payload:
+                result = Result(**item)
+                number = result.number
+                if type(number) is not int or number not in directory or number in seen:
+                    raise RuntimeError("Unknown or duplicate artifact dealership ID")
+                seen.add(number)
+                if any(result.row.get(k) != directory[number].get(k) for k in ("Source ID", "Dealership", "Website")):
+                    raise RuntimeError("Artifact dealership identity mismatch")
+                if (number, result.checked) in previous:
+                    raise RuntimeError("Artifact already committed")
+                stamp = dt.datetime.fromisoformat(result.checked.replace("Z", "+00:00"))
+                if stamp.tzinfo is None or stamp > now or any(
+                    dt.datetime.fromisoformat(t.replace("Z", "+00:00")) >= stamp
+                    for t, _ in history[number] if t
+                ):
+                    raise RuntimeError("Stale or invalid artifact timestamp")
+                result.row = directory[number]
+                checked.append(result)
+        selected = checked
+    else:
+        with ThreadPoolExecutor(max_workers=min(20, max(1, args.workers))) as pool:
+            futures = [pool.submit(inspect, number, row) for number, row in selected]
+            for future in as_completed(futures):
+                result = future.result()
+                checked.append(result)
+                print(f"Row {result.number}: {result.status}", flush=True)
     if args.research_output:
         output = Path(args.research_output)
         output.parent.mkdir(parents=True, exist_ok=True)
@@ -194,7 +225,7 @@ def main():
         "contact_emails_total": sum(bool(x.get("Email")) for x in contacts.values()),
         "contact_forms_total": sum(bool(x.get("Contact Form URL")) for x in contacts.values()),
         "contact_emails_found_this_run": sum(bool(x.contact_email) for x in checked),
-        "remaining_to_research": len(todo) - len(selected),
+        "remaining_to_research": max(0, len(todo) - len(selected)),
         "blocked_or_restricted_this_run": sum(r.status in {"robots_blocked", "homepage_blocked", "homepage_rate_limited", "robots_rate_limited"} for r in checked),
         "status_counts": dict(Counter(r.status for r in checked)),
         "note": "URLs collected in GitHub results/discoveries.csv; Google Sheet not automatically synced."

@@ -1,0 +1,63 @@
+name: Parallel inventory integration
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/parallel-integration.yml'
+permissions:
+  contents: read
+concurrency:
+  group: autopilot-dealer-inventory-discovery
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        partition: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python src/repo_worker.py --partition ${{ matrix.partition }} --partitions 3 --batch-size 25 --workers 5 --research-output staging/partition-${{ matrix.partition }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: partition-${{ matrix.partition }}
+          path: staging/
+          retention-days: 90
+  merge-test:
+    needs: research
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: partition-*
+          path: staging
+          merge-multiple: true
+      - name: Validate and merge locally
+        run: |
+          set -euo pipefail
+          test -f staging/partition-0.json
+          test -f staging/partition-1.json
+          test -f staging/partition-2.json
+          python src/integrity_check.py
+          python src/repo_worker.py --merge-artifacts staging/partition-0.json staging/partition-1.json staging/partition-2.json
+          python src/integrity_check.py
+          git diff --exit-code -- data/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: integration-results
+          path: results/
+          retention-days: 90

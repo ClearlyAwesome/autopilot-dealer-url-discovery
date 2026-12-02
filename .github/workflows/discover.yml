@@ -33,6 +33,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: true
           fetch-depth: 0
       - uses: actions/setup-python@v5
@@ -64,6 +65,8 @@ jobs:
             fi
             echo "Batch $i of $BATCH_COUNT"
             timeout --kill-after=15s "${remaining}s" python src/repo_worker.py --batch-size "$BATCH_SIZE" --workers 20
+            python src/integrity_check.py
+            python src/preservation_check.py
             git add results/
             if ! git diff --cached --quiet; then
               git commit -m "Update dealership inventory URL discoveries (batch $i)"

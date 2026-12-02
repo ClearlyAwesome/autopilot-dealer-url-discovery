@@ -39,6 +39,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: pip
       - run: pip install -r requirements.txt
       - run: python src/repo_worker.py --partition ${{ matrix.partition }} --partitions 3 --batch-size 500 --workers 20 --research-output staging/partition-${{ matrix.partition }}.json
       - uses: actions/upload-artifact@v4

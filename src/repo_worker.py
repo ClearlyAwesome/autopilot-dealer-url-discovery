@@ -91,20 +91,23 @@ def main():
             checked.append(result)
             print(f"Row {result.number}: {result.status}", flush=True)
     contact_fields = ["Sheet Row", "Source ID", "Dealership", "Website", "Email", "Role", "Email Source URL", "Email Evidence", "Contact Form URL", "Checked At UTC", "Verification"]
-    contacts = {int(x["Sheet Row"]): x for x in read_csv("results/contacts.csv") if x.get("Sheet Row", "").isdigit()}
+    contact_rows = read_csv("results/contacts.csv")
+    contacts = {int(x["Sheet Row"]): x for x in contact_rows if x.get("Sheet Row", "").isdigit()}
+    if len(contacts) != len(contact_rows) or len(by_row) != len(found):
+        raise RuntimeError("Duplicate or invalid existing result IDs; refusing rewrite")
     for result in checked:
         if result.contact_email or result.contact_form:
             old = contacts.get(result.number, {})
             contacts[result.number] = {
                 "Sheet Row": str(result.number), "Source ID": result.row.get("Source ID", ""),
                 "Dealership": result.row.get("Dealership", ""), "Website": result.row.get("Website", ""),
-                "Email": result.contact_email or old.get("Email", ""),
-                "Role": result.contact_role or old.get("Role", ""),
-                "Email Source URL": result.contact_source or old.get("Email Source URL", ""),
+                "Email": old.get("Email") or result.contact_email,
+                "Role": old.get("Role", "") if old.get("Email") else result.contact_role,
+                "Email Source URL": old.get("Email Source URL", "") if old.get("Email") else result.contact_source,
                 "Email Evidence": "public website; mailbox not verified" if result.contact_email else old.get("Email Evidence", ""),
-                "Contact Form URL": result.contact_form or old.get("Contact Form URL", ""),
+                "Contact Form URL": old.get("Contact Form URL") or result.contact_form,
                 "Checked At UTC": result.checked,
-                "Verification": "published_only_not_deliverability_verified" if result.contact_email else "form_url_only"
+                "Verification": "published_only_not_deliverability_verified" if old.get("Email") or result.contact_email else "form_url_only"
             }
     write_csv("results/contacts.csv", contact_fields, sorted(contacts.values(), key=lambda x: int(x["Sheet Row"])))
     count_new = count_used = count_lease = 0
@@ -134,18 +137,19 @@ def main():
     write_csv("results/audit.csv", FIELDS, audit)
     write_csv("results/discoveries.csv", RESULT_FIELDS, sorted(by_row.values(), key=lambda x: int(x["Sheet Row"])))
 
+    row_index = dict(rows)
     base_both = sum(bool(row.get("New Inventory URL")) and bool(row.get("Used Inventory URL")) for _, row in rows)
     base_new = sum(bool(row.get("New Inventory URL")) for _, row in rows)
     base_used = sum(bool(row.get("Used Inventory URL")) for _, row in rows)
-    new_count = base_new + sum(bool(x.get("New Inventory URL")) and not dict(rows)[int(x["Sheet Row"])].get("New Inventory URL") for x in by_row.values())
-    used_count = base_used + sum(bool(x.get("Used Inventory URL")) and not dict(rows)[int(x["Sheet Row"])].get("Used Inventory URL") for x in by_row.values())
+    new_count = base_new + sum(bool(x.get("New Inventory URL")) and not row_index[int(x["Sheet Row"])].get("New Inventory URL") for x in by_row.values())
+    used_count = base_used + sum(bool(x.get("Used Inventory URL")) and not row_index[int(x["Sheet Row"])].get("Used Inventory URL") for x in by_row.values())
     lease_count = sum(bool(row.get("Lease Specials URL")) for _, row in rows) + sum(
-        bool(x.get("Lease Specials URL")) and not dict(rows)[int(x["Sheet Row"])].get("Lease Specials URL")
+        bool(x.get("Lease Specials URL")) and not row_index[int(x["Sheet Row"])].get("Lease Specials URL")
         for x in by_row.values())
     both_count = base_both + sum(
-        bool(x.get("New Inventory URL") or dict(rows)[int(x["Sheet Row"])].get("New Inventory URL"))
-        and bool(x.get("Used Inventory URL") or dict(rows)[int(x["Sheet Row"])].get("Used Inventory URL"))
-        and not (dict(rows)[int(x["Sheet Row"])].get("New Inventory URL") and dict(rows)[int(x["Sheet Row"])].get("Used Inventory URL"))
+        bool(x.get("New Inventory URL") or row_index[int(x["Sheet Row"])].get("New Inventory URL"))
+        and bool(x.get("Used Inventory URL") or row_index[int(x["Sheet Row"])].get("Used Inventory URL"))
+        and not (row_index[int(x["Sheet Row"])].get("New Inventory URL") and row_index[int(x["Sheet Row"])].get("Used Inventory URL"))
         for x in by_row.values())
     unique_checked = len(history)
     never_checked = sum(number not in history for number, _ in rows)

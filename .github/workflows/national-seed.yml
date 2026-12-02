@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       rights_approved:
-        description: 'Source reuse and attribution reviewed and approved'
+        description: 'Promote eligible candidates under documented Overture approval (uncheck for review only)'
         type: boolean
-        default: false
+        default: true
   push:
     branches: [main]
     paths:

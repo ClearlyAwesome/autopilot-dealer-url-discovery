@@ -101,7 +101,7 @@ def main():
             host = host.lower().removeprefix('www.')
             return int(hashlib.sha256(host.encode()).hexdigest(), 16) % args.partitions
         todo = [item for item in todo if partition(item) == args.partition]
-    selected = todo[:min(500, max(1, args.batch_size))]
+    selected = todo[:min(2000, max(1, args.batch_size))]
     checked = []
     if args.merge_artifacts:
         directory = dict(rows)

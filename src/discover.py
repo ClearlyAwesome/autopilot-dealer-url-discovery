@@ -231,7 +231,7 @@ def links(html, base):
         u = url_clean(urllib.parse.urljoin(base, a["href"]))
         if not u or not same_site(base, u):
             continue
-        label = a.get_text(" ", strip=True)[:150]
+        label = (a.get_text(" ", strip=True) or a.get("aria-label") or a.get("title") or "")[:150]
         if max(score(u, label, "new"), score(u, label, "used"), score(u, label, "lease")) >= 5:
             out.append((u, label, "homepage navigation"))
     return out
@@ -401,6 +401,10 @@ def inspect(number, row):
                         break
                 except FetchError:
                     continue
+        if out.new and out.new == row.get("Used Inventory URL"):
+            out.new = out.new_evidence = ""
+        if out.used and out.used == row.get("New Inventory URL"):
+            out.used = out.used_evidence = ""
         if out.new and out.new == out.used:
             out.new = out.used = ""
             out.notes = "New and used resolved to same URL"

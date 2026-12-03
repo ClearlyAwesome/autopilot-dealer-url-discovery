@@ -14,6 +14,7 @@ def norm(value):
 def host(value):
     try:
         value=(value or '').strip()
+        if value.startswith('//'): value='https:'+value
         u=urlsplit(value if '://' in value else 'https://'+value)
         if u.scheme not in ('http','https') or u.username or u.password or u.port not in (None,80,443):
             return ''
@@ -45,6 +46,7 @@ def main():
     candidates=read('expansion/review-queue.csv')
     selected=[]
     rejected=Counter()
+    invalid_shapes=Counter()
     next_id=max(nums)+1
     for r in candidates:
         if len(selected)>=max(0,min(args.limit,30000)): break
@@ -52,6 +54,10 @@ def main():
         reason = next((label for label, failed in [('not_website_candidate', r.get('Status')!='candidate_with_website'), ('invalid_host', not h), ('missing_identity', not n or not sid), ('existing_source_id', sid in ids), ('existing_host', h in hosts), ('existing_name', n in names)] if failed), None)
         if reason:
             rejected[reason]+=1
+            if reason=='invalid_host':
+                raw=(r.get('Website') or '').strip()
+                shape='empty' if not raw else 'multiple_values' if re.search(r'[;,\\s]',raw) else 'other_invalid_or_excluded'
+                invalid_shapes[shape]+=1
             continue
         if not r.get('City') or not r.get('State') or not r.get('Source Provenance'):
             rejected['missing_location_or_provenance']+=1
@@ -66,7 +72,7 @@ def main():
         r['Website']='https://'+h
         ids.add(sid); hosts.add(h); names.add(n)
         selected.append(dict(r,**{'Sheet Row':str(next_id+len(selected)),'Status':'unverified_research_candidate','Verification':'unverified_research_candidate'}))
-    report={'existing':len(existing),'eligible_selected':len(selected),'rights_approved':args.rights_approved,'added':0,'rejection_counts':dict(rejected)}
+    report={'existing':len(existing),'eligible_selected':len(selected),'rights_approved':args.rights_approved,'added':0,'rejection_counts':dict(rejected),'invalid_website_shapes':dict(invalid_shapes)}
     if args.rights_approved and selected:
         dest=Path('data')/('dealers-expansion-'+selected[0]['Sheet Row']+'.csv')
         with dest.open('x',encoding='utf-8',newline='') as f:

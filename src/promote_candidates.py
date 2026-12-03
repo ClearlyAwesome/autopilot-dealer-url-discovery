@@ -5,6 +5,7 @@ import glob
 import json
 import re
 from pathlib import Path
+from collections import Counter
 from urllib.parse import urlsplit
 
 def norm(value):
@@ -43,19 +44,29 @@ def main():
     names={norm(r.get('Dealership')) for r in existing}-{''}
     candidates=read('expansion/review-queue.csv')
     selected=[]
+    rejected=Counter()
     next_id=max(nums)+1
     for r in candidates:
         if len(selected)>=max(0,min(args.limit,30000)): break
         h=host(r.get('Website')); n=norm(r.get('Dealership')); sid=r.get('Source ID')
-        if r.get('Status')!='candidate_with_website' or not h or not n or not sid or sid in ids or h in hosts or n in names: continue
-        if not r.get('City') or not r.get('State') or not r.get('Source Provenance'): continue
+        reason = next((label for label, failed in [('not_website_candidate', r.get('Status')!='candidate_with_website'), ('invalid_host', not h), ('missing_identity', not n or not sid), ('existing_source_id', sid in ids), ('existing_host', h in hosts), ('existing_name', n in names)] if failed), None)
+        if reason:
+            rejected[reason]+=1
+            continue
+        if not r.get('City') or not r.get('State') or not r.get('Source Provenance'):
+            rejected['missing_location_or_provenance']+=1
+            continue
         provenance=r['Source Provenance'].lower()
-        if 'foursquare' in provenance: continue
-        if not ('cdla-permissive-2.0' in provenance or 'cc0-1.0' in provenance): continue
+        if 'foursquare' in provenance:
+            rejected['excluded_foursquare']+=1
+            continue
+        if not ('cdla-permissive-2.0' in provenance or 'cc0-1.0' in provenance):
+            rejected['license_not_explicitly_identified']+=1
+            continue
         r['Website']='https://'+h
         ids.add(sid); hosts.add(h); names.add(n)
         selected.append(dict(r,**{'Sheet Row':str(next_id+len(selected)),'Status':'unverified_research_candidate','Verification':'unverified_research_candidate'}))
-    report={'existing':len(existing),'eligible_selected':len(selected),'rights_approved':args.rights_approved,'added':0}
+    report={'existing':len(existing),'eligible_selected':len(selected),'rights_approved':args.rights_approved,'added':0,'rejection_counts':dict(rejected)}
     if args.rights_approved and selected:
         dest=Path('data')/('dealers-expansion-'+selected[0]['Sheet Row']+'.csv')
         with dest.open('x',encoding='utf-8',newline='') as f:

@@ -1,0 +1,31 @@
+name: Common Crawl historical URL pilot
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/archive_pilot.py'
+      - '.github/workflows/archive-pilot.yml'
+permissions:
+  contents: read
+concurrency:
+  group: archive-readonly-pilot
+  cancel-in-progress: false
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4
+      - run: python -m py_compile src/archive_pilot.py
+      - run: python src/archive_pilot.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: archive-pilot
+          path: archive-staging/
+          retention-days: 90

@@ -1,0 +1,30 @@
+name: National coverage and robots diagnostics
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/national_diagnostics.py'
+      - '.github/workflows/national-diagnostics.yml'
+  schedule:
+    - cron: '12 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: national-readonly-diagnostics
+  cancel-in-progress: false
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python src/national_diagnostics.py
+      - uses: actions/upload-artifact@v6
+        with:
+          name: national-diagnostics
+          path: national-diagnostics/
+          retention-days: 90

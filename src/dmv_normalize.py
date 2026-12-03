@@ -1,5 +1,5 @@
 """Preserve every licensing row; stage retail candidates for source review."""
-import csv, json, re, glob
+import csv, json, re, glob, calendar
 from datetime import date, datetime
 from pathlib import Path
 from collections import Counter, defaultdict
@@ -9,6 +9,34 @@ def norm(s):
 
 def pick(row, *names):
     return next((row[norm(n)] for n in names if row.get(norm(n))), '')
+
+# NY DMV official business-type dictionary: https://data.ny.gov/Transportation/Facilities-Licensed-by-the-Department-of-Motor-Veh/nhjr-rpi2
+NY_RETAIL={'DLN','DLU','DLQ'}
+NY_OTHER=set('DIA DIS DLB DLS DLW ISD ISF ISP IVC MCC RS RSB SCC SCP SLP TRS YTB ATV ABK'.split())
+
+def expiry_date(value):
+    for fmt in ('%Y-%m-%d','%m/%d/%Y','%Y-%m-%dT%H:%M:%S.%f','%Y-%m-%dT%H:%M:%S','%m/%Y','%Y-%m','%m%Y'):
+        try:
+            d=datetime.strptime(value.strip(),fmt).date()
+            if fmt in ('%m/%Y','%Y-%m','%m%Y'):
+                d=d.replace(day=calendar.monthrange(d.year,d.month)[1])
+            return d
+        except ValueError: pass
+    return None
+
+def classify(state,typ,status,expiry,today=None):
+    today=today or date.today()
+    end=expiry_date(expiry)
+    if (end and end<today) or re.search(r'inactive|expired|revoked|suspended|closed',status.lower()):
+        return 'inactive'
+    if state.upper()=='NY':
+        code=typ.strip().upper()
+        if code in NY_OTHER: return 'other_automotive'
+        if code in NY_RETAIL: return 'retail_candidate_review' if end else 'review_required'
+    t=typ.lower()
+    if re.search(r'wholesale|repair|inspection|salvage|dismantl|motorcycle',t): return 'other_automotive'
+    if re.search(r'dealer|dealership',t): return 'retail_candidate_review'
+    return 'review_required'
 
 def main():
     out=Path('dmv-staging')
@@ -31,17 +59,7 @@ def main():
                     status=pick(r,'license status','status')
                     counts['type:'+p.stem+':'+typ[:100]]+=1
                     expiry=pick(r,'license expiration','expiration date')
-                    expired=False
-                    for fmt in ('%Y-%m-%d','%m/%d/%Y','%Y-%m-%dT%H:%M:%S.%f'):
-                        try:
-                            expired=datetime.strptime(expiry,fmt).date()<date.today()
-                            break
-                        except ValueError: pass
-                    t=typ.lower()
-                    classification='review_required'
-                    if expired or re.search(r'inactive|expired|revoked|suspended|closed',status.lower()): classification='inactive'
-                    elif re.search(r'wholesale|repair|inspection|salvage|dismantl|motorcycle',t): classification='other_automotive'
-                    elif re.search(r'dealer|dealership',t): classification='retail_candidate_review'
+                    classification=classify(p.stem,typ,status,expiry)
                     matches=index.get((norm(name),norm(city),norm(p.stem)),[]) if name and city else []
                     match=matches[0] if len(matches)==1 else {}
                     counts[classification]+=1

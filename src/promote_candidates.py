@@ -27,6 +27,20 @@ def host(value):
     except ValueError:
         return ''
 
+def recover_host(value):
+    """Accept only a single unambiguous host across explicit URL values."""
+    raw=(value or '').strip()
+    direct=host(raw)
+    if direct:
+        return direct
+    parts=[x for x in re.split(r'[;,\s]+',raw) if x]
+    if len(parts)<2 or len(parts)>10:
+        return ''
+    parsed=[host(x) for x in parts]
+    if all(parsed) and len(set(parsed))==1:
+        return parsed[0]
+    return ''
+
 def read(path):
     with open(path,encoding='utf-8-sig',newline='') as f:
         return list(csv.DictReader(f))
@@ -47,10 +61,11 @@ def main():
     selected=[]
     rejected=Counter()
     invalid_shapes=Counter()
+    recovered=0
     next_id=max(nums)+1
     for r in candidates:
         if len(selected)>=max(0,min(args.limit,30000)): break
-        h=host(r.get('Website')); n=norm(r.get('Dealership')); sid=r.get('Source ID')
+        h=recover_host(r.get('Website')); n=norm(r.get('Dealership')); sid=r.get('Source ID')
         reason = next((label for label, failed in [('not_website_candidate', r.get('Status')!='candidate_with_website'), ('invalid_host', not h), ('missing_identity', not n or not sid), ('existing_source_id', sid in ids), ('existing_host', h in hosts), ('existing_name', n in names)] if failed), None)
         if reason:
             rejected[reason]+=1
@@ -69,10 +84,12 @@ def main():
         if not ('cdla-permissive-2.0' in provenance or 'cc0-1.0' in provenance):
             rejected['license_not_explicitly_identified']+=1
             continue
+        if not host(r.get('Website')):
+            recovered+=1
         r['Website']='https://'+h
         ids.add(sid); hosts.add(h); names.add(n)
         selected.append(dict(r,**{'Sheet Row':str(next_id+len(selected)),'Status':'unverified_research_candidate','Verification':'unverified_research_candidate'}))
-    report={'existing':len(existing),'eligible_selected':len(selected),'rights_approved':args.rights_approved,'added':0,'rejection_counts':dict(rejected),'invalid_website_shapes':dict(invalid_shapes)}
+    report={'existing':len(existing),'eligible_selected':len(selected),'rights_approved':args.rights_approved,'added':0,'rejection_counts':dict(rejected),'invalid_website_shapes':dict(invalid_shapes),'format_recovered_eligible':recovered}
     if args.rights_approved and selected:
         dest=Path('data')/('dealers-expansion-'+selected[0]['Sheet Row']+'.csv')
         with dest.open('x',encoding='utf-8',newline='') as f:

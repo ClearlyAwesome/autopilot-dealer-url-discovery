@@ -6,6 +6,8 @@ on:
     paths:
       - 'src/dmv_acquire.py'
       - 'src/dmv_normalize.py'
+      - 'src/dmv_reconcile.py'
+      - 'tests/test_dmv_reconcile.py'
       - '.github/workflows/dmv-acquire.yml'
   schedule:
     - cron: '11,41 * * * *'
@@ -23,10 +25,11 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - run: python -m unittest discover -s tests -p test_dmv_normalize.py
+      - run: python -m unittest discover -s tests -p 'test_dmv*.py'
       - run: python src/dmv_acquire.py
       - run: python src/dmv_normalize.py
         if: always()
+      - run: python src/dmv_reconcile.py
       - uses: actions/upload-artifact@v6
         if: always()
         with:

@@ -207,13 +207,29 @@ def fetch(url, max_bytes=1200000):
     raise FetchError("too many redirects")
 
 
+def detail_url(url):
+    """Reject high-confidence vehicle detail routes, including redirected URLs."""
+    p = urllib.parse.urlsplit(url)
+    path = urllib.parse.unquote(p.path).lower()
+    if re.search(r"(?:^|/)(?:vdp|vin|vehicle-details?|vehicle-detail|vehicle-information)(?:/|$)", path):
+        return True
+    if re.search(r"(?:^|[-_/])(?:19|20)\d{2}[-_/][a-z0-9]+[-_/][a-z0-9]+", path):
+        return True
+    if re.search(r"(?:^|[^a-z0-9])[a-hj-npr-z0-9]{17}(?:$|[^a-z0-9])", path, re.I):
+        # Require a digit to avoid matching long ordinary words.
+        if any(any(c.isdigit() for c in m.group()) for m in re.finditer(r"(?<![a-z0-9])[a-hj-npr-z0-9]{17}(?![a-z0-9])", path, re.I)):
+            return True
+    return any(k.lower() in {"vin", "stocknumber", "stock_number", "vehicleid", "vehicle_id"} and v
+               for k, v in urllib.parse.parse_qsl(p.query))
+
+
 def score(url, label, kind):
     path = urllib.parse.urlsplit(url).path + "?" + urllib.parse.urlsplit(url).query
     if kind == "lease":
         if LEASE_BAD.search(path):
             return 0
         return 8 * bool(LEASE.search(path)) + 5 * bool(LEASE_LABEL.search(label))
-    if EXCLUDE.search(path):
+    if detail_url(url) or EXCLUDE.search(path):
         return 0
     if kind == "new":
         if USED.search(path) or USED_LABEL.search(label):
@@ -280,6 +296,10 @@ def page_ok(html, url, kind):
         # A verified page must be explicitly lease-focused; a generic "Specials" page is insufficient.
         return bool(LEASE.search(url) and (LEASE_LABEL.search(title) or re.search(r"\blease\b", title, re.I))
                     or LEASE_LABEL.search(title))
+    if detail_url(url):
+        return False
+    if re.search(r"(?:^|\s)(?:used|new|certified pre-owned)?\s*(?:19|20)\d{2}\s+[a-z0-9]+\s+[a-z0-9]+", title, re.I):
+        return False
     return score(url, title, kind) >= 7 or bool((NEW_LABEL if kind == "new" else USED_LABEL).search(title))
 
 

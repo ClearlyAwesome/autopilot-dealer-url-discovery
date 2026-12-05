@@ -9,7 +9,7 @@ import os
 from pathlib import Path
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from discover import inspect, eligible, now_utc, Result
+from discover import inspect, eligible, now_utc, Result, inventory_rejected
 from dataclasses import asdict
 from urllib.parse import urlsplit
 import hashlib
@@ -163,6 +163,14 @@ def main():
                 "Verification": "published_only_not_deliverability_verified" if old.get("Email") or result.contact_email else "form_url_only"
             }
     write_csv("results/contacts.csv", contact_fields, sorted(contacts.values(), key=lambda x: int(x["Sheet Row"])))
+    # Preserve rejected raw observations in the audit; never promote them.
+    for result in checked:
+        for kind in ("new", "used"):
+            candidate = getattr(result, kind)
+            if candidate and inventory_rejected(candidate):
+                result.notes = (result.notes + "; rejected " + kind + " inventory candidate: " + candidate).strip("; ")
+                setattr(result, kind, "")
+                setattr(result, kind + "_evidence", "")
     count_new = count_used = count_lease = 0
     for result in checked:
         number = result.number

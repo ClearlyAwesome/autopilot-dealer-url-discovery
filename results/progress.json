@@ -3,10 +3,10 @@
   "unique_dealerships_checked_total": 97645,
   "never_checked_remaining": 0,
   "directory_coverage_percent": 100.0,
-  "last_run_utc": "2026-12-05T01:43:36+00:00",
+  "last_run_utc": "2026-12-05T01:57:23+00:00",
   "total_dealerships": 97645,
-  "checked_this_run": 1500,
-  "attempts_to_date": 135912,
+  "checked_this_run": 2000,
+  "attempts_to_date": 137912,
   "new_urls_added_this_run": 0,
   "used_urls_added_this_run": 0,
   "lease_urls_added_this_run": 0,
@@ -17,13 +17,13 @@
   "contact_emails_total": 11753,
   "contact_forms_total": 26452,
   "contact_emails_found_this_run": 0,
-  "remaining_to_research": 11877,
+  "remaining_to_research": 9877,
   "blocked_or_restricted_this_run": 0,
   "status_counts": {
-    "homepage_error": 120,
-    "robots_unavailable": 1377,
-    "redirect_mismatch": 2,
-    "no_matching_links": 1
+    "homepage_error": 135,
+    "robots_unavailable": 1862,
+    "no_matching_links": 2,
+    "redirect_mismatch": 1
   },
   "note": "URLs collected in GitHub results/discoveries.csv; Google Sheet not automatically synced."
 }

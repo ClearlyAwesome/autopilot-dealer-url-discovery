@@ -1,5 +1,5 @@
 import unittest
-from discover import detail_url, score, page_ok
+from discover import detail_url, score, page_ok, inventory_rejected
 
 class InventoryDetailGuardTests(unittest.TestCase):
     def test_detail_routes(self):
@@ -19,3 +19,13 @@ class InventoryDetailGuardTests(unittest.TestCase):
 
     def test_vehicle_title(self):
         self.assertFalse(page_ok("<h1>2022 Jeep Cherokee</h1>", "https://dealer.example/used-inventory", "used"))
+
+    def test_non_inventory_content(self):
+        for path in ("/blog/new-cars", "/used-car-inspection", "/articles/used-inventory", "/car-care/new-vehicles"):
+            url = "https://dealer.example" + path
+            self.assertTrue(inventory_rejected(url))
+            self.assertFalse(page_ok("<h1>Used Inventory</h1>", url, "used"))
+
+    def test_category_title_required(self):
+        self.assertFalse(page_ok("<h1>Welcome to our dealership</h1>", "https://dealer.example/used-inventory", "used"))
+        self.assertFalse(page_ok("<h1>Used Car Inspection</h1>", "https://dealer.example/used-inventory", "used"))

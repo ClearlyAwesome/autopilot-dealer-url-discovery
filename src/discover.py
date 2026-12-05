@@ -223,13 +223,21 @@ def detail_url(url):
                for k, v in urllib.parse.parse_qsl(p.query))
 
 
+def inventory_rejected(url):
+    """Conservative URL-only guard, also usable at artifact integration."""
+    p = urllib.parse.urlsplit(url)
+    path = urllib.parse.unquote(p.path).lower()
+    return bool(detail_url(url) or EXCLUDE.search(path) or
+                re.search(r"(?:^|[/_-])(?:blogs?|articles?|news|inspection|inspections|car-care|reviews?|research|maintenance)(?:[/_.-]|$)", path))
+
+
 def score(url, label, kind):
     path = urllib.parse.urlsplit(url).path + "?" + urllib.parse.urlsplit(url).query
     if kind == "lease":
         if LEASE_BAD.search(path):
             return 0
         return 8 * bool(LEASE.search(path)) + 5 * bool(LEASE_LABEL.search(label))
-    if detail_url(url) or EXCLUDE.search(path):
+    if inventory_rejected(url) or EXCLUDE.search(path):
         return 0
     if kind == "new":
         if USED.search(path) or USED_LABEL.search(label):
@@ -296,11 +304,15 @@ def page_ok(html, url, kind):
         # A verified page must be explicitly lease-focused; a generic "Specials" page is insufficient.
         return bool(LEASE.search(url) and (LEASE_LABEL.search(title) or re.search(r"\blease\b", title, re.I))
                     or LEASE_LABEL.search(title))
-    if detail_url(url):
+    if inventory_rejected(url):
         return False
     if re.search(r"(?:^|\s)(?:used|new|certified pre-owned)?\s*(?:19|20)\d{2}\s+[a-z0-9]+\s+[a-z0-9]+", title, re.I):
         return False
-    return score(url, title, kind) >= 7 or bool((NEW_LABEL if kind == "new" else USED_LABEL).search(title))
+    if re.search(r"\b(?:inspection|car care|maintenance|blog|article|buying guide|review)\b", title, re.I):
+        return False
+    label = NEW_LABEL if kind == "new" else USED_LABEL
+    opposite = USED_LABEL if kind == "new" else NEW_LABEL
+    return bool(label.search(title) and not opposite.search(title) and score(url, title, kind) >= 5)
 
 
 @dataclass

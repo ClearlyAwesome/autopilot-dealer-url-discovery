@@ -150699,3 +150699,191 @@ Sheet Row,Source ID,Dealership,Website,Checked At UTC,Status,New Inventory URL,U
 69733,overture:67b27fe6-24fa-4c2e-b60d-e39f23256dbc,Porsche Milwaukee North Service Department,https://milwaukeenorth.porsche.com,2026-12-05T21:34:25+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-05T21:34:25+00:00
 69917,overture:96ce2541-0424-435e-b63d-48850aac15df,Porsche Fox Valley,https://porschefoxvalley.com,2026-12-05T21:34:25+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-05T21:34:25+00:00
 70120,overture:2b6fb44c-73a4-4d90-aa50-f25f4f27ce6e,Brown Equipment Company,https://brownequipmentcompany.com,2026-12-05T21:34:25+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-05T21:34:25+00:00
+5605,4500585,Porsche of Minneapolis,http://minneapolis.porschedealer.com,2026-12-06T00:51:47+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:47+00:00
+16843,44520,Sherman Dodge Chrysler Jeep,http://www.shermandodgeillinois.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+16895,65571,L & M Motors,http://www.lmmotors.net,2026-12-06T00:51:48+00:00,found_used_only,,,,,https://www.lmmotors.net/,,,,2026-12-06T00:51:48+00:00
+16904,402405,"Auto Import, Inc.",http://www.autoimportvw.com,2026-12-06T00:51:47+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:47+00:00
+16908,19044,Antwerpen's Toyota,http://www.antwerpentoyota.com,2026-12-06T00:51:48+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:48+00:00
+16916,24067,Twin City Toyota,http://www.twincitytoyota.com,2026-12-06T00:51:47+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:47+00:00
+16938,5222,Premier Nissan,http://www.nissanofsanjose.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+16988,68750,Vann Dodge Chrysler Jeep,http://www.vanndodgechryslerjeep.com,2026-12-06T00:51:48+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:48+00:00
+17026,5616,Jenkins & Wynne Ford Lincoln,http://www.jenkinsandwynnefordclarksville.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17060,60376,Whitten Brothers of Ashland,http://www.whittenbrothersofashland.net,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17062,NJ038,Sport Hyundai,www.sporthyundai.net,2026-12-06T00:51:47+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:47+00:00
+17084,20351,Power Ford,http://www.powerfordnm.com,2026-12-06T00:51:49+00:00,found_used_only,,,,,https://www.powerfordnm.com/,,,,2026-12-06T00:51:49+00:00
+17102,772,Barber-Dyson Ford Lincoln,http://www.barberdysonford.net,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+17158,2561,Sewell Ford-Lincoln,http://www.Sewelllincoln.net,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+17159,5757,Alton Blakley Ford,http://www.altonblakleylincoln.com,2026-12-06T00:51:47+00:00,found_used_only,,,,,https://altonblakleyford.com/,,,,2026-12-06T00:51:47+00:00
+17161,NC008,Lee Hyundai,www.leehyundai.net,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17173,3921,Gurley-Leep Nissan,http://www.gurleyleepnissan.com/,2026-12-06T00:51:47+00:00,found_new_only,,,,,https://www.gurleyleepnissan.com/,,,,2026-12-06T00:51:47+00:00
+17176,3131,Nissan Of Rivergate,http://www.nissanofrivergate.com,2026-12-06T00:51:47+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:47+00:00
+17210,31181,Westbury Toyota,http://www.westbury-toyota.com,2026-12-06T00:51:47+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:47+00:00
+17226,65315,Stanford Motors,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=65315,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_401,,,2026-12-06T00:51:47+00:00
+17233,PA094,Scott Kia Of Springfield,http://www.scottkiaspringfield.com,2026-12-06T00:51:47+00:00,found_new_only,,,,,https://www.scottkiaspringfield.com/,,,,2026-12-06T00:51:47+00:00
+17243,43021,Brent Brown Scion,http://www.brentbrownscion.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17252,61209,Lexus of Rockford,http://www.lexusofrockford.com,2026-12-06T00:51:47+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:47+00:00
+17262,41196,Wright County Motors,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=41196,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_401,,,2026-12-06T00:51:47+00:00
+17280,4361,Gilroy Toyota,http://www.gilroytoyota.com,2026-12-06T00:51:47+00:00,found_used_only,,,,,https://www.gilroytoyota.com/,,,,2026-12-06T00:51:47+00:00
+17313,408156,"Sunrise Volkswagen, Inc.",http://www.sunrisevw.com,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+17356,407430,Wallace Volkswagen of Johnson City,http://www.wallacevolkswagen.com,2026-12-06T00:51:47+00:00,found_used_only,,,,,https://www.wallacevolkswagen.com/,,,,2026-12-06T00:51:47+00:00
+17375,4036,Yuba City Toyota,http://www.yubacitytoyota.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17380,5377,Puente Hills Mitsubishi,www.puentehillsmitsubishi.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17439,16005,Green's Toyota of Lexington,http://www.greenstoyotaoflexington.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17465,5148,Scott Clark Nissan,http://www.southcharlottenissan.com/index.htm,2026-12-06T00:51:47+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:47+00:00
+17481,43009,Wallace Mitsubishi Johnson City,www.wallacemitsubishijohnsoncity.com,2026-12-06T00:51:47+00:00,found_used_only,,,,,https://www.wallacemitsubishijohnsoncity.com/,,,,2026-12-06T00:51:47+00:00
+17500,32130,Hendrick Toyota Scion Wilmington,http://www.hendricktoyotawilmington.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17514,7749,Future Ford Lincoln,http://www.futureford.net,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+17528,419120,Teton Volkswagen,http://www.tetonvw.com,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+17607,29096,Prestige Scion,http://www.prestigescion.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17610,3033,George Harte Nissan,http://www.georgehartenissan.com/,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+17645,12082,Orland Toyota,http://www.orlandtoyota.com,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+17648,14015,"Cedar Rapids Toyota, Inc.",http://www.cedarrapidstoyota.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17665,26684,Horne Chrysler Jeep Dodge,http://www.hornechryslerjeepdodge.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17732,CA206,Redding Kia,http://www.reddingkia.com,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+17733,MD002,Darcars Kia,http://www.darcarskiaoftemplehills.com,2026-12-06T00:51:49+00:00,found_used_only,,,,,https://www.darcarskiaoftemplehills.com/,,,,2026-12-06T00:51:49+00:00
+17736,4691,Bloomington Ford Lincoln,http://www.lincolnofbloomington.net,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+17752,251555,Shearer Acura,http://www.sheareracura.com,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+17754,422597,CardinaleWay Volkswagen,http://www.cardinalewayvw.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17761,68182,Tunkhannock Auto Mart,http://www.tunkhannockautomart.net,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17808,44084,Adams Motor Company,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=44084,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_401,,,2026-12-06T00:51:47+00:00
+17809,3741,Coast Nissan,http://www.coastnissan.com/,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17823,66792,Jim Baier,http://www.jimbaier.net,2026-12-06T00:51:47+00:00,found_used_only,,,,,https://www.jimbaier.net/,,,,2026-12-06T00:51:47+00:00
+17837,4308,Wondries Toyota,http://www.wondriestoyota.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17844,6293,Haldeman Ford,http://www.haldemandirect.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17854,401080,Boston Volkswagen,http://www.bostonvw.com,2026-12-06T00:51:47+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:47+00:00
+17856,AA7S6,Garlyn Shelton Imports,http://www.templevolvo.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17868,61902,Len Stoler Lexus,http://www.lenstolerlexus.com,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+17871,45368,Tomball Dodge Chrysler Jeep,http://www.tomballdodgechryslerjeep.net,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+17879,45021,Garavel Chrysler Jeep Dodge Ram,http://www.garavelchryslerjeepdodgeram.com,2026-12-06T00:51:47+00:00,found_used_only,,,,,https://garavelchryslerjeepdodgeram.com/,,,,2026-12-06T00:51:47+00:00
+17893,44707,Mathews Dodge Chrysler Jeep,http://www.mathewsdodgechryslerjeep.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17896,8199,Dave Sinclair Ford Inc.,http://www.davesinclair.net,2026-12-06T00:51:49+00:00,found_used_only,,,,,https://www.davesinclairford.com/,,,,2026-12-06T00:51:49+00:00
+17928,16042,Toyota of Bowling Green,http://www.toyotaofbowlinggreen.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17967,42992,Lum's Auto Center,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=42992,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_401,,,2026-12-06T00:51:47+00:00
+17971,60408,Friendship Chrysler Jeep Dodge,http://www.friendshipchryslerjeepdodge.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+17987,VA051,Hyundai Of Chantilly,www.hyundaiofchantilly.net,2026-12-06T00:51:48+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:48+00:00
+18019,251473,Ball Acura,http://www.ballacura.com,2026-12-06T00:51:49+00:00,found_both,,https://www.ballacura.com/used-cars-under-20k-national-city-ca,,homepage navigation; live category page,https://www.ballacura.com/,,,,2026-12-06T00:51:49+00:00
+18033,5537,Star Ford Lincoln,http://www.glendaleford.com,2026-12-06T00:51:49+00:00,found_new_only,,,,,https://www.starford.com/,,,,2026-12-06T00:51:49+00:00
+18041,3307,College Station Ford Lincoln,http://www.collegestationfordsales.com,2026-12-06T00:51:48+00:00,found_used_only,,https://www.collegestationford.com/inventory/used-vehicles/vehicle-type-Convertible/vehicle-type-Coupe/vehicle-type-Sports%20Car/vehicle-type-Sedan/,,homepage navigation; live category page,https://www.collegestationford.com/,,,,2026-12-06T00:51:48+00:00
+18061,2832,Nelson Nissan,http://www.nelsonnissan.com/,2026-12-06T00:51:48+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:48+00:00
+18074,59577,Larson Chrysler Jeep Dodge,http://www.larsondodge.net,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+18078,251430,McGrath Acura of Westmont,http://www.acurabymcgrath.com,2026-12-06T00:51:50+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:50+00:00
+18127,407460,Gossett Volkswagen of Germantown,http://www.gossettvwg.com,2026-12-06T00:51:47+00:00,found_both,,https://www.gossettvwg.com/used-cars-under-15k-memphis-tn,,sitemap; live category page,https://www.gossettvwg.com/,,,,2026-12-06T00:51:47+00:00
+18138,54816,Delhi Motor Company,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=54816,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_401,,,2026-12-06T00:51:49+00:00
+18147,405A52,Audi Naples,www.audinaples.com,2026-12-06T00:51:49+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:49+00:00
+18162,GA079,Langdale Kia Of Valdosta,http://www.langdalekia.com,2026-12-06T00:51:50+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:50+00:00
+18169,2788,Tamaroff Nissan,http://www.tamaroffnissan.com/,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+18221,8873,Danvers Motor Company,http://www.danversmotors.com,2026-12-06T00:51:47+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:47+00:00
+18233,NH012,Nashua Hyundai,www.nashuahyundai.com,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+18252,5493,Paso Robles Ford,http://www.pasoford.com,2026-12-06T00:51:49+00:00,found_new_only,,,,,https://www.pasoford.com/,,,,2026-12-06T00:51:49+00:00
+18267,23037,Herrin-Gear Toyota,http://www.herrin-geartoyota.com,2026-12-06T00:51:50+00:00,found_used_only,,,,,https://herringear.com/,,,,2026-12-06T00:51:50+00:00
+18320,39060,Hendrick Toyota Scion North Charleston,http://www.HendrickToyotaNorthCharleston.com,2026-12-06T00:51:48+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:48+00:00
+18347,261483,North Shore Chevrolet Of Smithtown,http://www.chevroletofsmithtown.com,2026-12-06T00:51:50+00:00,found_used_only,,,,,https://www.chevroletofsmithtown.com/,,,,2026-12-06T00:51:50+00:00
+18361,6045,Torrington Toyota,http://www.torringtontoyota.com,2026-12-06T00:51:50+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:50+00:00
+18382,TX161,South Loop Hyundai,www.southloophyundai.com,2026-12-06T00:51:50+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:50+00:00
+18393,3963,Deacon Jones Nissan,http://www.deaconjonesnissan.com,2026-12-06T00:51:48+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:48+00:00
+18421,20122,Tufankjian Toyota of Braintree,http://www.toyotaofbraintree.com,2026-12-06T00:51:51+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:51+00:00
+18436,35158,Marina Mitsubishi,www.marinamitsubishi.com,2026-12-06T00:51:50+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:50+00:00
+18437,8564,Normandin Chrysler Jeep Dodge,http://www.normandinchryslerjeep.net,2026-12-06T00:51:51+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:51+00:00
+18469,CT018,Meriden Hyundai,www.meridenhyundai.com,2026-12-06T00:51:50+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:50+00:00
+18555,6554,"Wray Ford, Inc.",http://www.wrayford.net,2026-12-06T00:51:50+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:50+00:00
+18570,259815,"Beckley Buick-Gmc Auto Mall, Inc.",http://www.beckleybuickgmc.com,2026-12-06T00:51:49+00:00,found_used_only,,,,,https://www.beckleyautomall.com/,,,,2026-12-06T00:51:49+00:00
+18581,2761,Southgate Ford,http://www.southgateford.net,2026-12-06T00:51:51+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:51+00:00
+18592,62313,Shore Motor Company,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=62313,2026-12-06T00:51:50+00:00,homepage_blocked,,,,,,homepage_access_denied_http_401,,,2026-12-06T00:51:50+00:00
+18628,403145,Volkswagen of Boardman,http://www.prestonvw.com,2026-12-06T00:51:51+00:00,found_new_only,,,,,https://www.prestonvw.com/,,,,2026-12-06T00:51:51+00:00
+18632,60298,Clemons Chrysler Jeep Dodge,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=60298,2026-12-06T00:51:51+00:00,homepage_blocked,,,,,,homepage_access_denied_http_401,,,2026-12-06T00:51:51+00:00
+18643,64784,Brickner Motors,http://www.bricknermotors.net,2026-12-06T00:51:51+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:51+00:00
+18662,118538,Rebbec Motor Co.,http://www.rebbecmotor.com,2026-12-06T00:51:51+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:51+00:00
+18663,4181,Toyota of Selma,http://www.toyotaofselma.com,2026-12-06T00:51:51+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:51+00:00
+18692,3202,Ed Martin Nissan,http://www.edmartinnissan.com/,2026-12-06T00:51:51+00:00,found_used_only,,,,,https://www.edmartinnissan.com/,,,,2026-12-06T00:51:51+00:00
+18714,31105,Smithtown Toyota,http://www.smithtowntoyota.com,2026-12-06T00:51:51+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:51+00:00
+18716,60497,Walker-Jones Chrysler Jeep Dodge Ram,http://www.walkerjoneschryslerjeepdodge.com,2026-12-06T00:51:51+00:00,found_new_only,,,,,https://www.walkerjoneschryslerjeepdodge.com/,,,,2026-12-06T00:51:51+00:00
+18723,251116,Acura of Baton Rouge,http://www.acuraofbatonrouge.com,2026-12-06T00:51:49+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:49+00:00
+18748,251471,Valencia Acura,http://www.valenciaacura.com,2026-12-06T00:51:52+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-06T00:51:52+00:00
+18767,118373,"James Matthews, Inc.",http://www.drivematthews.com,2026-12-06T00:51:52+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:52+00:00
+18787,60149,Planet Chrysler Jeep Dodge Ram,http://www.planetchryslerjeepdodge.net,2026-12-06T00:51:52+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:52+00:00
+18802,44771,Griffin's Hub Chrysler Jeep Dodge,http://www.griffinshubchryslerjeepdodge.com,2026-12-06T00:51:52+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:52+00:00
+18805,142,"Short-Redmond Ford of LaFollette, LLC",http://www.short-redmondford.net,2026-12-06T00:51:51+00:00,found_new_only,,,,,https://www.timshortfordoflafollette.com/,,,,2026-12-06T00:51:51+00:00
+18827,8155,"Marion Ford, Inc.",http://www.marionlincoln.com,2026-12-06T00:51:51+00:00,found_used_only,,,,,https://www.marionlincoln.com/,,,,2026-12-06T00:51:51+00:00
+70959,overture:bab63520-4a19-4f98-b6cb-33d3f65372af,Honda Powersports,https://sloansmotorcycle.com,2026-12-06T00:51:49+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:49+00:00
+71214,overture:3094fc27-121f-4895-b070-e3a556139f9c,Plateau Truck & Tractor,https://plateautruckandtractor.store,2026-12-06T00:51:51+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:51+00:00
+71612,overture:cc6b340e-f2cb-4997-b625-001db0904fc9,Sewell Motor Coach,https://sewellmotorcoach.com,2026-12-06T00:51:51+00:00,homepage_rate_limited,,,,,,rate_limited_http_429,,,2026-12-06T00:51:51+00:00
+71754,overture:9458a6ae-3d84-42ce-911e-09355ac957b0,United Motorsports and RV,https://unitedmotorsportsrv.com,2026-12-06T00:51:52+00:00,homepage_rate_limited,,,,,,rate_limited_http_429,,,2026-12-06T00:51:52+00:00
+71968,overture:139faa41-737e-4a39-970a-a332e029175f,Walls Auto Sales,https://wallsequipmentsales.com,2026-12-06T00:51:52+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:52+00:00
+72125,overture:f064771f-022b-4b9d-9c80-2eaadd7a6f5e,Payton Place Auto,https://paytonplaceauto.com,2026-12-06T00:51:49+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:49+00:00
+72198,overture:85203619-ab0e-4f8b-9956-4efff3a7200b,Dreyer Yamaha,https://dreyermotorsports.com,2026-12-06T00:51:52+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:52+00:00
+72315,overture:3b1602d2-0b41-4286-9b72-e4f6c48f9d52,Happy Campers RV Sales & Service,https://happyrvcampers.com,2026-12-06T00:51:49+00:00,homepage_rate_limited,,,,,,rate_limited_http_429,,,2026-12-06T00:51:49+00:00
+72474,overture:7cc93be1-da3b-437a-a5a7-2fd201f5b04c,Flat Out Motorcycles,https://flatoutmotorcycles.com,2026-12-06T00:51:52+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:52+00:00
+72644,overture:796cc99c-6cc9-4eb4-a50e-7b274844447f,Porsche Louisville,https://louisville.porsche.com,2026-12-06T00:51:52+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:52+00:00
+72905,overture:3d3db40f-79fb-4418-a1ef-2dfa2dc60a9c,Quaker Trace Tractor and Kawasaki,https://quakertracetractor.com,2026-12-06T00:51:52+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:52+00:00
+73363,overture:d5b3dcc6-2a89-4c44-9b32-f06a0b055cdc,Porsche Asheville,https://asheville.porsche.com,2026-12-06T00:51:49+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:49+00:00
+73384,overture:a0468df3-1196-4713-b6ee-26b17277c733,4x4 Country and Cub Cadet,https://4x4country.com,2026-12-06T00:51:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-06T00:51:54+00:00
+73480,overture:f25f0b00-e7b6-4053-a9d4-faaa1588a0a9,Porsche Greenville,https://greenville.porsche.com,2026-12-06T00:51:52+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:52+00:00
+73592,overture:305e8369-7b10-4598-9662-f5b2f911cbb1,Round About Auto,https://roundaboutauto.com,2026-12-06T00:51:53+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:53+00:00
+74863,overture:bd1c41d5-0f02-4c35-ac5c-2b392c1ca4f4,Porsche Cincinnati Kings,https://cincinnatikings.porsche.com,2026-12-06T00:51:53+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:53+00:00
+75125,overture:6940a297-27de-4e48-a6a4-9b0857edeb5a,Baxla Tractor Sales,https://baxlatractor.com,2026-12-06T00:51:49+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:49+00:00
+75442,overture:5e0562c7-bdd4-4016-9653-29d2d6c805c5,Porsche Dublin Service & Parts Department,https://porschedublin.com,2026-12-06T00:51:49+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:49+00:00
+76059,overture:d8666077-1154-4355-ac5f-909584cfb8ac,Porsche Columbus,https://columbus.porsche.com,2026-12-06T00:51:53+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:53+00:00
+76978,overture:5a745233-b348-4071-8a93-bb2bc5bd5ca2,McCullough Implement - Lowell,https://mcag.info,2026-12-06T00:51:53+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:53+00:00
+77358,overture:a7985736-b1e6-49ca-879e-58b5075d95ec,NWI Auto Credit,https://nwiautocredit.com,2026-12-06T00:51:53+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:53+00:00
+77368,overture:2beb3206-cb90-4827-a3fb-f19fad8c771a,Kennedy Auto Finance,https://kennedyautofinance.com,2026-12-06T00:51:53+00:00,homepage_rate_limited,,,,,,rate_limited_http_429,,,2026-12-06T00:51:53+00:00
+77480,overture:c3a520c3-a8df-4e6f-b6fc-9ef0678de0c5,Transit Motors,https://transitmotors.net,2026-12-06T00:51:54+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:54+00:00
+77718,overture:6f203701-1412-4775-a2db-4e78ca505cf0,Alliance RV,https://alliancerv.com,2026-12-06T00:51:54+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:54+00:00
+78026,overture:a7d5a270-0669-4081-accd-cc7111a0bdda,Porsche Lincolnwood,https://lincolnwood.porsche.com,2026-12-06T00:51:54+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:54+00:00
+79159,overture:208a05d6-fd0a-4000-8a54-9431e1ed88f3,Coia Sales Wellington,https://coiasales.com,2026-12-06T00:51:49+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:49+00:00
+79448,overture:1f1d6f46-21d9-4020-ba7c-de95543d79fb,Porsche Ann Arbor,https://annarbor.porsche.com,2026-12-06T00:51:56+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:56+00:00
+79652,overture:f118dcea-d9bb-46b5-841a-c35699111c90,Wadsworth Motorcars,https://wadsworthmotorcars.com,2026-12-06T00:51:56+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:56+00:00
+80098,overture:2dce6b57-8cfd-463d-91dc-6b10db406547,Porsche North Olmsted,https://porschenortholmsted.com,2026-12-06T00:51:54+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:54+00:00
+80125,overture:b57d652f-66e4-426f-ba29-b6f1cee7550d,Cleveland Auto Nation,https://clevelandautonation.com,2026-12-06T00:51:56+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:56+00:00
+80326,overture:12cea0f9-2364-40b5-b6dc-f94f0daaa2c2,Porsche Beachwood,https://porschebeachwood.com,2026-12-06T00:51:55+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:55+00:00
+80558,overture:4fd805de-9631-475b-a145-3ec2cc1fb82b,Porsche Okemos,https://porscheokemos.com,2026-12-06T00:51:55+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:55+00:00
+80639,overture:4de0b914-a8db-4fb5-9732-7da946430b67,Prime Time Auto Financing,https://primetimeautofinancing.com,2026-12-06T00:51:57+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:57+00:00
+81214,overture:bbd5216c-c882-4b03-958a-85d9019c0bdc,Empire Auto Collection,https://empireautocollection.com,2026-12-06T00:51:57+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:57+00:00
+81329,overture:52645a54-6ac4-4633-8a86-24bd48c875c1,"Twins Auto Sales, Inc.",https://twinsautosalesmi.com,2026-12-06T00:51:57+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:57+00:00
+81347,overture:267e27ef-5681-4505-8300-4c32279a11db,Morang Auto Sales,https://morangautosales.com,2026-12-06T00:51:49+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:49+00:00
+81361,overture:25bae28c-b131-4c11-b686-074b009fe150,F and M Auto Sales,https://fmauto1.com,2026-12-06T00:51:57+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:57+00:00
+81367,overture:77410bcb-99b0-4bb6-8f06-ba47564cb900,Best Of Michigan Auto Sales,https://bestofmichiganautosales.com,2026-12-06T00:51:57+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:57+00:00
+81500,overture:1e2663cb-dd60-4b99-a192-8d6f59482c57,The Motor Mall,https://themotormall.com,2026-12-06T00:51:49+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:49+00:00
+82026,overture:2e643dc2-f113-4690-abf0-20d057126c88,RV Value Mart Inc,https://rvvaluemart.com,2026-12-06T00:51:49+00:00,homepage_rate_limited,,,,,,rate_limited_http_429,,,2026-12-06T00:51:49+00:00
+82735,overture:44384c81-e737-48d3-8b2f-0292dc0e8ea6,Porsche Cary,https://cary.porsche.com,2026-12-06T00:51:57+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:57+00:00
+83167,overture:195d3327-ca63-442d-abf7-e8c957820cfa,Porsche Southpoint,https://southpoint.porsche.com,2026-12-06T00:51:55+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:55+00:00
+84979,overture:867c7e13-65fd-405d-8754-31b79ff1477a,Porsche Chantilly,https://porschechantilly.com,2026-12-06T00:51:55+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:55+00:00
+85125,overture:ed5d714a-686c-49e3-9f9c-61ff22c58c12,Porsche Tysons Corner,https://porschetysonscorner.com,2026-12-06T00:51:58+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:58+00:00
+85804,overture:9c254b1c-fec9-41da-a097-30fdb7488560,Porsche Virginia Beach,https://virginiabeach.porsche.com,2026-12-06T00:51:49+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:49+00:00
+85908,overture:6225cb3c-b852-44e5-ba31-c17b55171354,Porsche Annapolis,https://annapolis.porsche.com,2026-12-06T00:51:49+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:49+00:00
+86077,overture:d8289477-86a8-479b-ac84-bed8f9d5dfe2,Porsche Bethesda,https://bethesda.porsche.com,2026-12-06T00:51:50+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:50+00:00
+86081,overture:68752a5f-2b2c-47f3-881b-f127f734ad56,Porsche Silver Spring,https://silverspring.porsche.com,2026-12-06T00:51:50+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:50+00:00
+86499,overture:bfd1044a-49f5-46f2-b72e-d71492bb4444,Porsche Hunt Valley Service Center,https://porschehuntvalley.com,2026-12-06T00:51:56+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:56+00:00
+87355,overture:9f5c2f01-461e-44fa-8bf6-5771a3b90d09,Porsche Pittsburgh,https://pittsburgh.porsche.com,2026-12-06T00:51:50+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:50+00:00
+88189,overture:ce398dca-b233-4024-8fa7-658fc97bec1e,Porsche Buffalo,https://buffalo.porsche.com,2026-12-06T00:51:57+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:57+00:00
+88318,overture:8dd96f8b-1c2c-4c6b-ac4b-0f6632df3c3b,Porsche Mechanicsburg,https://porschemechanicsburg.com,2026-12-06T00:51:58+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:58+00:00
+89108,overture:bf45efec-12b7-4f07-80ee-a289a38c5625,Porsche Main Line,https://main-line.porsche.com,2026-12-06T00:51:58+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:58+00:00
+89440,overture:6ee35be7-90c3-41fb-922e-b211b1c3d5fe,Porsche Lehigh Valley,https://porschelehighvalley.com,2026-12-06T00:51:58+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:58+00:00
+89890,overture:399704bc-d5d0-4b23-8741-c2bbc5729ac9,Porsche Rochester,https://rochester.porsche.com,2026-12-06T00:51:57+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:57+00:00
+90284,overture:5160621f-2c4e-4e57-a114-8ad45bb59568,C.H. Waltz Sons,https://chwaltz.com,2026-12-06T00:51:58+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:58+00:00
+90783,overture:350a589e-dd0a-4780-bc2d-49d31cc72923,Porsche Syracuse,https://syracuse.porsche.com,2026-12-06T00:51:58+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:58+00:00
+91105,overture:bb6e90e1-098e-4e5a-afc2-fdf9a148cb1b,Porsche Princeton,https://princetonporsche.com,2026-12-06T00:51:51+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:51+00:00
+91342,overture:f51db558-6b25-4334-a620-2c599f01062c,Porsche Monmouth,https://porschemonmouth.com,2026-12-06T00:51:59+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:59+00:00
+91366,overture:703da18e-a61a-4084-ae89-38305bb3e2bd,Jersey Powersports,https://jerseypowersports.com,2026-12-06T00:51:59+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:59+00:00
+91415,overture:e092b3f5-8621-4eee-a5a6-1b488e235f40,Porsche Edison,https://edison.porsche.com,2026-12-06T00:51:52+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:52+00:00
+91902,overture:dd728541-ef72-46e5-a869-f11cc5eeb7ab,Bavarian Auto Gallery,https://bavarianautogallery.com,2026-12-06T00:51:58+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:58+00:00
+91923,overture:81d08b0a-8949-4d92-88c1-85e5632224fb,Porsche Brooklyn,https://porschebrooklyn.com,2026-12-06T00:51:59+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:59+00:00
+92637,overture:ac748d1b-4ad7-41d6-b833-62cdf8807d49,Porsche Manhattan,https://manhattanmotorcarsporsche.com,2026-12-06T00:51:58+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:58+00:00
+93031,overture:da7853f7-0b3a-4a7d-a9b7-ddf8da7fca70,Porsche Englewood,https://porscheenglewood.com,2026-12-06T00:51:52+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:52+00:00
+93559,overture:58f70601-05e7-49ce-88fc-48b0a0166ec6,Jack Daniels Porsche Parts Center,https://jackdanielsporsche.com,2026-12-06T00:51:59+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:59+00:00
+93633,overture:91a92f0e-05d8-4483-bb98-9cb726c6351e,Porsche White Plains,https://whiteplains.porsche.com,2026-12-06T00:51:54+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:54+00:00
+93797,overture:959670f3-b47c-4ae0-9913-f1f57ba23cd8,Arctic Adventures,https://arcticadventures.com,2026-12-06T00:51:59+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:59+00:00
+93945,overture:5109a6c5-53bd-46fd-a7f7-8f61a16bdfec,Porsche Greenwich,https://porschegreenwich.com,2026-12-06T00:52:00+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:52:00+00:00
+93986,overture:e9c29123-04fd-4da3-a01e-55bf494017ff,Porsche Danbury,https://porschedanbury.com,2026-12-06T00:52:01+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:52:01+00:00
+94017,overture:95024e94-4e6b-4b72-8497-b98b8a3cdf8b,Porsche Fairfield,https://porschefairfield.com,2026-12-06T00:52:01+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:52:01+00:00
+94663,overture:8416d7ce-2a1f-435c-a33b-177531e6fd40,Auto Gallery Inc,https://durandsmotorsports.com,2026-12-06T00:52:02+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:52:02+00:00
+94769,overture:fb5360ca-be0f-4c94-af3f-a148f565fcc0,Porsche Hartford,https://porschehartford.com,2026-12-06T00:51:58+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:58+00:00
+94826,overture:75d7ea36-f8cd-474f-bfc9-7ebca9bbb8f2,Porsche Warwick,https://porschewarwick.com,2026-12-06T00:52:02+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:52:02+00:00
+95557,overture:452ed5a4-43ec-4f78-88b4-977ff2fdcc4e,Porsche Westwood,https://porschewestwood.com,2026-12-06T00:51:54+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:54+00:00
+95641,overture:075d3775-95d2-40b5-9ce0-48bd188e397f,Porsche Boston,https://boston.porsche.com,2026-12-06T00:52:02+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:52:02+00:00
+95713,overture:9d0fc96c-1573-4f32-b4d0-f2b031571326,Porsche Burlington,https://burlington.porsche.com,2026-12-06T00:51:59+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:59+00:00
+96256,overture:9fadc684-d3f5-487a-a4a7-b63d4455ea15,Porsche Latham,https://porschecliftonpark.com,2026-12-06T00:52:02+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:52:02+00:00
+96335,overture:78947d2f-dd03-4659-bf3d-7cf217292369,Porsche Nashua,https://porschenashua.com,2026-12-06T00:51:54+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:54+00:00
+96696,overture:79a76929-10e1-4fe9-9118-a45ce9eb1dad,Best Auto and Truck,https://bestautoandtrucknh.com,2026-12-06T00:51:59+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:59+00:00
+97114,overture:67b24482-f816-448c-8637-744b0b49f6f4,Porsche Stratham,https://stratham.porsche.com,2026-12-06T00:52:00+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:52:00+00:00
+97521,overture:1bf1e7d5-0e2e-406a-9f7b-d5a9ede8525f,Snell Equipment,https://snellequipmentnny.com,2026-12-06T00:52:00+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:52:00+00:00
+97606,overture:6ff8837b-0af8-474e-93d7-75161f95b6b2,Dorr's Equipment Company,https://dorrsequipment.com,2026-12-06T00:51:54+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-06T00:51:54+00:00

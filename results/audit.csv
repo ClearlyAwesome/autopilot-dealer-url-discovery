@@ -176146,3 +176146,15 @@ Sheet Row,Source ID,Dealership,Website,Checked At UTC,Status,New Inventory URL,U
 23168,overture:c0b2f159-eccb-40fc-8fe5-6a7db29ac8f6,William Lehman Mitsubishi of Miami,https://lehmanmitsubishi.com,2026-12-07T21:40:44+00:00,robots_unavailable,,,,,,"robots_unavailable: HTTPSConnectionPool(host='lehmanmitsubishi.com', port=443): Max retries exceeded with url: /robots.t",,,2026-12-07T21:40:44+00:00
 39804,overture:45e522d9-0f7b-4a6a-a341-a51489a429e6,Porsche South Orlando,https://porschesouthorlando.com,2026-12-07T21:40:40+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-07T21:40:40+00:00
 56027,overture:c2dd469d-f768-4ab2-86fc-ad283b389164,Kent WA Car Guy,https://advantageautodirect.com,2026-12-07T21:40:45+00:00,robots_unavailable,,,,,,"robots_unavailable: HTTPSConnectionPool(host='advantageautodirect.com', port=443): Max retries exceeded with url: /robot",,,2026-12-07T21:40:45+00:00
+3785,116026,Sims Buick Gmc,http://www.simsgm.com,2026-12-07T23:45:07+00:00,no_matching_links,,,,,https://simsgm.com/,,,,2026-12-07T23:45:07+00:00
+3809,9456,Cavallin Inc,http://www.cavallininc.com,2026-12-07T23:45:07+00:00,no_matching_links,,,,,http://www.cavallininc.com/,,,,2026-12-07T23:45:07+00:00
+13234,59639,Kalscheur Garage,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=59639,2026-12-07T23:45:07+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-07T23:45:07+00:00
+13881,43338,Whitson-Morgan Motor Company,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=43338,2026-12-07T23:45:07+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-07T23:45:07+00:00
+14240,68419,Deter Motor Company,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=68419,2026-12-07T23:45:07+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-07T23:45:07+00:00
+16024,26913,Don Franklin Lebanon Chrysler Dodge Jeep Ram,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=26913,2026-12-07T23:45:07+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-07T23:45:07+00:00
+16475,63208,Vos Motor Sales,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=63208,2026-12-07T23:45:07+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-07T23:45:07+00:00
+16519,44874,Steve Winkler Chrysler,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=44874,2026-12-07T23:45:07+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-07T23:45:07+00:00
+24086,overture:f5886c65-13a6-4080-843d-657a24af2896,Coggins Motor Mall,https://asburyauto.com,2026-12-07T23:45:07+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-07T23:45:07+00:00
+24491,overture:08e6962b-eeef-44d9-9378-247f1d30fa39,Porsche Melbourne,https://porschemelbourne.com,2026-12-07T23:45:07+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-07T23:45:07+00:00
+24639,overture:e0a8616b-b707-4751-8334-0624030fd1be,#1 Prestige Auto Usa,https://prestigeautousa.com,2026-12-07T23:45:07+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-07T23:45:07+00:00
+56966,overture:68d2d900-cebb-408c-a356-f87cc461db1b,Fresh Sells Cars,https://ridewithprestige.com,2026-12-07T23:45:07+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-07T23:45:07+00:00

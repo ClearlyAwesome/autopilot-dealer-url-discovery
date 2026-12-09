@@ -8,6 +8,8 @@ on:
     paths:
       - 'src/repo_worker.py'
       - 'src/discover.py'
+      - 'src/phone_discovery.py'
+      - 'tests/test_phone_discovery.py'
       - '.github/workflows/discover.yml'
   workflow_dispatch:
     inputs:
@@ -83,6 +85,23 @@ jobs:
               break
             fi
           done
+      - name: Append approved-source and public-site dealership phone observations
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s tests -p 'test_phone_discovery.py' -v
+          python src/phone_discovery.py --web-batch 120 --workers 12
+          python src/integrity_check.py
+          python src/preservation_check.py
+          git add results/phones.csv results/phone_audit.csv results/phone_progress.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Append sourced dealership phones'
+            git fetch origin main
+            git diff --quiet HEAD^ origin/main -- data/ results/ || { echo 'Production changed; refusing stale phone write'; exit 1; }
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
       - name: Upload summary
         if: always()
         uses: actions/upload-artifact@v6

@@ -1,0 +1,18 @@
+{
+  "directory_count": 97645,
+  "with_phone": 76634,
+  "missing_phone": 21011,
+  "added_this_run": 76634,
+  "web_attempted_this_run": 120,
+  "status_counts": {
+    "source_added": 76612,
+    "robots_blocked": 35,
+    "published_unverified": 22,
+    "not_found": 7,
+    "fetch_unavailable": 54,
+    "redirect_mismatch": 2
+  },
+  "next_web_candidates": 20913,
+  "checked_at_utc": "2026-12-09T07:03:11+00:00",
+  "note": "Licensed directory and published website phone numbers are not dialability verified."
+}

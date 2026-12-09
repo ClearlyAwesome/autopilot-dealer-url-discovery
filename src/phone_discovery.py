@@ -51,7 +51,9 @@ def extract(html):
     for a in soup.select('a[href^="tel:"]'):
         number=phone(a.get("href",""))
         if number:
-            context=(a.get_text(" ",strip=True)+" "+(a.parent.get_text(" ",strip=True)[:65] if a.parent else "")).lower()
+            context=a.get_text(" ",strip=True).lower()
+            if not re.search(r"\b(sales|service|parts|fax)\b",context) and a.parent and len(a.parent.select('a[href^="tel:"]'))==1:
+                context+=" "+a.parent.get_text(" ",strip=True)[:65].lower()
             candidates.append((number,context))
     for script in soup.find_all("script",type="application/ld+json"):
         try: root=json.loads(script.string or script.get_text())

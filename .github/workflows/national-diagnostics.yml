@@ -6,8 +6,6 @@ on:
     paths:
       - 'src/national_diagnostics.py'
       - '.github/workflows/national-diagnostics.yml'
-  schedule:
-    - cron: '12 7 * * *'
 permissions:
   contents: read
 concurrency:

@@ -6,8 +6,6 @@ on:
     paths:
       - 'src/dmv_overture_match.py'
       - '.github/workflows/dmv-overture-match.yml'
-  schedule:
-    - cron: '24 */6 * * *'
 permissions:
   contents: read
 concurrency:

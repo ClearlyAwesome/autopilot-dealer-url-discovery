@@ -14,7 +14,7 @@ on:
       - 'src/promote_candidates.py'
       - '.github/workflows/national-seed.yml'
   schedule:
-    - cron: '17 */2 * * *'
+    - cron: '17 */6 * * *'
 permissions:
   contents: write
 concurrency:
@@ -54,9 +54,17 @@ jobs:
           else
             python src/promote_candidates.py --limit 1000
           fi
+      - name: Stage licensing and cross-match the same Overture snapshot
+        run: |
+          python src/dmv_acquire.py
+          python src/dmv_normalize.py
+          python src/dmv_reconcile.py
+          python src/dmv_overture_match.py
       - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: overture-us-candidates
-          path: expansion/
+          path: |
+            expansion/
+            dmv-staging/
           retention-days: 90

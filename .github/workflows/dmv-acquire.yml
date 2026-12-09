@@ -9,8 +9,6 @@ on:
       - 'src/dmv_reconcile.py'
       - 'tests/test_dmv_reconcile.py'
       - '.github/workflows/dmv-acquire.yml'
-  schedule:
-    - cron: '11,41 * * * *'
 permissions:
   contents: read
 concurrency:

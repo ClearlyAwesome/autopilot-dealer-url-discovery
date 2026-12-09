@@ -157,7 +157,7 @@ def main():
         "added_this_run":len(added),"web_attempted_this_run":len(audits),"status_counts":dict(stats),
         "next_web_candidates":max(0,len(pending)-len(audits)),"checked_at_utc":stamp,
         "note":"Licensed directory and published website phone numbers are not dialability verified."}
-    if added or audits:
+    if True:
         Path("results/phone_progress.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(report,sort_keys=True))
 if __name__=="__main__":main()

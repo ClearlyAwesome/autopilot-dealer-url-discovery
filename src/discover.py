@@ -333,6 +333,9 @@ class Result:
     contact_source: str = ""
     contact_role: str = ""
     contact_form: str = ""
+    main_phone: str = ""
+    sales_phone: str = ""
+    phone_source: str = ""
 
     def audit(self):
         return [str(self.number), self.row.get("Source ID", ""), self.row.get("Dealership", ""),
@@ -388,14 +391,24 @@ def inspect(number, row):
             out.status = "redirect_mismatch"
             return out
         emails, out.contact_form, contact_pages = public_contacts(html, actual)
-        if not emails and contact_pages:
+        from phone_discovery import extract
+        out.main_phone, out.sales_phone = extract(html)
+        if out.main_phone:
+            out.phone_source = actual
+        if (not emails or not out.main_phone) and contact_pages:
             try:
                 contact_html, contact_final = fetch(contact_pages[0])
                 if same_site(actual, contact_final):
-                    emails, nested_form, _ = public_contacts(contact_html, contact_final)
+                    nested_emails, nested_form, _ = public_contacts(contact_html, contact_final)
+                    if not out.main_phone:
+                        out.main_phone, out.sales_phone = extract(contact_html)
+                        if out.main_phone:
+                            out.phone_source = contact_final
+                    if not emails:
+                        emails = nested_emails
+                        if emails:
+                            out.contact_source = contact_final
                     out.contact_form = out.contact_form or nested_form or contact_final
-                    if emails:
-                        out.contact_source = contact_final
             except FetchError:
                 pass
         if emails:

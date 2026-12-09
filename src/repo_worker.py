@@ -94,7 +94,9 @@ def main():
     todo = [(number, row) for number, row in rows
             if eligible(number, row, history, now, lease_checked=number in lease_checked)]
     # Prioritize first-time coverage before retries; never waste the primary queue on repeat failures.
-    todo.sort(key=lambda item: (item[0] in history, item[0]))
+    phone_ids = {int(x["Sheet Row"]) for x in read_csv("results/phones.csv")}
+    contact_ids = {int(x["Sheet Row"]) for x in read_csv("results/contacts.csv") if x.get("Email") and x.get("Contact Form URL")}
+    todo.sort(key=lambda item: (item[0] in history, -sum(not item[1].get(k) for k in ("New Inventory URL", "Used Inventory URL", "Lease Specials URL")) - int(item[0] not in phone_ids) - int(item[0] not in contact_ids), item[0]))
     if args.partitions > 1:
         def partition(item):
             host = urlsplit(item[1].get('Website', '') or '').hostname or ''
@@ -143,6 +145,13 @@ def main():
         with output.open("x", encoding="utf-8") as f:
             json.dump([asdict(result) for result in checked], f)
         return
+    from phone_discovery import append, record, FIELDS as PHONE_FIELDS
+    phone_additions = []
+    for result in sorted(checked, key=lambda x: x.number):
+        if result.main_phone and result.number not in phone_ids:
+            phone_additions.append(record(str(result.number), result.row, result.main_phone, result.sales_phone, result.phone_source, "official_website", "published_unverified", result.checked))
+            phone_ids.add(result.number)
+    append("results/phones.csv", PHONE_FIELDS, phone_additions)
     contact_fields = ["Sheet Row", "Source ID", "Dealership", "Website", "Email", "Role", "Email Source URL", "Email Evidence", "Contact Form URL", "Checked At UTC", "Verification"]
     contact_rows = read_csv("results/contacts.csv")
     contacts = {int(x["Sheet Row"]): x for x in contact_rows if x.get("Sheet Row", "").isdigit()}

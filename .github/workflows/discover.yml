@@ -94,7 +94,7 @@ jobs:
           python src/phone_discovery.py --web-batch 120 --workers 12
           python src/integrity_check.py
           python src/preservation_check.py
-          git add results/phones.csv results/phone_audit.csv results/phone_progress.json
+          git add results/
           if ! git diff --cached --quiet; then
             git commit -m 'Append sourced dealership phones'
             git fetch origin main
@@ -107,6 +107,16 @@ jobs:
         uses: actions/upload-artifact@v6
         with:
           name: discovery-report-${{ github.run_number }}
-          path: results/
+          path: |
+            results/progress.json
+            results/PROGRESS.md
+            results/phone_progress.json
           if-no-files-found: ignore
+          retention-days: 30
+      - name: Preserve full results on failure or manual run
+        if: failure() || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v6
+        with:
+          name: full-discovery-report-${{ github.run_id }}
+          path: results/
           retention-days: 30

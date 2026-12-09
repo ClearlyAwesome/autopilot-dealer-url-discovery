@@ -33,6 +33,15 @@ def main():
             for field in fields:
                 if row.get(field) and row[field] != new[key].get(field):
                     raise RuntimeError(f"Changed existing {name} value: {key} {field}")
+    # Phone observations and attempts must remain strictly append-only.
+    for filename in ("results/phones.csv", "results/phone_audit.csv"):
+        exists_at_head = subprocess.run(["git", "cat-file", "-e", f"HEAD:{filename}"],
+                                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
+        if exists_at_head:
+            before = Counter(tuple(sorted(r.items())) for r in baseline(filename))
+            after = Counter(tuple(sorted(r.items())) for r in current(filename))
+            if before - after:
+                raise RuntimeError(f"Historical phone rows changed or disappeared: {filename}")
     subprocess.run(["git", "diff", "--exit-code", "HEAD", "--", "data/"], check=True)
     print("Historical audit rows, existing URLs, contacts and source files preserved")
 

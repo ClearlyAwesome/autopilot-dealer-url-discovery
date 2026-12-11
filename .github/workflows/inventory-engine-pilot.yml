@@ -28,5 +28,6 @@ jobs:
           node inventory-engine/normalize.test.mjs
           node inventory-engine/census.test.mjs
           node inventory-engine/pipeline.test.mjs
+          node inventory-engine/ingest.test.mjs
       - name: Reproduce local census
         run: node inventory-engine/run-census.mjs results/discoveries.csv "$RUNNER_TEMP/inventory-census"

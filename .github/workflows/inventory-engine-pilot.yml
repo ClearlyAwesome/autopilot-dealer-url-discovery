@@ -1,0 +1,32 @@
+name: Inventory engine offline checks
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths:
+      - 'inventory-engine/**'
+      - '.github/workflows/inventory-engine-pilot.yml'
+  pull_request:
+    paths:
+      - 'inventory-engine/**'
+      - '.github/workflows/inventory-engine-pilot.yml'
+permissions:
+  contents: read
+concurrency:
+  group: inventory-engine-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  offline-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Unit checks
+        run: |
+          node inventory-engine/normalize.test.mjs
+          node inventory-engine/census.test.mjs
+          node inventory-engine/pipeline.test.mjs
+      - name: Reproduce local census
+        run: node inventory-engine/run-census.mjs results/discoveries.csv "$RUNNER_TEMP/inventory-census"

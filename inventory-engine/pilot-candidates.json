@@ -1,0 +1,933 @@
+{
+  "sourceBlob": "2dd3fe80a1a86134a37f649de5c3e3e80dc49b2a",
+  "notice": "Candidates only; URL patterns are not platform identification or permission. No fetching authorized.",
+  "candidates": [
+    {
+      "dealerId": "29070",
+      "host": "1800toyotaland.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://www.1800toyotaland.com/new-vehicles/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:dfd2c0fd-5006-4a0c-909a-074953b01a5f",
+      "host": "1aautomart.net",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://1aautomart.net/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:58b228dd-87ec-4cc3-9a27-46106c5f5c30",
+      "host": "1stqualityautomall.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://1stqualityautomall.com/new-inventory/",
+        "https://1stqualityautomall.com/used-inventory/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:5d615d2c-a6e6-45ef-9f82-58f1c4046946",
+      "host": "280.chevyman.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://280.chevyman.com/searchnew.aspx",
+        "https://280.chevyman.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:86ecdb4b-cb16-4e41-be46-35b07d1e52ac",
+      "host": "2kauto.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.2kauto.com/used-cars"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:8af4ea72-b99d-49ca-a18f-470f3ae3949b",
+      "host": "accessmobilityvans.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.accessmobilityvans.com/inventory/used/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "CA139",
+      "host": "1stkia.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://www.1stkia.com/new-vehicles/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:cfa3b19b-ef7a-4e3f-8f9a-15ff64b67fab",
+      "host": "1aautoway.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://1aautoway.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:594ed35f-51b3-4e3c-a393-f46da3b844d5",
+      "host": "1upautomotive.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://www.1upautomotive.com/used-inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "19057",
+      "host": "355toyota.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.355toyota.com/searchnew.aspx",
+        "https://www.355toyota.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:33a40d83-8710-4a11-a98f-af28270dee0e",
+      "host": "360autosalesinc.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.360autosalesinc.com/pre-owned-cars"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:9e159097-8da0-47f0-b75e-3bc34a91f94d",
+      "host": "acuramarysvilleoh.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.acuramarysvilleoh.com/inventory/new"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "3037",
+      "host": "1stnissan.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://www.1stnissan.com/new-vehicles/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:b6020092-172b-447e-b3be-5871b7a6e8ad",
+      "host": "29motorco.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://29motorco.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:ef03f11e-5aa7-4027-9fb8-0d1c6ab5f1ee",
+      "host": "24-7motorcoachluxurysales.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://24-7motorcoachluxurysales.com/new-inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "60393",
+      "host": "495chryslerjeepdodge.net",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.495chryslerjeepdodge.net/searchnew.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:3b543198-d69f-42a9-901a-42488ce00046",
+      "host": "505motorsports.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.505motorsports.com/pre-owned-cars"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "251424",
+      "host": "acuraofbedfordhills.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "http://www.acuraofbedfordhills.com/inventory/new/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:c63cca60-663c-4075-9d42-8a6eb37a70fc",
+      "host": "2and92truckparts.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://2and92truckparts.com/used-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:8283f2dd-de98-4869-8c2b-a2138f9aa999",
+      "host": "380autogroup.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://380autogroup.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:bbe87fa9-28ae-47b3-bd62-4f05c7695dda",
+      "host": "411carline.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://www.411carline.com/used-inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:f2b37465-378e-47c3-bbad-1688182bdd0a",
+      "host": "abbyford.net",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.abbyford.net/searchnew.aspx",
+        "https://www.abbyford.net/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:5e599777-5c27-4b80-8ed0-8dec0a31c877",
+      "host": "605auto.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.605auto.com/pre-owned-cars"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "251298",
+      "host": "acuraofdenville.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.acuraofdenville.com/inventory/new"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:9dd581f8-243e-4b21-bd72-7d7873036928",
+      "host": "2kmotors.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://2kmotors.com/new-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:8d8b81e4-88de-486e-a34d-97472a6ff026",
+      "host": "384auto.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://384auto.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:cfbe6e3c-7131-4e1d-aa7f-ae808a6cdc1b",
+      "host": "4csautobroker.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://4csautobroker.com/used-inventory/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "114145",
+      "host": "abchevy.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.abchevy.com/searchnew.aspx",
+        "https://www.abchevy.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:aff97c91-58c5-45f8-b7f4-408e09d6838f",
+      "host": "727car.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.727car.com/pre-owned-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "251539",
+      "host": "acuraoffremont.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.acuraoffremont.com/inventory/new"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:e5c6a2aa-cfe6-4305-a6b4-0566ec4e57f6",
+      "host": "66autosales.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://66autosales.com/new-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:58cc5d1d-d8df-4b0f-8df8-e3e791ff71d9",
+      "host": "407motorgroup.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://407motorgroup.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:ffaf070c-c78b-4bc6-a700-bc0977e8eba9",
+      "host": "81trailersales.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://www.81trailersales.com/new-inventory",
+        "https://www.81trailersales.com/used-inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "112093",
+      "host": "abelgm.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.abelgm.com/searchnew.aspx",
+        "https://www.abelgm.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:7b315364-359a-41e9-96e7-96a168f1ba3d",
+      "host": "865autos.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.865autos.com/pre-owned-cars"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "251050",
+      "host": "acuraofglendale.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.acuraofglendale.com/inventory/new",
+        "https://www.acuraofglendale.com/inventory/used"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:b3eabb4f-d568-4dc4-82f8-e95f35a5ad12",
+      "host": "abwautos.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://abwautos.com/new-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:df06708a-2df1-49d1-91d3-f291882c83fc",
+      "host": "582autosales.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://582autosales.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:1d3339a7-4306-4d75-b680-d7c0ed2b3a79",
+      "host": "a1phxmotors.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://a1phxmotors.com/new-inventory/",
+        "https://a1phxmotors.com/used-inventory/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "5026",
+      "host": "aberleford.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.aberleford.com/searchnew.aspx",
+        "https://www.aberleford.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:b2b2c034-f925-42b2-83e0-d3a11a5914b4",
+      "host": "92powersports.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://92powersports.com/pre-owned-inventory/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:82eaed80-b472-4606-ac62-0960a63ce02b",
+      "host": "acuraofmelbourne.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.acuraofmelbourne.com/inventory/new"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:574da16b-7ec4-40e9-ada0-a2d40a64f99b",
+      "host": "addisonautoplex.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://addisonautoplex.com/new-vehicles",
+        "https://addisonautoplex.com/used-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:3bd33ed0-d748-4db8-b61f-df0d17c85139",
+      "host": "696cars.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://696cars.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:8613ca18-799d-4439-a9fb-7fd8fe939d9c",
+      "host": "aagokc.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://aagokc.com/new-inventory/",
+        "https://aagokc.com/used-inventory/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "119365",
+      "host": "aberstruckcenter.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.aberstruckcenter.com/searchnew.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:f023e6d1-3808-4500-92d3-aeef949a67ba",
+      "host": "abram-motors.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.abram-motors.com/pre-owned-cars"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "26145",
+      "host": "adamsjeepofmaryland.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.adamsjeepofmaryland.com/inventory/new"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:09cc44fc-6bb8-4c2b-94f9-5e9b7aa1ee51",
+      "host": "adelanteautos.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://adelanteautos.com/new-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:706147eb-3e91-4f00-b1e3-d178e0825a22",
+      "host": "772motors.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://772motors.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:8b451983-be86-4fce-90e6-7c982604fbbc",
+      "host": "aaroncdjr.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://www.aaroncdjr.com/new-inventory/index.htm",
+        "https://www.aaroncdjr.com/used-inventory/index.htm"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "190",
+      "host": "academyforddealer.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.academyforddealer.com/searchnew.aspx",
+        "https://www.academyforddealer.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:c47af111-fb05-43bf-bc0c-b45d263680ce",
+      "host": "adirondackpowersports.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.adirondackpowersports.com/Pre-Owned-Inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:e206a42c-1a4c-45d8-8fe0-1a8eb418b689",
+      "host": "albanytoyota.net",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.albanytoyota.net/inventory/new"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "31173",
+      "host": "advantagetoyotany.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://www.advantagetoyotany.com/new-vehicles/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:a4bb604e-6b80-40bf-9de7-c10fc6e159e3",
+      "host": "809motors.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://809motors.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:3aa96ee3-a7a6-45e9-8b48-a68f2515397b",
+      "host": "aaronchevy.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://www.aaronchevy.com/new-inventory/index.htm",
+        "https://www.aaronchevy.com/used-inventory/index.htm"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:5d5ec3e2-3f12-48be-9ae4-778d6cb34c18",
+      "host": "acadianadodge.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.acadianadodge.com/searchnew.aspx",
+        "https://www.acadianadodge.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:42bc734e-aa6e-46f7-91c7-ae758dcfbdf0",
+      "host": "aemotorstx.net",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.aemotorstx.net/pre-owned-cars"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:39231530-729a-43b3-b93c-b92fedad66f2",
+      "host": "alfaromeoec.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.alfaromeoec.com/inventory/new/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:0b301ae4-f0ea-496f-9ade-a99fed4be7ed",
+      "host": "allrydeauto.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://allrydeauto.com/new-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:b8238f2e-9305-4b8b-9401-ee5e0fca3a6d",
+      "host": "909autosale.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://www.909autosale.com/inventory/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:fafcab2e-3770-4736-b827-7dedba45c493",
+      "host": "acreditusa.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://acreditusa.com/used-inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:aa0f11a2-06de-4588-8ce0-a945cc3aafaa",
+      "host": "acadianamazda.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.acadianamazda.com/searchnew.aspx",
+        "https://www.acadianamazda.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:193f1912-a2fa-43fd-8d79-90cd2a662d38",
+      "host": "akkawimotor.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.akkawimotor.com/pre-owned-cars"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:b3bb1fb2-a97f-44fc-b0d1-43ba514e4e32",
+      "host": "alfaromeoglenview.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.alfaromeoglenview.com/inventory/new/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:005e694f-0e8f-4a23-a5e9-f6b23675765a",
+      "host": "ameliaautomart.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://ameliaautomart.com/new-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:d59727da-3c34-41df-9e71-2c6a82afe840",
+      "host": "936auto.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://936auto.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:6b9506c1-2dd3-4d27-81ba-2afb67f48b54",
+      "host": "acuraofpembrokepines.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://www.acuraofpembrokepines.com/new-inventory/index.htm",
+        "https://www.acuraofpembrokepines.com/used-inventory/index.htm"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:a4ec4bee-4028-48e1-b3be-25e56d8541c7",
+      "host": "acraauto.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.acraauto.com/searchnew.aspx",
+        "https://www.acraauto.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:3bdedf98-6edb-4bc4-84a2-f236505239fe",
+      "host": "alphaautoplex.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.alphaautoplex.com/pre-owned-cars"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:40f98e5b-9dd5-4e68-9d0a-fe313cb5aefe",
+      "host": "alfaromeomarietta.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.alfaromeomarietta.com/inventory/new/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:dfd92551-240c-4641-a9be-c802c12100d4",
+      "host": "andersonsautomall.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://andersonsautomall.com/new-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:b6972b34-f365-4d3e-a69a-c1d61105231e",
+      "host": "a-1selectauto.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://a-1selectauto.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "251225",
+      "host": "acuraofspringfield.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://www.acuraofspringfield.com/new-inventory/",
+        "https://www.acuraofspringfield.com/used-inventory/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "23340",
+      "host": "acraautomotivegroup.net",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.acraautomotivegroup.net/searchnew.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:c2ec7cf6-7e93-435b-b67c-a1e67bff3998",
+      "host": "alvarezforeigncarsllc.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.alvarezforeigncarsllc.com/pre-owned-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "42174",
+      "host": "allenmellododgenashua.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.allenmellododgenashua.com/inventory/new"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:86f4b851-1233-440e-915c-b6d841a668ca",
+      "host": "anthonyyatesautomotive.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://anthonyyatesautomotive.com/new-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:ce0c7f5d-7838-4253-8e8c-7ed032c822c8",
+      "host": "a1crawfordmotorsinc.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://a1crawfordmotorsinc.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:c2a0fb94-5805-4784-bc7d-2518a542595b",
+      "host": "acuraoverlandpark.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://www.acuraoverlandpark.com/new-inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "289092",
+      "host": "actionchevy.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.actionchevy.com/searchnew.aspx",
+        "https://www.actionchevy.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:ecef0e5e-cbb0-4bd3-94aa-1273e8cb2e6a",
+      "host": "alwaysmotors.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.alwaysmotors.com/pre-owned-cars"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:ca70f24e-aaa1-449d-a40d-a3d1cd310325",
+      "host": "allstarfordstonewall.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.allstarfordstonewall.com/inventory/new"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:34720096-ac9a-47c1-a1ab-3185afd3fe12",
+      "host": "anythingautomotive.net",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://anythingautomotive.net/new-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:b1ccbf5a-4dc0-46fa-9a70-662590e0c4e6",
+      "host": "a1usedcarsvictoria.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://a1usedcarsvictoria.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:eece30a4-463a-450e-91db-95bb870b3982",
+      "host": "advantagervs.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://www.advantagervs.com/new-inventory/",
+        "https://www.advantagervs.com/used-inventory/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "160796",
+      "host": "actionofdothan.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.actionofdothan.com/searchnew.aspx",
+        "https://www.actionofdothan.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:50047b80-8d5a-43a3-8e25-0a2a00ce8c2a",
+      "host": "americanmotors-oc.com",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.americanmotors-oc.com/pre-owned-cars"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "6259",
+      "host": "alphornford.net",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.alphornford.net/inventory/new"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:3dcbf4f6-f80b-4745-ae30-2bd71e23c513",
+      "host": "arizonaclassiccarsales.com",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://arizonaclassiccarsales.com/new-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:3f14604b-308d-4dc0-bc79-c0d957c485cd",
+      "host": "a2z651.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://a2z651.com/inventory"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:2291db82-0ab2-43be-a728-4c590384cbeb",
+      "host": "aircitymotors.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://aircitymotors.com/new-inventory/",
+        "https://aircitymotors.com/used-inventory/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "20114",
+      "host": "actontoyota.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.actontoyota.com/searchnew.aspx",
+        "https://www.actontoyota.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:974b6c30-670b-4e66-9e17-8ee8630b4126",
+      "host": "apexcars.net",
+      "shape": "generic_category",
+      "urls": [
+        "https://www.apexcars.net/pre-owned-cars"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:513f5ff2-49ed-4c89-a6df-411161de9e46",
+      "host": "amarillomitsubishi.com",
+      "shape": "inventory_slash",
+      "urls": [
+        "https://www.amarillomitsubishi.com/inventory/new"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:87ed1c60-d04f-4c8e-9836-60e5ffd5428b",
+      "host": "arkansasdirectauto.net",
+      "shape": "vehicles_slug",
+      "urls": [
+        "https://arkansasdirectauto.net/new-vehicles"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:1be1703d-5c4b-42b7-8614-7b2709d0c41d",
+      "host": "aaimportscars.com",
+      "shape": "generic_inventory",
+      "urls": [
+        "https://www.aaimportscars.com/inventory/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "overture:c422f67d-fb9b-413b-9a42-e884d61c9483",
+      "host": "airportautosaleskilleen.com",
+      "shape": "inventory_index",
+      "urls": [
+        "https://airportautosaleskilleen.com/new-inventory/",
+        "https://airportautosaleskilleen.com/used-inventory/"
+      ],
+      "access": "unknown"
+    },
+    {
+      "dealerId": "251192",
+      "host": "acuraofpeabody.com",
+      "shape": "search_aspx",
+      "urls": [
+        "https://www.acuraofpeabody.com/searchnew.aspx",
+        "https://www.acuraofpeabody.com/searchused.aspx"
+      ],
+      "access": "unknown"
+    }
+  ]
+}

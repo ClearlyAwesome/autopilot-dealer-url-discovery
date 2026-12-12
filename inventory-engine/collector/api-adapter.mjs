@@ -10,8 +10,19 @@ export function adaptOleBen(payload){
  if(!Array.isArray(rows))throw Error('Unexpected Ole Ben schema');
  return rows.map(v=>({vin:v.vin,year:v.year,make:v.make,model:v.model,trim:v.trim,price:v.price,mileage:v.mileage,url:v.url,status:'unknown'}));
 }
+function condition(v){const s=typeof v==='string'?v.toLowerCase().trim():'';return ['n','new'].includes(s)?'new':['u','used','pre-owned'].includes(s)?'used':s==='cpo'?'cpo':null;}
+export function adaptReedGraff(payload,dealerId){
+ if(!Array.isArray(payload)||!dealerId)throw Error('Reed Graff dealer scope required');
+ return payload.filter(v=>String(v.dealer_id)===String(dealerId)).map(v=>({vin:v.vin,stock:v.stock,year:v.year,make:v.make,model:v.model,trim:v.trim,price:v.current_price,mileage:v.mileage,condition:condition(v.new_used),status:v.sold_at?'sold':v.active===true?'available':'unknown'}));
+}
+export function adaptRemora(payload){
+ const rows=Array.isArray(payload?.vehicles)?payload.vehicles:Array.isArray(payload?.results)?payload.results:Array.isArray(payload?.data)?payload.data:Array.isArray(payload?.items)?payload.items:Array.isArray(payload?.listings)?payload.listings:null;
+ if(!rows)throw Error('Unexpected Remora schema');
+ return rows.map(v=>({vin:v.vin,stock:v.stock_number,year:v.year,make:v.make,model:v.model,trim:v.trim,price:v.price_currency==='USD'?v.price:null,mileage:v.mileage,condition:condition(v.condition),status:['available','in_stock','instock'].includes(String(v.availability).toLowerCase())?'available':String(v.availability).toLowerCase()==='sold'?'sold':'unknown',url:v.url,photos:Array.isArray(v.images)?v.images.filter(x=>typeof x==='string'):[]}));
+}
 export function ingestApiPage(registry,request,provider,payload){
- const adapters={irvine:adaptIrvine,'ole-ben':adaptOleBen};
+ const source=registry.find(s=>s.sourceId===request.sourceId);
+ const adapters={irvine:adaptIrvine,'ole-ben':adaptOleBen,remora:adaptRemora,'reed-graff':p=>adaptReedGraff(p,source?.providerDealerId)};
  if(!Object.hasOwn(adapters,provider))throw Error('Provider schema not yet verified');
  return ingestSnapshot(registry,request,{status:200,format:'feed',body:adapters[provider](payload),mapping});
 }

@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {adaptIrvine,adaptOleBen,ingestApiPage,remoraReadOperations} from './api-adapter.mjs';
+import {adaptIrvine,adaptOleBen,adaptReedGraff,adaptRemora,ingestApiPage,remoraReadOperations} from './api-adapter.mjs';
 const v={vin:'1M8GDM9AXKP042788',isNew:false,isSold:false,pricing:{internetPrice:23000,salePrice:21000},mileage:10000};
 const p={items:[v],pagination:{page:1,total:1}};
 assert.equal(adaptIrvine(p)[0].price,21000);
@@ -8,4 +8,9 @@ assert.equal(adaptOleBen([v])[0].status,'unknown');
 assert.throws(()=>ingestApiPage([],{},'irvine',p));
 assert.throws(()=>ingestApiPage([],{},'remora',p));
 assert.deepEqual(remoraReadOperations({openapi:'3.1.0',paths:{'/search':{get:{operationId:'search_inventory'}},'/lead':{post:{operationId:'submitLead'}}}}).map(x=>x.path),['/search']);
+assert.equal(adaptReedGraff([{...v,dealer_id:1,new_used:'N',active:true},{...v,dealer_id:2}],1).length,1);
+assert.equal(adaptReedGraff([{...v,dealer_id:1,new_used:'N',active:true}],1)[0].condition,'new');
+assert.throws(()=>adaptReedGraff([],null));
+assert.equal(adaptRemora({vehicles:[{...v,condition:'Used',price:12000,price_currency:'USD'}]})[0].price,12000);
+assert.equal(adaptRemora({vehicles:[{...v,price:12000,price_currency:'CAD'}]})[0].price,null);
 console.log('PASS API adapter and Remora read-only schema selection');

@@ -27,7 +27,11 @@ function ingestSnapshot(registry,request,snapshot) {
  }
  if(snapshot.format!=='html'||s.kind!=='permitted_page')throw Error('Approved HTML source required');
  const {documents,malformed}=extractJsonLd(html);
- const normalized=normalizeInventory({dealerId:s.dealerId,access:'permitted_page',sourceUrl:request.url},documents,request.observedAt);
+ let normalized=normalizeInventory({dealerId:s.dealerId,access:'permitted_page',sourceUrl:request.url},documents,request.observedAt);
+ // Use Extruct microdata as a conservative fallback when no JSON-LD VIN is present.
+ if(!normalized.diagnostics.candidates && Array.isArray(snapshot.structured?.microdata)){
+   normalized=normalizeInventory({dealerId:s.dealerId,access:'permitted_page',sourceUrl:request.url},snapshot.structured.microdata,request.observedAt);
+ }
  const rows=normalized.records.map(r=>({VIN:r.vin,Stock:r.stockNumber,Year:r.year,Make:r.make,Model:r.model,Trim:r.trim,Price:r.price,Mileage:r.mileage,URL:r.listingUrl,Status:/\/InStock$/i.test(r.availability||'')?'available':/\/SoldOut$/i.test(r.availability||'')?'sold':'unknown'}));
  const mapping={vin:'VIN',stock:'Stock',year:'Year',make:'Make',model:'Model',trim:'Trim',price:'Price',mileage:'Mileage',listingUrl:'URL',status:'Status'};
  const batch=importFeed(rows,mapping,registry,{...request,currency:'USD',mileageUnit:'mi'});

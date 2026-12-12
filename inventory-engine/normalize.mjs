@@ -17,7 +17,11 @@ function normalizeInventory(source, payload, observedAt) {
         const mileage = x.mileageFromOdometer;
         const currency = str(offer?.priceCurrency);
         const url = str(x.url) || str(offer?.url);
-        const row = {dealerId:source.dealerId,vin,stockNumber:str(x.sku),year:num(x.vehicleModelDate),make:str(x.brand?.name)||str(x.brand),model:str(x.model),trim:str(x.vehicleConfiguration),price:currency==="USD"?num(offer?.price):null,currency:currency==="USD"?"USD":null,mileage:["SMI","MI","mi"].includes(mileage?.unitCode)||mileage?.unitText==="miles"?num(mileage?.value):null,listingUrl:url&&/^https?:\/\//i.test(url)?url:null,availability:str(offer?.availability),sourceUrl:source.sourceUrl,observedAt,adapterVersion:"jsonld-v0.1"};
+        const conditionValue=str(offer?.itemCondition)||str(x.itemCondition)||"";
+        const condition=/^(?:https?:\/\/schema\.org\/)?NewCondition$/i.test(conditionValue)?"new":/^(?:https?:\/\/schema\.org\/)?UsedCondition$/i.test(conditionValue)?"used":null;
+        const photoValues=Array.isArray(x.image)?x.image:[x.image];
+        const photoUrls=[...new Set(photoValues.map(v=>str(v)||str(v?.contentUrl)||str(v?.url)).filter(v=>v&&/^https:\/\/[a-z0-9.-]+\/[^\s]*$/i.test(v)))].slice(0,50);
+        const row = {condition,photoUrls,dealerId:source.dealerId,vin,stockNumber:str(x.sku),year:num(x.vehicleModelDate),make:str(x.brand?.name)||str(x.brand),model:str(x.model),trim:str(x.vehicleConfiguration),price:currency==="USD"?num(offer?.price):null,currency:currency==="USD"?"USD":null,mileage:["SMI","MI","mi"].includes(mileage?.unitCode)||mileage?.unitText==="miles"?num(mileage?.value):null,listingUrl:url&&/^https?:\/\//i.test(url)?url:null,availability:str(offer?.availability),sourceUrl:source.sourceUrl,observedAt,adapterVersion:"jsonld-v0.1"};
         if(conflicts.has(vin)) duplicate++;
         else if(results.has(vin)){duplicate++;if(JSON.stringify(results.get(vin))!==JSON.stringify(row)){results.delete(vin);conflicts.add(vin);}}
         else results.set(vin,row);

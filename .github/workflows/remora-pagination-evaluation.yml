@@ -1,4 +1,4 @@
-name: Remora pagination and photo evaluation
+name: Remora expanded catalog and photo evaluation
 on:
   push:
     branches: [inventory-engine-pilot]
@@ -8,7 +8,7 @@ permissions:
 jobs:
   evaluate:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
       - run: python inventory-engine/collector/remora-pagination.py

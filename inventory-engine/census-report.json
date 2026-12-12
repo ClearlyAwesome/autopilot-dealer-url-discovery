@@ -1,0 +1,34 @@
+{
+  "sourceBlob": "2dd3fe80a1a86134a37f649de5c3e3e80dc49b2a",
+  "totalCsvRows": 11508,
+  "rowsWithUrls": 11437,
+  "rawUrls": 18013,
+  "distinctSourceIds": 11330,
+  "missingId": 0,
+  "duplicateIdRows": 107,
+  "categoryCandidateHosts": 5326,
+  "distinctCandidateUrls": 8255,
+  "candidateDealerHostPairs": 5327,
+  "buckets": {
+    "category_candidate": 8256,
+    "manual_review": 4204,
+    "likely_partial_or_noninventory": 1125,
+    "query_review": 1916,
+    "invalid_or_cross_host": 2092,
+    "likely_vehicle_detail": 403,
+    "condition_mismatch": 17
+  },
+  "routeShapes": {
+    "inventory_slash": 811,
+    "search_aspx": 5507,
+    "other": 4221,
+    "unknown": 5536,
+    "inventory_index": 922,
+    "vehicles_slug": 330,
+    "generic_category": 334,
+    "generic_inventory": 352
+  },
+  "pilotCandidateCount": 100,
+  "verifiedWebsiteProviders": 0,
+  "authorizationEstablished": 0
+}

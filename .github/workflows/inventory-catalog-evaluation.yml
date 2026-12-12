@@ -1,4 +1,4 @@
-name: Full catalog evaluation
+name: Full catalog and photo coverage evaluation
 on:
   push:
     branches: [inventory-engine-pilot]
@@ -11,4 +11,5 @@ jobs:
     timeout-minutes: 4
     steps:
       - uses: actions/checkout@v4
+      - run: node inventory-engine/collector/api-adapter.test.mjs
       - run: python inventory-engine/collector/catalog-evaluation.py

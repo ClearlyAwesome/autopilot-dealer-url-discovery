@@ -78,8 +78,14 @@ class InventorySpider(scrapy.Spider):
             yield scrapy.Request(f"https://{p.netloc}/robots.txt", callback=self.robots_checked,
                 errback=self.failed, cb_kwargs={"source": source}, meta={"handle_httpstatus_all": True, "dont_obey_robotstxt": True})
     def record(self, source, url, status, body="", blocked=False, reason=None):
+        structured = None
+        if body and status == 200 and not blocked:
+            try:
+                structured = metadata(body, url)
+            except Exception:
+                reason = "structured_metadata_error"
         self.sink.append({"request":{"sourceId":source["sourceId"],"url":url,"observedAt":now()},
-            "snapshot":{"format":"html","status":status,"body":body,"challenge":blocked},
+            "snapshot":{"format":"html","status":status,"body":body,"challenge":blocked,"structured":structured},
             "state":source["state"],"collectorReason":reason})
     def robots_checked(self, response, source):
         # Explicitly fail closed if the robots policy cannot be read.

@@ -1,0 +1,41 @@
+{
+  "notice": "Documented interfaces for read-only technical evaluation. No bulk redistribution rights inferred; no automatic production activation.",
+  "sources": [
+    {
+      "id": "ole-ben",
+      "docs": "https://olebenfranklinmotors.com/developers",
+      "url": "https://olebenfranklinmotors.com/api/public/v1/inventory/all",
+      "status": "previously_evaluated",
+      "priorValidVins": 244
+    },
+    {
+      "id": "irvine",
+      "docs": "https://irvineautohub.com/api-docs",
+      "url": "https://irvineautohub.com/api/v1/inventory?page=1&pageSize=5",
+      "status": "evaluation"
+    },
+    {
+      "id": "reed-graff",
+      "docs": "https://www.reedgraff.com/docs",
+      "url": "https://rgapi-fyo5.onrender.com/inventory?limit=5&offset=0",
+      "status": "evaluation"
+    },
+    {
+      "id": "dealersway",
+      "docs": "https://docs.dealersway.com/developers/public-inventory-feed/",
+      "status": "dealer_slug_and_scope_needed"
+    }
+  ],
+  "remora": {
+    "docs": "https://remora.com/ai-visibility",
+    "directory": "https://webmcp.com/platforms/remora/tools",
+    "directoryReportedSites": 115,
+    "discoveryPath": "/agentic/openapi.json",
+    "sampleHosts": [
+      "www.abhonda.com",
+      "www.perkinsmotors.com",
+      "forestlake.furymotors.com"
+    ],
+    "status": "schema_evaluation_only"
+  }
+}

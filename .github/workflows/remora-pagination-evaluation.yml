@@ -1,0 +1,14 @@
+name: Remora pagination and photo evaluation
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/remora-pagination-evaluation.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python inventory-engine/collector/remora-pagination.py

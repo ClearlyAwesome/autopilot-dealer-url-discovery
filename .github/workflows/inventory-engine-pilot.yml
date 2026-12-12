@@ -39,6 +39,7 @@ jobs:
           node inventory-engine/pipeline.test.mjs
           node inventory-engine/ingest.test.mjs
           node inventory-engine/collector/state-coverage.test.mjs
+          node inventory-engine/collector/dealer-csv.test.mjs
       - name: Reproduce local census
         run: node inventory-engine/run-census.mjs results/discoveries.csv "$RUNNER_TEMP/inventory-census"
       - name: Report directory geography (not live inventory)

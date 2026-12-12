@@ -32,8 +32,8 @@ function ingestSnapshot(registry,request,snapshot) {
  if(!normalized.diagnostics.candidates && Array.isArray(snapshot.structured?.microdata)){
    normalized=normalizeInventory({dealerId:s.dealerId,access:'permitted_page',sourceUrl:request.url},snapshot.structured.microdata,request.observedAt);
  }
- const rows=normalized.records.map(r=>({VIN:r.vin,Stock:r.stockNumber,Year:r.year,Make:r.make,Model:r.model,Trim:r.trim,Price:r.price,Mileage:r.mileage,URL:r.listingUrl,Status:/\/InStock$/i.test(r.availability||'')?'available':/\/SoldOut$/i.test(r.availability||'')?'sold':'unknown'}));
- const mapping={vin:'VIN',stock:'Stock',year:'Year',make:'Make',model:'Model',trim:'Trim',price:'Price',mileage:'Mileage',listingUrl:'URL',status:'Status'};
+ const rows=normalized.records.map(r=>({VIN:r.vin,Stock:r.stockNumber,Year:r.year,Make:r.make,Model:r.model,Trim:r.trim,Condition:r.condition,Photos:r.photoUrls,Price:r.price,Mileage:r.mileage,URL:r.listingUrl,Status:/\/InStock$/i.test(r.availability||'')?'available':/\/SoldOut$/i.test(r.availability||'')?'sold':'unknown'}));
+ const mapping={vin:'VIN',stock:'Stock',year:'Year',make:'Make',model:'Model',trim:'Trim',condition:'Condition',photos:'Photos',price:'Price',mileage:'Mileage',listingUrl:'URL',status:'Status'};
  const batch=importFeed(rows,mapping,registry,{...request,currency:'USD',mileageUnit:'mi'});
  return {...batch,records:batch.records.map(r=>({...r,adapterVersion:'html-jsonld-v0.1'})),diagnostics:{...normalized.diagnostics,malformedJsonLd:malformed,parsedDocuments:documents.length},status:batch.records.length?'observed':malformed?'parse_error':normalized.diagnostics.candidates?'no_valid_records':'unexplained_zero'};
 }

@@ -15,7 +15,7 @@ def rows_of(p):
     raise ValueError("rows missing")
 def evaluate():
     rows=[]; seen=set(); reported=None; pages=0; reason="pilot_limit"
-    for page in range(1,5):
+    for page in range(1,17):
         try:
             p=catalog.read(f"{BASE}?page={page}&per_page=25")
             batch=rows_of(p)
@@ -30,10 +30,10 @@ def evaluate():
             if ids & seen: reason="overlapping_pages"; break
             seen.update(ids); rows.extend(batch); pages+=1
             if not batch or page>=totals.get("total_pages",999): reason="end_of_pages"; break
-            if page<4: time.sleep(3)
+            if page<16: time.sleep(5)
         except HTTPError as e:
             reason=f"http_{e.code}_stop"; break
         except (URLError,TimeoutError,ValueError,TypeError) as e:
             reason=type(e).__name__; break
-    print(json.dumps({"source":"remora-forestlake","pagesAccepted":pages,"providerReportedTotal":reported,"stopReason":reason,"completeSnapshot":False,**catalog.summary(rows),"productionDisplayEnabled":False}))
+    print(json.dumps({"source":"remora-forestlake","pagesAccepted":pages,"providerReportedTotal":reported,"stopReason":reason,"completeSnapshot":reason=="end_of_pages" and reported is not None and len(rows)==reported and len(seen)==reported,**catalog.summary(rows),"productionDisplayEnabled":False}))
 if __name__=="__main__": evaluate()

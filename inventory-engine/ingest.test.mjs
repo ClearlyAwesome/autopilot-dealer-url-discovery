@@ -1,15 +1,15 @@
 import assert from 'node:assert/strict';
 import {extractJsonLd,ingestSnapshot,processSnapshots} from './ingest.mjs';
 const now='2026-12-11T00:00:00Z', url='https://example.invalid/searchused.aspx';
-const source={sourceId:'fixture-page',dealerId:'synthetic',status:'approved',kind:'permitted_page',evidenceRef:'fixture only',approvedBy:'test',consumerDisplay:true,automatedCollection:true,urls:[url],expiresAt:'2027-01-01T00:00:00Z'};
+const source={sourceId:'fixture-page',dealerId:'synthetic',status:'approved',kind:'permitted_page',evidenceRef:'fixture only',approvedBy:'test',consumerDisplay:true,photoDisplay:true,automatedCollection:true,urls:[url],expiresAt:'2027-01-01T00:00:00Z'};
 const registry=[source],request={sourceId:source.sourceId,url,observedAt:now};
-const car={'@type':'Car',vehicleIdentificationNumber:'1M8GDM9AXKP042788',brand:{name:'Fixture'},model:'Test',offers:{price:21000,priceCurrency:'USD',availability:'https://schema.org/InStock'},mileageFromOdometer:{value:10000,unitCode:'SMI'}};
+const car={'@type':'Car',vehicleIdentificationNumber:'1M8GDM9AXKP042788',brand:{name:'Fixture'},model:'Test',itemCondition:'https://schema.org/UsedCondition',image:['https://example.invalid/photo.jpg'],offers:{price:21000,priceCurrency:'USD',availability:'https://schema.org/InStock'},mileageFromOdometer:{value:10000,unitCode:'SMI'}};
 const html='<html><script type="application/ld+json">'+JSON.stringify({'@graph':[car]})+'</script></html>';
 const snap={status:200,format:'html',body:html};
 assert.equal(extractJsonLd(html).documents.length,1);
 assert.equal(extractJsonLd('<script type="application/ld+json">bad</script>').malformed,1);
 const result=ingestSnapshot(registry,request,snap);
-assert.equal(result.records.length,1);assert.equal(result.records[0].price,21000);assert.equal(result.records[0].mileageMi,10000);assert.equal(result.records[0].availability,'available');assert.equal(result.completeSnapshot,false);
+assert.equal(result.records.length,1);assert.equal(result.records[0].price,21000);assert.equal(result.records[0].mileageMi,10000);assert.equal(result.records[0].availability,'available');assert.equal(result.completeSnapshot,false);assert.equal(result.records[0].condition,'used');assert.deepEqual(result.records[0].photoUrls,['https://example.invalid/photo.jpg']);assert.deepEqual(ingestSnapshot([{...source,photoDisplay:false}],request,snap).records[0].photoUrls,[]);
 assert.throws(()=>ingestSnapshot([],request,snap));
 assert.equal(ingestSnapshot(registry,request,{...snap,status:403}).status,'blocked_requires_permission');
 assert.equal(ingestSnapshot(registry,request,{...snap,status:429}).status,'backoff');

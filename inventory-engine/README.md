@@ -25,3 +25,9 @@ Node.js 20+ dependency-free offline normalization of already obtained structured
 
 ## Baseline
 2026-12-11 progress.json: 97,645 directory records checked, 7,287 new and 10,746 used URLs, 6,586 with both. These are not live inventory counts. The discovery repository is public; do not commit credentials, nonpublic feeds, or production data.
+
+## December 11 follow-up
+- GitHub offline run 48920316978 passed with Scrapy, Extruct, VIN checksum, structured HTML, photo permission, new/used classification, CSV intake and state geography checks. These are not live inventory tests.
+- The source registry remains empty. Do not convert directory candidates into authorized collection sources without documented scope.
+- Added a separate one-shot evaluation of the public read-only Ole Ben Franklin Motors inventory API, documented at https://olebenfranklinmotors.com/developers. The evaluation emits aggregate diagnostics only, no listing data, no photos, no leads, no retries, no scheduled recurrence. A successful read would establish technical accessibility, not a commercial republication license. Stop if blocked or rate limited.
+- Remora's published agent inventory interface is a potential next integration; no bulk commercial rights established. No HomeNet outreach or paid provider dependencies.

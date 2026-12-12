@@ -1,9 +1,11 @@
 import {readFile,writeFile,rename} from 'node:fs/promises';
 import {processSnapshots} from './ingest.mjs';
+import {stateCoverage} from './collector/state-coverage.mjs';
 const [input,output]=process.argv.slice(2);
 if(!input||!output||input===output)throw Error('Usage: node inventory-engine/run-ingest.mjs PRIVATE_INPUT.json PRIVATE_OUTPUT.json');
 const payload=JSON.parse(await readFile(input,'utf8'));
 const result=processSnapshots(payload.registry,payload.items,payload.previous||[],payload.now);
+result.geography=stateCoverage(payload.registry,result.records);
 const temp=output+'.tmp';
 await writeFile(temp,JSON.stringify(result,null,2)+'\n',{mode:0o600,flag:'wx'});
 await rename(temp,output);

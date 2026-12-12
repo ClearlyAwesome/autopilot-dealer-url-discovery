@@ -1,0 +1,17 @@
+name: Documented inventory API discovery pilot
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/inventory-api-discovery-pilot.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Offline adapter checks
+        run: node inventory-engine/collector/api-adapter.test.mjs
+      - name: One read per documented evaluation endpoint
+        run: python inventory-engine/collector/api-evaluate.py

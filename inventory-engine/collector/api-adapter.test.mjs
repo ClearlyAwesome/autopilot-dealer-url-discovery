@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {adaptIrvine,adaptOleBen,adaptReedGraff,adaptRemora,ingestApiPage,remoraReadOperations} from './api-adapter.mjs';
+import {photoUrls,adaptIrvine,adaptOleBen,adaptReedGraff,adaptRemora,ingestApiPage,remoraReadOperations} from './api-adapter.mjs';
 const v={vin:'1M8GDM9AXKP042788',isNew:false,isSold:false,pricing:{internetPrice:23000,salePrice:21000},mileage:10000};
 const p={items:[v],pagination:{page:1,total:1}};
 assert.equal(adaptIrvine(p)[0].price,21000);
@@ -13,4 +13,9 @@ assert.equal(adaptReedGraff([{...v,dealer_id:1,new_used:'N',active:true}],1)[0].
 assert.throws(()=>adaptReedGraff([],null));
 assert.equal(adaptRemora({vehicles:[{...v,condition:'Used',price:12000,price_currency:'USD'}]})[0].price,12000);
 assert.equal(adaptRemora({vehicles:[{...v,price:12000,price_currency:'CAD'}]})[0].price,null);
+const a='https://example.invalid/car-front.jpg',b='https://example.invalid/car-rear.jpg';
+assert.deepEqual(photoUrls(a,[{url:a},{src:b},'https://example.invalid/placeholder.png','http://example.invalid/car.jpg']),[a,b]);
+assert.deepEqual(adaptReedGraff([{...v,dealer_id:1,photos:[{url:a},b]}],1)[0].photos,[a,b]);
+assert.deepEqual(adaptIrvine({items:[{...v,media:{primaryImageUrl:a,images:[b]}}],pagination:{page:1}})[0].photos,[a,b]);
+assert.deepEqual(adaptRemora({vehicles:[{...v,images:[{url:a},b]}]})[0].photos,[a,b]);
 console.log('PASS API adapter and Remora read-only schema selection');

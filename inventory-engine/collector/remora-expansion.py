@@ -1,11 +1,17 @@
 """Evaluate new indexed Remora hosts; no writes, redirects, retries or raw inventory logs."""
-import json, importlib.util, time
+import json, importlib.util, time, argparse
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 base=Path(__file__).parent
 spec=importlib.util.spec_from_file_location("catalog",base/"catalog-evaluation.py")
 catalog=importlib.util.module_from_spec(spec); spec.loader.exec_module(catalog)
-for candidate in json.loads((base/"remora-expansion-queue.json").read_text()):
+parser=argparse.ArgumentParser()
+parser.add_argument("--shard",type=int,default=0)
+parser.add_argument("--shards",type=int,default=1)
+a=parser.parse_args()
+assert 0<=a.shard<a.shards
+pending=[x for x in json.loads((base/"remora-expansion-queue.json").read_text()) if x["status"]=="untested"]
+for candidate in pending[a.shard::a.shards]:
     host=candidate["host"]
     if candidate["status"]!="untested": continue
     result={}

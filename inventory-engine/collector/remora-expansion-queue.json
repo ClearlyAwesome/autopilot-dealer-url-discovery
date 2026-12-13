@@ -1,0 +1,122 @@
+[
+  {
+    "host": "704exoticauto.com",
+    "evidence": "https://webmcp.com/?platform=remora",
+    "schema": "https://704exoticauto.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "davidriceautosales.com",
+    "evidence": "https://webmcp.com/?platform=remora",
+    "schema": "https://davidriceautosales.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "jacksonvillechryslerjeepdodgeramarlington.com",
+    "evidence": "https://webmcp.com/?platform=remora",
+    "schema": "https://jacksonvillechryslerjeepdodgeramarlington.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "low-payment-kings.com",
+    "evidence": "https://webmcp.com/?platform=remora",
+    "schema": "https://low-payment-kings.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "palmen.com",
+    "evidence": "https://webmcp.com/?platform=remora",
+    "schema": "https://palmen.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "ridermarketdaytona.com",
+    "evidence": "https://webmcp.com/?platform=remora",
+    "schema": "https://ridermarketdaytona.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "saintpaul.furymotors.com",
+    "evidence": "https://webmcp.com/?platform=remora",
+    "schema": "https://saintpaul.furymotors.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "skylandmotorsllc.com",
+    "evidence": "https://webmcp.com/?platform=remora",
+    "schema": "https://skylandmotorsllc.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "sponslerauto.com",
+    "evidence": "https://webmcp.com/?platform=remora",
+    "schema": "https://sponslerauto.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "stillwater.furymotors.com",
+    "evidence": "https://webmcp.com/?platform=remora",
+    "schema": "https://stillwater.furymotors.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "thecarstars.com",
+    "evidence": "https://webmcp.com/?platform=remora",
+    "schema": "https://thecarstars.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "beachautomotive.com",
+    "evidence": "https://webmcp.com/?platform=remora",
+    "schema": "https://beachautomotive.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  }
+]

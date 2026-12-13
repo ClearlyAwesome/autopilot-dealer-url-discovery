@@ -33,9 +33,22 @@ function ingestSnapshot(registry,request,snapshot) {
    normalized=normalizeInventory({dealerId:s.dealerId,access:'permitted_page',sourceUrl:request.url},snapshot.structured.microdata,request.observedAt);
  }
  const rows=normalized.records.map(r=>({VIN:r.vin,Stock:r.stockNumber,Year:r.year,Make:r.make,Model:r.model,Trim:r.trim,Condition:r.condition,Photos:r.photoUrls,Price:r.price,Mileage:r.mileage,URL:r.listingUrl,Status:/\/InStock$/i.test(r.availability||'')?'available':/\/SoldOut$/i.test(r.availability||'')?'sold':'unknown'}));
+ // Merge independently extracted DOM fields only from the same approved snapshot.
+ const hybrid=Array.isArray(snapshot.hybrid?.rows)?snapshot.hybrid.rows:[];
+ const byVin=new Map(rows.map(r=>[r.VIN,r]));
+ for(const h of hybrid){
+   if(!h||typeof h.vin!=='string')continue;
+   const candidate={VIN:h.vin,Year:h.year,Make:h.make,Model:h.model,Trim:h.trim,Condition:h.condition,Photos:h.images,Price:h.price,Mileage:h.mileage,Status:'unknown'};
+   const old=byVin.get(h.vin);
+   if(!old){byVin.set(h.vin,candidate);continue;}
+   for(const [k,v] of Object.entries(candidate)){
+     if(k==='Photos'){old.Photos=[...new Set([...(Array.isArray(old.Photos)?old.Photos:[]),...(Array.isArray(v)?v:[])])];continue;}
+     if(old[k]==null||old[k]==='unknown'||old[k]==='')old[k]=v;
+   }
+ }
  const mapping={vin:'VIN',stock:'Stock',year:'Year',make:'Make',model:'Model',trim:'Trim',condition:'Condition',photos:'Photos',price:'Price',mileage:'Mileage',listingUrl:'URL',status:'Status'};
- const batch=importFeed(rows,mapping,registry,{...request,currency:'USD',mileageUnit:'mi'});
- return {...batch,records:batch.records.map(r=>({...r,adapterVersion:'html-jsonld-v0.1'})),diagnostics:{...normalized.diagnostics,malformedJsonLd:malformed,parsedDocuments:documents.length},status:batch.records.length?'observed':malformed?'parse_error':normalized.diagnostics.candidates?'no_valid_records':'unexplained_zero'};
+ const batch=importFeed([...byVin.values()],mapping,registry,{...request,currency:'USD',mileageUnit:'mi'});
+ return {...batch,records:batch.records.map(r=>({...r,adapterVersion:'html-hybrid-v0.2'})),diagnostics:{...normalized.diagnostics,malformedJsonLd:malformed,parsedDocuments:documents.length},status:batch.records.length?'observed':malformed?'parse_error':normalized.diagnostics.candidates?'no_valid_records':'unexplained_zero'};
 }
 function processSnapshots(registry,items,previous,now) {
  if(!Array.isArray(items)||items.length>100)throw Error('Pilot limit: 100 snapshots');

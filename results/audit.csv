@@ -210561,3 +210561,92 @@ Sheet Row,Source ID,Dealership,Website,Checked At UTC,Status,New Inventory URL,U
 97276,overture:5183dfb9-bd71-4d02-ac18-834d64a43b4a,Merlin Motors,https://merlinmotors.us,2026-12-13T00:39:59+00:00,robots_unavailable,,,,,,"robots_unavailable: HTTPSConnectionPool(host='merlinmotors.us', port=443): Max retries exceeded with url: /robots.txt (C",,,2026-12-13T00:39:59+00:00
 97313,overture:710659ad-57dc-415c-beb8-eded55e0aa38,Still Waters Auto Sales and Service,https://stillwatersauto.com,2026-12-13T00:40:00+00:00,robots_unavailable,,,,,,"robots_unavailable: HTTPSConnectionPool(host='stillwatersauto.com', port=443): Max retries exceeded with url: /robots.tx",,,2026-12-13T00:40:00+00:00
 97399,overture:8d9b6dfa-cc6b-451a-bd55-18f1f5444613,Larry Stewart's Auto Sales,https://larrystewarts.com,2026-12-13T00:40:00+00:00,robots_unavailable,,,,,,"robots_unavailable: HTTPSConnectionPool(host='larrystewarts.com', port=443): Max retries exceeded with url: /robots.txt ",,,2026-12-13T00:40:00+00:00
+16843,44520,Sherman Dodge Chrysler Jeep,http://www.shermandodgeillinois.com,2026-12-13T01:42:54+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:54+00:00
+16908,19044,Antwerpen's Toyota,http://www.antwerpentoyota.com,2026-12-13T01:42:54+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:54+00:00
+16938,5222,Premier Nissan,http://www.nissanofsanjose.com,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+16988,68750,Vann Dodge Chrysler Jeep,http://www.vanndodgechryslerjeep.com,2026-12-13T01:42:54+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:54+00:00
+17026,5616,Jenkins & Wynne Ford Lincoln,http://www.jenkinsandwynnefordclarksville.com,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17060,60376,Whitten Brothers of Ashland,http://www.whittenbrothersofashland.net,2026-12-13T01:42:54+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:54+00:00
+17102,772,Barber-Dyson Ford Lincoln,http://www.barberdysonford.net,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17158,2561,Sewell Ford-Lincoln,http://www.Sewelllincoln.net,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17161,NC008,Lee Hyundai,www.leehyundai.net,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17226,65315,Stanford Motors,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=65315,2026-12-13T01:42:54+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-13T01:42:54+00:00
+17243,43021,Brent Brown Scion,http://www.brentbrownscion.com,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17262,41196,Wright County Motors,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=41196,2026-12-13T01:42:54+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-13T01:42:54+00:00
+17313,408156,"Sunrise Volkswagen, Inc.",http://www.sunrisevw.com,2026-12-13T01:42:54+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:54+00:00
+17375,4036,Yuba City Toyota,http://www.yubacitytoyota.com,2026-12-13T01:42:54+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:54+00:00
+17380,5377,Puente Hills Mitsubishi,www.puentehillsmitsubishi.com,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17439,16005,Green's Toyota of Lexington,http://www.greenstoyotaoflexington.com,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17500,32130,Hendrick Toyota Scion Wilmington,http://www.hendricktoyotawilmington.com,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17514,7749,Future Ford Lincoln,http://www.futureford.net,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17528,419120,Teton Volkswagen,http://www.tetonvw.com,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17607,29096,Prestige Scion,http://www.prestigescion.com,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17610,3033,George Harte Nissan,http://www.georgehartenissan.com/,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17645,12082,Orland Toyota,http://www.orlandtoyota.com,2026-12-13T01:42:54+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:54+00:00
+17648,14015,"Cedar Rapids Toyota, Inc.",http://www.cedarrapidstoyota.com,2026-12-13T01:42:54+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:54+00:00
+17665,26684,Horne Chrysler Jeep Dodge,http://www.hornechryslerjeepdodge.com,2026-12-13T01:42:54+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:54+00:00
+17732,CA206,Redding Kia,http://www.reddingkia.com,2026-12-13T01:42:54+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:54+00:00
+17736,4691,Bloomington Ford Lincoln,http://www.lincolnofbloomington.net,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17752,251555,Shearer Acura,http://www.sheareracura.com,2026-12-13T01:42:54+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:54+00:00
+17754,422597,CardinaleWay Volkswagen,http://www.cardinalewayvw.com,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17761,68182,Tunkhannock Auto Mart,http://www.tunkhannockautomart.net,2026-12-13T01:42:54+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:54+00:00
+17808,44084,Adams Motor Company,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=44084,2026-12-13T01:42:54+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-13T01:42:54+00:00
+17809,3741,Coast Nissan,http://www.coastnissan.com/,2026-12-13T01:42:55+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:55+00:00
+17837,4308,Wondries Toyota,http://www.wondriestoyota.com,2026-12-13T01:42:55+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:55+00:00
+17844,6293,Haldeman Ford,http://www.haldemandirect.com,2026-12-13T01:42:55+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:55+00:00
+17856,AA7S6,Garlyn Shelton Imports,http://www.templevolvo.com,2026-12-13T01:42:55+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:55+00:00
+17868,61902,Len Stoler Lexus,http://www.lenstolerlexus.com,2026-12-13T01:42:55+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:55+00:00
+17871,45368,Tomball Dodge Chrysler Jeep,http://www.tomballdodgechryslerjeep.net,2026-12-13T01:42:55+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:55+00:00
+17893,44707,Mathews Dodge Chrysler Jeep,http://www.mathewsdodgechryslerjeep.com,2026-12-13T01:42:55+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:55+00:00
+17928,16042,Toyota of Bowling Green,http://www.toyotaofbowlinggreen.com,2026-12-13T01:42:55+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:55+00:00
+17967,42992,Lum's Auto Center,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=42992,2026-12-13T01:42:55+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-13T01:42:55+00:00
+17971,60408,Friendship Chrysler Jeep Dodge,http://www.friendshipchryslerjeepdodge.com,2026-12-13T01:42:55+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:55+00:00
+18061,2832,Nelson Nissan,http://www.nelsonnissan.com/,2026-12-13T01:42:55+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:55+00:00
+18074,59577,Larson Chrysler Jeep Dodge,http://www.larsondodge.net,2026-12-13T01:42:55+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:55+00:00
+18078,251430,McGrath Acura of Westmont,http://www.acurabymcgrath.com,2026-12-13T01:42:56+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:56+00:00
+18138,54816,Delhi Motor Company,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=54816,2026-12-13T01:42:56+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-13T01:42:56+00:00
+18162,GA079,Langdale Kia Of Valdosta,http://www.langdalekia.com,2026-12-13T01:42:56+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:56+00:00
+18169,2788,Tamaroff Nissan,http://www.tamaroffnissan.com/,2026-12-13T01:42:56+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:56+00:00
+18221,8873,Danvers Motor Company,http://www.danversmotors.com,2026-12-13T01:42:56+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:56+00:00
+18233,NH012,Nashua Hyundai,www.nashuahyundai.com,2026-12-13T01:42:56+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:56+00:00
+18320,39060,Hendrick Toyota Scion North Charleston,http://www.HendrickToyotaNorthCharleston.com,2026-12-13T01:42:56+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:56+00:00
+18361,6045,Torrington Toyota,http://www.torringtontoyota.com,2026-12-13T01:42:56+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:56+00:00
+18393,3963,Deacon Jones Nissan,http://www.deaconjonesnissan.com,2026-12-13T01:42:56+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:56+00:00
+18421,20122,Tufankjian Toyota of Braintree,http://www.toyotaofbraintree.com,2026-12-13T01:42:56+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:56+00:00
+18437,8564,Normandin Chrysler Jeep Dodge,http://www.normandinchryslerjeep.net,2026-12-13T01:42:56+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:56+00:00
+18555,6554,"Wray Ford, Inc.",http://www.wrayford.net,2026-12-13T01:42:56+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:56+00:00
+18581,2761,Southgate Ford,http://www.southgateford.net,2026-12-13T01:42:56+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:56+00:00
+18592,62313,Shore Motor Company,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=62313,2026-12-13T01:42:56+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-13T01:42:56+00:00
+18632,60298,Clemons Chrysler Jeep Dodge,http://www.chrysler.com//hostc/fad/moreDealerInfo.do?dealerCode=60298,2026-12-13T01:42:56+00:00,homepage_error,,,,,,HTTP 404,,,2026-12-13T01:42:56+00:00
+18643,64784,Brickner Motors,http://www.bricknermotors.net,2026-12-13T01:42:56+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-13T01:42:56+00:00
+18662,118538,Rebbec Motor Co.,http://www.rebbecmotor.com,2026-12-13T01:42:56+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:56+00:00
+18723,251116,Acura of Baton Rouge,http://www.acuraofbatonrouge.com,2026-12-13T01:42:56+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:56+00:00
+18767,118373,"James Matthews, Inc.",http://www.drivematthews.com,2026-12-13T01:42:57+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:57+00:00
+18787,60149,Planet Chrysler Jeep Dodge Ram,http://www.planetchryslerjeepdodge.net,2026-12-13T01:42:57+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:57+00:00
+18802,44771,Griffin's Hub Chrysler Jeep Dodge,http://www.griffinshubchryslerjeepdodge.com,2026-12-13T01:42:57+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-13T01:42:57+00:00
+19975,overture:187e517b-3d3b-4b0b-9c9b-b673ab266e2b,Cc Sales,https://ccsalestx.com,2026-12-13T01:42:57+00:00,found_used_only,,,,,https://b85244d3-3166-404b-aabf-b1da754e9c7e.dcs-mvc.com/,,,,2026-12-13T01:42:57+00:00
+20184,overture:be16330c-24ea-40ac-972d-6e8b8e02d9fd,Donny Mills Auto Sales,https://donnymillsautosales.net,2026-12-13T01:42:58+00:00,found_used_only,,,,,https://donnymillsautosales.net/,,,,2026-12-13T01:42:58+00:00
+20802,overture:501c6488-ca58-4f35-9abe-c1faba136a97,Tampa Auto Showroom,https://tampaautoshowroom.com,2026-12-13T01:42:58+00:00,found_used_only,,,,,https://tampaautoshowroom.com/,,,,2026-12-13T01:42:58+00:00
+20936,overture:b16578a4-6148-4e03-bd83-791528f562ae,Seaside Motor Co,https://seasidemotorco.com,2026-12-13T01:43:03+00:00,found_used_only,,,,,https://seasidemotorco.com/,,,,2026-12-13T01:43:03+00:00
+21082,overture:eb28ba58-229c-4b39-8ea3-9bdba732d4f3,Adventure Rv,https://adventurerv.fun,2026-12-13T01:42:57+00:00,robots_unavailable,,,,,,"robots_unavailable: HTTPSConnectionPool(host='adventurerv.fun', port=443): Max retries exceeded with url: /robots.txt (C",,,2026-12-13T01:42:57+00:00
+21528,overture:561bd951-9cab-4231-9eca-55c9c55229de,Cars Unlimited,https://carsunlimited.com,2026-12-13T01:42:58+00:00,found_used_only,,,,,https://carsunlimited.com/,,,,2026-12-13T01:42:58+00:00
+21589,overture:8f551a99-a349-492e-b4cc-3d3df6c59cb0,Just A Great Car,https://justagreatcarllc.com,2026-12-13T01:42:58+00:00,found_used_only,,,,,https://justagreatcarllc.com/,,,,2026-12-13T01:42:58+00:00
+21610,overture:7ddb171f-6b73-48d2-95d0-4d1244e16a2a,S and R Auto Sales,https://srautosales.com,2026-12-13T01:42:58+00:00,found_used_only,,,,,https://srautosales.com/,,,,2026-12-13T01:42:58+00:00
+21654,overture:5046dfb6-53dc-4bd2-a90b-f44ca7ad95a4,Capital Auto Mall Premier,https://capitalautopremier.com,2026-12-13T01:42:58+00:00,found_used_only,,,,,https://capitalautopremier.com/,,,,2026-12-13T01:42:58+00:00
+21746,overture:7ccd3f74-736c-483b-b2d9-8b780548f983,Auto Store Of Tampa Bay Ii Inc.,https://autostoretampa.com,2026-12-13T01:42:58+00:00,found_used_only,,,,,https://autostoretampa.com/,,,,2026-12-13T01:42:58+00:00
+21788,overture:09278d9c-1ad5-4be9-9936-15a3a5f5b559,Next Ride Auto Sales,https://nextrideautosales.com,2026-12-13T01:42:59+00:00,found_used_only,,,,,https://nextrideautosales.com/,,,,2026-12-13T01:42:59+00:00
+21846,overture:ce7c5794-69f7-48b5-b9ba-32ef06fcb1d6,Quality Car Dealer,https://qualitycardealer.com,2026-12-13T01:43:01+00:00,found_used_only,,,,,https://qualitycardealer.com/,,,,2026-12-13T01:43:01+00:00
+21852,overture:156fda53-1c28-4f97-9448-f8d9b3047919,The Car Store Inc,https://carstoretampabay.com,2026-12-13T01:43:01+00:00,found_used_only,,,,,https://carstoretampabay.com/,,,,2026-12-13T01:43:01+00:00
+21886,overture:f280aad7-94e8-45bb-bb68-19583876242d,A Car Lot,https://thomasandsoninc.com,2026-12-13T01:43:01+00:00,found_used_only,,,,,https://thomasandsoninc.com/,,,,2026-12-13T01:43:01+00:00
+21926,overture:75926116-a159-41ed-82c4-3e3f92f5da89,Whitestone Auto Sales,https://whitestoneautosales.com,2026-12-13T01:43:01+00:00,found_used_only,,,,,https://whitestoneautosales.com/,,,,2026-12-13T01:43:01+00:00
+21987,overture:eaa1845f-b568-4ab6-972f-709aa644736c,AV Auto Sales Inc,https://avautoinc.com,2026-12-13T01:43:01+00:00,found_used_only,,,,,https://avautoinc.com/,,,,2026-12-13T01:43:01+00:00
+22018,overture:70724687-d062-432a-9747-fae03ff54571,Ctm.auto sales llc,https://ctmautosales.com,2026-12-13T01:43:01+00:00,found_used_only,,,,,https://ctmautosales.com/,,,,2026-12-13T01:43:01+00:00
+22268,overture:b1836e74-5ae7-403d-b5b9-4b02969f4c09,Bird Road Auto Sales,https://birdroadautosales.com,2026-12-13T01:43:01+00:00,found_used_only,,,,,https://birdroadautosales.com/,,,,2026-12-13T01:43:01+00:00
+22396,overture:74b65b2b-9579-4a20-8481-38c6ed98d91c,Miles Auto Sales,https://mikesautojackson.com,2026-12-13T01:43:02+00:00,found_used_only,,,,,https://mikesautojackson.com/,,,,2026-12-13T01:43:02+00:00
+22538,overture:a824d68b-f7d3-447b-99a5-38356b3f72d0,Irenko Auto Sales Corporation,https://irenkoautosalesmiami.com,2026-12-13T01:43:03+00:00,found_used_only,,,,,https://irenkoautosalesmiami.com/,,,,2026-12-13T01:43:03+00:00
+22727,overture:4d72991b-2ee4-4fcd-b8d2-6af1053a043c,H and Y Automobile,https://hyautomobileinc.com,2026-12-13T01:43:02+00:00,found_used_only,,,,,https://hyautomobileinc.com/,,,,2026-12-13T01:43:02+00:00
+22774,overture:2c65bce0-2341-41b3-ba56-76e856581a52,AutoLuxe Miami,https://autoluxemiami.com,2026-12-13T01:43:02+00:00,found_used_only,,,,,https://autoluxemiami.com/,,,,2026-12-13T01:43:02+00:00
+23010,overture:03975148-5e3d-422c-aab3-dcdbb345f81a,Truck Land Miami,https://trucklandmiami.com,2026-12-13T01:43:02+00:00,found_used_only,,,,,https://trucklandmiami.com/,,,,2026-12-13T01:43:02+00:00
+71968,overture:139faa41-737e-4a39-970a-a332e029175f,Walls Auto Sales,https://wallsequipmentsales.com,2026-12-13T01:42:57+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-13T01:42:57+00:00
+72198,overture:85203619-ab0e-4f8b-9956-4efff3a7200b,Dreyer Yamaha,https://dreyermotorsports.com,2026-12-13T01:42:57+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-13T01:42:57+00:00
+73384,overture:a0468df3-1196-4713-b6ee-26b17277c733,4x4 Country and Cub Cadet,https://4x4country.com,2026-12-13T01:42:57+00:00,robots_rate_limited,,,,,,robots_http_429,,,2026-12-13T01:42:57+00:00

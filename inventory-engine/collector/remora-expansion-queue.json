@@ -6,8 +6,10 @@
     "state": "unknown",
     "dealerIdentity": "unverified",
     "permission": "public shopper search evaluation only; commercial reuse unverified",
-    "status": "untested",
-    "nextAction": "verify published read schema then one inventory sample"
+    "status": "sample_observed",
+    "nextAction": "review commercial scope and catalog overlap before expanded evaluation",
+    "reportedTotal": 35,
+    "lastAttempt": "2026-12-12"
   },
   {
     "host": "davidriceautosales.com",
@@ -16,8 +18,10 @@
     "state": "unknown",
     "dealerIdentity": "unverified",
     "permission": "public shopper search evaluation only; commercial reuse unverified",
-    "status": "untested",
-    "nextAction": "verify published read schema then one inventory sample"
+    "status": "sample_observed",
+    "nextAction": "review commercial scope and catalog overlap before expanded evaluation",
+    "reportedTotal": 137,
+    "lastAttempt": "2026-12-12"
   },
   {
     "host": "jacksonvillechryslerjeepdodgeramarlington.com",
@@ -26,8 +30,10 @@
     "state": "unknown",
     "dealerIdentity": "unverified",
     "permission": "public shopper search evaluation only; commercial reuse unverified",
-    "status": "untested",
-    "nextAction": "verify published read schema then one inventory sample"
+    "status": "redirect_review",
+    "nextAction": "verify canonical documented address",
+    "reportedTotal": null,
+    "lastAttempt": "2026-12-12"
   },
   {
     "host": "low-payment-kings.com",
@@ -36,8 +42,10 @@
     "state": "unknown",
     "dealerIdentity": "unverified",
     "permission": "public shopper search evaluation only; commercial reuse unverified",
-    "status": "untested",
-    "nextAction": "verify published read schema then one inventory sample"
+    "status": "sample_observed",
+    "nextAction": "review commercial scope and catalog overlap before expanded evaluation",
+    "reportedTotal": 1303,
+    "lastAttempt": "2026-12-12"
   },
   {
     "host": "palmen.com",
@@ -46,8 +54,10 @@
     "state": "unknown",
     "dealerIdentity": "unverified",
     "permission": "public shopper search evaluation only; commercial reuse unverified",
-    "status": "untested",
-    "nextAction": "verify published read schema then one inventory sample"
+    "status": "sample_observed",
+    "nextAction": "review commercial scope and catalog overlap before expanded evaluation",
+    "reportedTotal": 829,
+    "lastAttempt": "2026-12-12"
   },
   {
     "host": "ridermarketdaytona.com",
@@ -56,8 +66,10 @@
     "state": "unknown",
     "dealerIdentity": "unverified",
     "permission": "public shopper search evaluation only; commercial reuse unverified",
-    "status": "untested",
-    "nextAction": "verify published read schema then one inventory sample"
+    "status": "sample_observed",
+    "nextAction": "review commercial scope and catalog overlap before expanded evaluation",
+    "reportedTotal": 279,
+    "lastAttempt": "2026-12-12"
   },
   {
     "host": "saintpaul.furymotors.com",
@@ -66,8 +78,10 @@
     "state": "unknown",
     "dealerIdentity": "unverified",
     "permission": "public shopper search evaluation only; commercial reuse unverified",
-    "status": "untested",
-    "nextAction": "verify published read schema then one inventory sample"
+    "status": "sample_observed",
+    "nextAction": "review commercial scope and catalog overlap before expanded evaluation",
+    "reportedTotal": 666,
+    "lastAttempt": "2026-12-12"
   },
   {
     "host": "skylandmotorsllc.com",
@@ -76,8 +90,10 @@
     "state": "unknown",
     "dealerIdentity": "unverified",
     "permission": "public shopper search evaluation only; commercial reuse unverified",
-    "status": "untested",
-    "nextAction": "verify published read schema then one inventory sample"
+    "status": "vin_review",
+    "nextAction": "investigate VIN schema",
+    "reportedTotal": 13,
+    "lastAttempt": "2026-12-12"
   },
   {
     "host": "sponslerauto.com",
@@ -86,8 +102,10 @@
     "state": "unknown",
     "dealerIdentity": "unverified",
     "permission": "public shopper search evaluation only; commercial reuse unverified",
-    "status": "untested",
-    "nextAction": "verify published read schema then one inventory sample"
+    "status": "sample_observed",
+    "nextAction": "review commercial scope and catalog overlap before expanded evaluation",
+    "reportedTotal": 390,
+    "lastAttempt": "2026-12-12"
   },
   {
     "host": "stillwater.furymotors.com",
@@ -96,8 +114,10 @@
     "state": "unknown",
     "dealerIdentity": "unverified",
     "permission": "public shopper search evaluation only; commercial reuse unverified",
-    "status": "untested",
-    "nextAction": "verify published read schema then one inventory sample"
+    "status": "sample_observed",
+    "nextAction": "review commercial scope and catalog overlap before expanded evaluation",
+    "reportedTotal": 666,
+    "lastAttempt": "2026-12-12"
   },
   {
     "host": "thecarstars.com",
@@ -106,13 +126,157 @@
     "state": "unknown",
     "dealerIdentity": "unverified",
     "permission": "public shopper search evaluation only; commercial reuse unverified",
-    "status": "untested",
-    "nextAction": "verify published read schema then one inventory sample"
+    "status": "sample_observed",
+    "nextAction": "review commercial scope and catalog overlap before expanded evaluation",
+    "reportedTotal": 108,
+    "lastAttempt": "2026-12-12"
   },
   {
     "host": "beachautomotive.com",
     "evidence": "https://webmcp.com/?platform=remora",
     "schema": "https://beachautomotive.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "sample_observed",
+    "nextAction": "review commercial scope and catalog overlap before expanded evaluation",
+    "reportedTotal": 1789,
+    "lastAttempt": "2026-12-12"
+  },
+  {
+    "host": "beachford.net",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://beachford.net/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "billcurrieford.com",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://billcurrieford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "buckeyesuperstore.com",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://buckeyesuperstore.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "carmanford.com",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://carmanford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "dodgeofwinterhaven.net",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://dodgeofwinterhaven.net/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "eidecdjr.com",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://eidecdjr.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "eidechevrolet.com",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://eidechevrolet.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "eideford.com",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://eideford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "eidekia.com",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://eidekia.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "eidestcloud.com",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://eidestcloud.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "garavelchryslerjeepdodgeram.com",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://garavelchryslerjeepdodgeram.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "garavelsubaru.com",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://garavelsubaru.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "gmcofrochester.com",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://gmcofrochester.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify published read schema then one inventory sample"
+  },
+  {
+    "host": "kingscolonialford.com",
+    "evidence": "https://webmcp.com/?page=2&platform=remora",
+    "schema": "https://kingscolonialford.com/agentic/openapi.json",
     "state": "unknown",
     "dealerIdentity": "unverified",
     "permission": "public shopper search evaluation only; commercial reuse unverified",

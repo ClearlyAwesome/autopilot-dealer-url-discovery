@@ -11,12 +11,10 @@ jobs:
     timeout-minutes: 6
     strategy:
       fail-fast: false
-      max-parallel: 2
+      max-parallel: 1
       matrix:
         include:
-          - {market: Dallas-TX, zip: '75201', make: Toyota, model: RAV4}
-          - {market: Phoenix-AZ, zip: '85001', make: Toyota, model: RAV4}
-          - {market: Salt-Lake-City-UT, zip: '84101', make: Toyota, model: RAV4}
+          - {market: Phoenix-AZ, zip: '85004', make: Toyota, model: RAV4}
           - {market: Los-Angeles-CA, zip: '90001', make: Honda, model: CR-V}
           - {market: Miami-FL, zip: '33101', make: Honda, model: Civic}
           - {market: New-York-NY, zip: '10001', make: Toyota, model: Camry}

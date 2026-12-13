@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   targeted-search:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 4
     steps:
       - uses: actions/checkout@v4
@@ -15,4 +15,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m py_compile inventory-engine/collector/autosxchange_mcp.py
-      - run: python -u inventory-engine/collector/autosxchange_mcp.py
+      - run: python -u -c 'import sys,json; sys.path.insert(0,"inventory-engine/collector"); from autosxchange_mcp import search,inspect; print(json.dumps({"market":"Dallas TX","source":"autosxchange_mcp",**inspect(search("Toyota","RAV4","75201",10)),"productionDisplayEnabled":False}))'

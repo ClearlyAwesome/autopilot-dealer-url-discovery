@@ -310,5 +310,865 @@
     "nextAction": "verify commercial bulk and photo scope; identify shared catalogs before full retrieval",
     "reportedTotal": 279,
     "lastAttempt": "2026-12-12"
+  },
+  {
+    "host": "67motorshomerville.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://67motorshomerville.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "67motorstifton.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://67motorstifton.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "67motorsvaldosta.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://67motorsvaldosta.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "altonblakley.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://altonblakley.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "altonblakleyford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://altonblakleyford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "annapolisnissan.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://annapolisnissan.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "arrivendriveusa.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://arrivendriveusa.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "beachbuickgmc.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://beachbuickgmc.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "bellanissanofunioncity.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://bellanissanofunioncity.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "bellanissanvenice.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://bellanissanvenice.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "bigcountryford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://bigcountryford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "bozardford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://bozardford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "bullvalleyford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://bullvalleyford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "capecoralnissan.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://capecoralnissan.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "chevroletofspringvalley.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://chevroletofspringvalley.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "classichondaofmidland.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://classichondaofmidland.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "classictexoma.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://classictexoma.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "delandmotorsports.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://delandmotorsports.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "donleyfordashland.net",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://donleyfordashland.net/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "donleyfordmtvernon.net",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://donleyfordmtvernon.net/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "donleyfordshelby.net",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://donleyfordshelby.net/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "driveblossom.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://driveblossom.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "ducatiorlando.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://ducatiorlando.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "eidechrysler.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://eidechrysler.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "farrishcars.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://farrishcars.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "furymotors.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://furymotors.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "goseeoc.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://goseeoc.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "herringear.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://herringear.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "hillsborofordtx.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://hillsborofordtx.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "jaxcjdrwestside.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://jaxcjdrwestside.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "johnleenissan.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://johnleenissan.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "kalidykia.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://kalidykia.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "kightlinger.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://kightlinger.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "krishnanissan.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://krishnanissan.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "lakewalescdjr.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://lakewalescdjr.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "lpkchryslerdodgejeepramofdefiance.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://lpkchryslerdodgejeepramofdefiance.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "mandanford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://mandanford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "marhofer.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://marhofer.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "mcclintonautogroup.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://mcclintonautogroup.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "mcgrawmotors.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://mcgrawmotors.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "mercedesbenzofatlantane.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://mercedesbenzofatlantane.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "monroesuperstore.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://monroesuperstore.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "mosaicautos.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://mosaicautos.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "motorcarsofatlanta.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://motorcarsofatlanta.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "mullinaxford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://mullinaxford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "mullinaxfordfl.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://mullinaxfordfl.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "mullinaxfordmobile.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://mullinaxfordmobile.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "mullinaxfordwestpalm.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://mullinaxfordwestpalm.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "myecoauto.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://myecoauto.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "nissanofportland.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://nissanofportland.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "nissanofrochester.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://nissanofrochester.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "nissansales.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://nissansales.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "northendmotors.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://northendmotors.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "oakesauto.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://oakesauto.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "oakeskia.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://oakeskia.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "oakeskiaolathe.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://oakeskiaolathe.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "oroford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://oroford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "palmendodgechryslerjeepofracine.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://palmendodgechryslerjeepofracine.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "palmengm.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://palmengm.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "palmenkia.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://palmenkia.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "palmenmotors.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://palmenmotors.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "penzauto.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://penzauto.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "pharrnissan.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://pharrnissan.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "posnerparkchrysler.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://posnerparkchrysler.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "preferredautogroup.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://preferredautogroup.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "rchillmitsubishi.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://rchillmitsubishi.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "rchillmitsubishiocala.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://rchillmitsubishiocala.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "rchillpowersportsorlando.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://rchillpowersportsorlando.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "redriverfordcabot.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://redriverfordcabot.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "ridermarket.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://ridermarket.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "robinsonbrothers.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://robinsonbrothers.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "rodbakerford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://rodbakerford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "santafeford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://santafeford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "santanford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://santanford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "sayvilleford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://sayvilleford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "shottenkirkfordjasper.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://shottenkirkfordjasper.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "stiversfordia.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://stiversfordia.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "subaruofrochestermn.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://subaruofrochestermn.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "thebeachchevrolet.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://thebeachchevrolet.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "toothmanfactoryoutlet.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://toothmanfactoryoutlet.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "toothmanford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://toothmanford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "truckranch.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://truckranch.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "veteransfordtampa.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://veteransfordtampa.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "waconia.furymotors.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://waconia.furymotors.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "weikertcars.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://weikertcars.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
+  },
+  {
+    "host": "weikertford.com",
+    "evidence": "https://webmcp.com/platforms/remora/tools",
+    "schema": "https://weikertford.com/agentic/openapi.json",
+    "state": "unknown",
+    "dealerIdentity": "unverified",
+    "permission": "public shopper search evaluation only; commercial reuse unverified",
+    "status": "untested",
+    "nextAction": "verify documented read schema and sample; check group overlap and permitted scope"
   }
 ]

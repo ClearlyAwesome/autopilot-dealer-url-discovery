@@ -8,7 +8,12 @@ export function enrichGallery(vehicle, galleries) {
    if(p.verified!==true||typeof p.url!=="string")continue;
    let u;try{u=new URL(p.url)}catch{continue}
    if(u.protocol!=="https:"||u.username||u.password||/placeholder|no[-_]?image|stock[-_]?photo/i.test(u.pathname))continue;
-   const key=p.contentHash||u.origin+u.pathname;
+   // Only image transformations are safe to ignore. Many image services use
+   // other query parameters as the actual photo identifier.
+   const identity=new URL(u.href);
+   for(const key of ['impolicy','w','h','width','height','quality','format','resize'])identity.searchParams.delete(key);
+   identity.searchParams.sort();
+   const key=p.contentHash?`hash:${p.contentHash}`:`url:${identity.href}`;
    if(seen.has(key))continue;seen.add(key);photos.push({url:u.href,sourceId:g.sourceId});
   }
  }

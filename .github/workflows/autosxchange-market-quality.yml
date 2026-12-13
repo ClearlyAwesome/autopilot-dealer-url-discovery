@@ -2,7 +2,11 @@ name: AutosXchange multi-state photo quality pilot
 on:
   push:
     branches: [inventory-engine-pilot]
-    paths: ['.github/workflows/autosxchange-market-quality.yml']
+    paths:
+      - '.github/workflows/autosxchange-market-quality.yml'
+      - 'inventory-engine/collector/autosxchange_market_quality.py'
+      - 'inventory-engine/collector/catalog-evaluation.py'
+      - 'inventory-engine/collector/autosxchange_mcp.py'
 permissions:
   contents: read
 jobs:
@@ -11,7 +15,7 @@ jobs:
     timeout-minutes: 6
     strategy:
       fail-fast: false
-      max-parallel: 1
+      max-parallel: 2
       matrix:
         include:
           - {market: Phoenix-AZ, zip: '85004', make: Toyota, model: RAV4}

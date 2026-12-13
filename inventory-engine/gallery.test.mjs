@@ -5,4 +5,6 @@ const g={vin,photoDisplay:true,evidenceRef:"fixture",sourceId:"fixture",photos:[
 assert.deepEqual(enrichGallery({vin},[g]).photos.map(x=>x.url),[a,b]);
 assert.equal(enrichGallery({vin},[{...g,photoDisplay:false}]).photoCount,0);
 assert.equal(enrichGallery({vin},[{...g,vin:"other"}]).photoCount,0);
+const queryPhotos={...g,photos:[{url:a+'?photo=front',verified:true},{url:a+'?photo=side',verified:true},{url:a+'?photo=front&w=640',verified:true}]};
+assert.deepEqual(enrichGallery({vin},[queryPhotos]).photos.map(x=>x.url),[a+'?photo=front',a+'?photo=side']);
 console.log("PASS gallery ordering, deduplication, VIN matching and permissions");

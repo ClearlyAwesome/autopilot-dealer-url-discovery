@@ -144,6 +144,30 @@ class RobotsBlocked(FetchError):
     pass
 
 
+def network_error_category(exc):
+    """Return a stable diagnostic without recording URLs or credentials."""
+    if isinstance(exc, requests.exceptions.SSLError):
+        return "tls_error"
+    if isinstance(exc, requests.exceptions.ConnectTimeout):
+        return "connect_timeout"
+    if isinstance(exc, requests.exceptions.ReadTimeout):
+        return "read_timeout"
+    if isinstance(exc, requests.exceptions.Timeout):
+        return "timeout"
+    message = str(exc).lower()
+    if any(term in message for term in ("name resolution", "getaddrinfo", "name or service not known", "nodename nor servname")):
+        return "dns_failure"
+    if "connection refused" in message:
+        return "connection_refused"
+    if "network is unreachable" in message or "no route to host" in message:
+        return "network_unreachable"
+    if "connection reset" in message:
+        return "connection_reset"
+    if isinstance(exc, requests.exceptions.ConnectionError):
+        return "connection_failure"
+    return "request_error"
+
+
 def robots_allowed(url):
     p = urllib.parse.urlsplit(url)
     root = p.scheme + "://" + p.netloc
@@ -151,7 +175,7 @@ def robots_allowed(url):
         cached = ROBOTS.get(root)
     if cached is None:
         try:
-            r = get_with_backoff(root + "/robots.txt", timeout=(4, 6))
+            r = get_with_backoff(root + "/robots.txt", timeout=(8, 12))
             if r.status_code in (401, 403):
                 cached = False
             elif r.status_code in (404, 410):
@@ -165,7 +189,7 @@ def robots_allowed(url):
             else:
                 cached = True
         except requests.RequestException as exc:
-            raise FetchError("robots_unavailable: " + str(exc)[:100]) from exc
+            raise FetchError("robots_unavailable: " + network_error_category(exc)) from exc
         with LOCK:
             ROBOTS[root] = cached
     return cached if isinstance(cached, bool) else cached.can_fetch(UA, url)
@@ -180,7 +204,7 @@ def fetch(url, max_bytes=1200000):
         if not robots_allowed(url):
             raise RobotsBlocked("robots disallow")
         try:
-            with get_with_backoff(url, timeout=(4, 9), stream=True, allow_redirects=False) as r:
+            with get_with_backoff(url, timeout=(8, 15), stream=True, allow_redirects=False) as r:
                 if r.status_code in (301, 302, 303, 307, 308):
                     target = url_clean(urllib.parse.urljoin(url, r.headers.get("Location", "")))
                     if not target:
@@ -203,7 +227,7 @@ def fetch(url, max_bytes=1200000):
                         raise FetchError("response too large")
                 return chunks.decode(r.encoding or "utf-8", errors="replace"), url
         except requests.RequestException as exc:
-            raise FetchError(str(exc)[:140]) from exc
+            raise FetchError(network_error_category(exc)) from exc
     raise FetchError("too many redirects")
 
 

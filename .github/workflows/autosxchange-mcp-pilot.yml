@@ -1,0 +1,14 @@
+name: AutosXchange public MCP pilot
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/autosxchange-mcp-pilot.yml']
+permissions:
+  contents: read
+jobs:
+  targeted-search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python inventory-engine/collector/autosxchange_mcp.py

@@ -1,0 +1,36 @@
+name: Parallel open source integration checks
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/inventory-open-source-parallel.yml']
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r inventory-engine/collector/requirements.txt
+      - run: cd inventory-engine/collector && python -c "from quality_monitor import InventoryQualitySuite; assert InventoryQualitySuite.monitors"
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python inventory-engine/collector/browser_fixture.py
+  platform:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python inventory-engine/collector/platform_fingerprint.py
+      - run: node inventory-engine/collector/api-adapter.test.mjs

@@ -1,7 +1,7 @@
 """Documented public read-only AutosXchange client, targeted search only.
 No bulk harvesting, lead submission, or production activation.
 """
-import json
+import json,time
 from urllib.request import Request,build_opener,HTTPRedirectHandler
 from urllib.error import HTTPError
 class NoRedirect(HTTPRedirectHandler):
@@ -14,7 +14,7 @@ def call(method,params):
         headers["Mcp-Name"]=params["name"]
         params={**params,"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientInfo":{"name":"AutoPilot","version":"0.1"},"io.modelcontextprotocol/clientCapabilities":{}}}
     body=json.dumps({"jsonrpc":"2.0","id":1,"method":method,"params":params}).encode()
-    with build_opener(NoRedirect()).open(Request(URL,data=body,headers=headers),timeout=60) as r:
+    with build_opener(NoRedirect()).open(Request(URL,data=body,headers=headers),timeout=90) as r:
         if r.headers.get("cf-mitigated","").lower()=="challenge": raise ValueError("challenge")
         if "text/event-stream" in r.headers.get("Content-Type",""):
             size=0; data=[]; obj=None
@@ -31,7 +31,12 @@ def call(method,params):
             raw=r.read(2000001)
             if len(raw)>2000000: raise ValueError("response limit")
             obj=json.loads(raw)
-        if obj.get("error") or obj.get("result",{}).get("isError"): raise ValueError("MCP error")
+        if obj.get("error") or obj.get("result",{}).get("isError"):
+            error=obj.get("error") or {}
+            # Capture only bounded diagnostics, not raw inventory or credentials.
+            msg=str(error.get("message","tool returned isError"))[:240]
+            print(json.dumps({"mcpErrorCode":error.get("code"),"mcpErrorMessage":msg}),flush=True)
+            raise ValueError("MCP error")
         return obj["result"]
 def search(make,model,zip_code,limit=5):
     if not make or not model or not zip_code or not 1<=limit<=25: raise ValueError("targeted query required")
@@ -50,7 +55,7 @@ def inspect(result):
         elif isinstance(x,list):
             for v in x: walk(v)
     walk(result.get("structuredContent",{}))
-    for item in result.get("content",[]):
+    for item in ([] if rows else result.get("content",[])):
         if item.get("type")=="text":
             try: walk(json.loads(item["text"]))
             except (ValueError,KeyError): pass

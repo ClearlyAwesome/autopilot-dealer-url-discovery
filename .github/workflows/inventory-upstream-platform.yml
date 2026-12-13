@@ -1,0 +1,27 @@
+name: Upstream platform adapter evaluation
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/inventory-upstream-platform.yml']
+permissions:
+  contents: read
+jobs:
+  adapter:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [dealercom, dealeron, dealerinspire]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r inventory-engine/collector/requirements.txt
+      - run: python inventory-engine/collector/upstream_dom.py ${{ matrix.platform }}
+      - run: python inventory-engine/collector/platform_adapter.py ${{ matrix.platform }}
+  candidate-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -c "import json,collections; q=json.load(open('inventory-engine/collector/upstream-platform-candidates.json')); print(collections.Counter(x['platformHint'] for x in q)); print('Authorized candidates:',sum(x['authorization']=='approved' for x in q))"

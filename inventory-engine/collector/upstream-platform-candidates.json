@@ -4,9 +4,11 @@
     "platformHint": "dealercom",
     "historicalUrl": "https://www.frontierford.com/new-inventory/index.htm?model=Maverick&sortBy=internetPrice+desc&",
     "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
-    "status": "historical_candidate",
+    "status": "restricted",
     "authorization": "unverified",
-    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+    "nextAction": "seek express authorization or dealer feed",
+    "terms": "https://www.frontierford.com/terms.htm",
+    "reviewDate": "2026-12-12"
   },
   {
     "host": "www.sunnyvaleford.com",
@@ -274,18 +276,23 @@
     "platformHint": "dealeron",
     "historicalUrl": "https://www.northbayford.com/searchnew.aspx?Type=N&Year=2021&Make=Ford&Model=Maverick",
     "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
-    "status": "historical_candidate",
+    "status": "restricted",
     "authorization": "unverified",
-    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+    "nextAction": "seek express authorization or dealer feed",
+    "currentPlatform": "dealerinspire",
+    "terms": "https://www.northbayford.com/terms-of-use/",
+    "reviewDate": "2026-12-12"
   },
   {
     "host": "www.watsonvilleford.com",
     "platformHint": "dealeron",
     "historicalUrl": "https://www.watsonvilleford.com/searchnew.aspx?Type=N&Year=2021&Make=Ford&Model=Maverick",
     "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
-    "status": "historical_candidate",
+    "status": "current_site_verified",
     "authorization": "unverified",
-    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+    "nextAction": "locate applicable terms and verify platform",
+    "termsReview": "https://www.watsonvilleford.com/privacy-policy/",
+    "reviewDate": "2026-12-12"
   },
   {
     "host": "www.fordstoremorganhill.com",
@@ -382,9 +389,11 @@
     "platformHint": "dealerinspire",
     "historicalUrl": "https://www.towneford.com/new-vehicles/",
     "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealerinspire.py",
-    "status": "historical_candidate",
+    "status": "current_site_verified",
     "authorization": "unverified",
-    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+    "nextAction": "verify platform and collection authorization",
+    "currentInventoryUrl": "https://www.towneford.com/searchall.aspx",
+    "reviewDate": "2026-12-12"
   },
   {
     "host": "www.paulmillerbmw.com",
@@ -634,9 +643,11 @@
     "platformHint": "dealerinspire",
     "historicalUrl": "https://www.bmwofgreenwich.com/new-vehicles/x3/",
     "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealerinspire.py",
-    "status": "historical_candidate",
+    "status": "restricted",
     "authorization": "unverified",
-    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+    "nextAction": "seek commercial authorization",
+    "terms": "https://www.bmwofgreenwich.com/penske-terms-of-use/",
+    "reviewDate": "2026-12-12"
   },
   {
     "host": "www.bmwdarien.com",

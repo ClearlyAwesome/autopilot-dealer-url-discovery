@@ -14,7 +14,17 @@ def call(method,params):
         headers["Mcp-Name"]=params["name"]
         params={**params,"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientInfo":{"name":"AutoPilot","version":"0.1"},"io.modelcontextprotocol/clientCapabilities":{}}}
     body=json.dumps({"jsonrpc":"2.0","id":1,"method":method,"params":params}).encode()
-    with build_opener(NoRedirect()).open(Request(URL,data=body,headers=headers),timeout=90) as r:
+    opener=build_opener(NoRedirect())
+    for attempt in range(2):
+        try:
+            r=opener.open(Request(URL,data=body,headers=headers),timeout=90)
+            break
+        except HTTPError as e:
+            # One bounded retry for an unavailable service. Rate limits and
+            # challenges remain terminal so this pilot never loops on a denial.
+            if e.code not in (502,503,504) or attempt: raise
+            time.sleep(5)
+    with r:
         if r.headers.get("cf-mitigated","").lower()=="challenge": raise ValueError("challenge")
         if "text/event-stream" in r.headers.get("Content-Type",""):
             size=0; data=[]; obj=None

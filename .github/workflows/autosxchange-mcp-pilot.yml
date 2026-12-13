@@ -11,4 +11,8 @@ jobs:
     timeout-minutes: 4
     steps:
       - uses: actions/checkout@v4
-      - run: python inventory-engine/collector/autosxchange_mcp.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m py_compile inventory-engine/collector/autosxchange_mcp.py
+      - run: python -u inventory-engine/collector/autosxchange_mcp.py

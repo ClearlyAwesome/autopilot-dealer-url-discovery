@@ -47,9 +47,9 @@ def summary(p):
     for r in rows:
         vin=r.get("vin")
         media=r.get("media") if isinstance(r.get("media"),dict) else {}
-        urls=photo_urls(r.get("photos"),r.get("images"),media.get("primaryImageUrl"),media.get("images"),media.get("photos"),media.get("gallery"))
+        urls=photo_urls(r.get("image"),r.get("photos"),r.get("images"),media.get("primaryImageUrl"),media.get("images"),media.get("photos"),media.get("gallery"))
         if valid(vin): photos_by_vin.setdefault(vin,set()).update(urls)
-        for key in ("photos","images","media"):
+        for key in ("image","photos","images","media"):
             value=r.get(key)
             if value is not None:
                 shape=key+":"+type(value).__name__

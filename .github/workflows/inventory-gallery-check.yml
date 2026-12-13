@@ -1,0 +1,13 @@
+name: Inventory gallery checks
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/inventory-gallery-check.yml','inventory-engine/gallery*.mjs']
+permissions:
+  contents: read
+jobs:
+  gallery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node inventory-engine/gallery.test.mjs

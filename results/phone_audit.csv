@@ -839,3 +839,123 @@ Sheet Row,Source ID,Website,Checked At UTC,Status,Notes
 839,5254,http://www.long-mcarthur.com,2026-12-12T08:53:10+00:00,published_unverified,
 840,115160,http://www.wheelermotors.com,2026-12-12T08:53:10+00:00,published_unverified,
 841,115114,http://www.championchevrolethowell.com,2026-12-12T08:53:10+00:00,robots_blocked,
+842,45554,http://www.alanjaychryslerdodgeramjeep.com,2026-12-13T00:42:25+00:00,robots_blocked,
+843,188724,http://www.stykemainchevy.com,2026-12-13T00:42:25+00:00,robots_blocked,
+844,401286,http://www.rivertown.subaru.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.rivertown.subaru.com', port=80): Max retries exceeded with url: /robots"
+845,164475,http://www.steetpontechevy.com,2026-12-13T00:42:25+00:00,published_unverified,
+846,35168,www.transitownemitsubishi.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.transitownemitsubishi.com', port=443): Max retries exceeded with url: "
+847,7990,http://www.bmooreford.com,2026-12-13T00:42:25+00:00,robots_blocked,
+848,68678,http://www.warrensburgchryslerdodgejeep.com,2026-12-13T00:42:25+00:00,published_unverified,
+849,132652,http://www.myhh-chevy.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.myhh-chevy.com', port=80): Max retries exceeded with url: /robots.txt ("
+850,153C,http://gardenanissan.com/,2026-12-13T00:42:25+00:00,not_found,
+851,69193,http://www.fiatusaofweslaco.com,2026-12-13T00:42:25+00:00,robots_blocked,
+852,AD7BC,http://www.volvodanvers.net/index.htm,2026-12-13T00:42:25+00:00,fetch_unavailable,HTTP 404
+853,21471,http://www.bmwofthewoodlands.com,2026-12-13T00:42:25+00:00,robots_blocked,
+854,192014,http://www.hicountrychevrolet.com,2026-12-13T00:42:25+00:00,robots_blocked,
+855,5380,www.powaymitsubishi.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.powaymitsubishi.com', port=443): Max retries exceeded with url: /robot"
+856,115196,http://www.shaheenlansing.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.shaheenlansing.com', port=443): Max retries exceeded with url: /robots"
+857,30150,http://www.ertle.subaru.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.ertle.subaru.com', port=80): Max retries exceeded with url: /robots.txt"
+858,31184,http://www.dchscioncity.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.dchscioncity.com', port=80): Max retries exceeded with url: /robots.txt"
+859,116516,http://www.rogerjenningsinc.com,2026-12-13T00:42:25+00:00,published_unverified,
+860,114791,http://www.trianglechevy.com,2026-12-13T00:42:25+00:00,published_unverified,
+861,4990,http://www.toyotaofoxnard.com,2026-12-13T00:42:25+00:00,robots_blocked,
+862,20626,http://www.seabreezeford.com,2026-12-13T00:42:25+00:00,published_unverified,
+863,114203,http://www.bullmotorco.com,2026-12-13T00:42:25+00:00,not_found,
+864,5415,,2026-12-13T00:42:25+00:00,missing_website,
+865,OH067,http://www.herrnsteinkiachillicothe.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.herrnsteinkiachillicothe.com', port=80): Max retries exceeded with url:"
+866,151783,http://www.morrisseygmc.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.morrisseygmc.com', port=80): Max retries exceeded with url: /robots.txt"
+867,9033,http://www.metrofordofokc.com,2026-12-13T00:42:25+00:00,robots_blocked,
+868,45060,http://www.gloucestertoyota.com,2026-12-13T00:42:25+00:00,robots_blocked,
+869,67328,http://www.healychryslerdodge.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.healychryslerdodge.com', port=443): Max retries exceeded with url: /ro"
+870,60451,http://www.crownlexus.com,2026-12-13T00:42:25+00:00,robots_blocked,
+871,86327,http://www.sewickleybmw.com,2026-12-13T00:42:25+00:00,robots_blocked,
+872,70528,http://www.beardmore.subaru.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.beardmore.subaru.com', port=80): Max retries exceeded with url: /robots"
+873,406A18,www.lancasteraudipa.com,2026-12-13T00:42:25+00:00,fetch_unavailable,robots_http_500
+874,119185,http://www.mccarthyauto.com,2026-12-13T00:42:25+00:00,redirect_mismatch,
+875,68937,http://www.northlakecjd.com,2026-12-13T00:42:25+00:00,robots_blocked,
+876,CA286,http://www.imperiokia.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.imperiokia.com', port=80): Max retries exceeded with url: /robots.txt ("
+877,37154,http://www.tricountyscion.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.tricountyscion.com', port=80): Max retries exceeded with url: /robots.t"
+878,42276,http://www.scionoffortworth.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.scionoffortworth.com', port=80): Max retries exceeded with url: /robots"
+879,7856,http://www.brenengenlincolnoftomah.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.brenengenlincolnoftomah.com', port=80): Max retries exceeded with url: "
+880,114615,http://www.home-motors.com,2026-12-13T00:42:25+00:00,published_unverified,
+881,114273,http://www.rayjoneschevy.com,2026-12-13T00:42:25+00:00,published_unverified,
+882,19074,http://www.billseidlenissan.com/,2026-12-13T00:42:25+00:00,fetch_unavailable,HTTP 404
+883,39121,www.rochester.mercedesdealer.com,2026-12-13T00:42:25+00:00,robots_blocked,
+884,44495,http://www.greendodge.net,2026-12-13T00:42:25+00:00,redirect_mismatch,
+885,38770,http://www.canandaiguachryslerdodgejeep.com,2026-12-13T00:42:25+00:00,robots_blocked,
+886,84,http://www.applelincoln.net,2026-12-13T00:42:25+00:00,robots_blocked,
+887,265567,http://www.landersbuickgmc.com,2026-12-13T00:42:25+00:00,published_unverified,
+888,114063,http://www.marchantchevy.net,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.marchantchevy.net', port=80): Max retries exceeded with url: /robots.tx"
+889,116645,http://www.cbgauto.com,2026-12-13T00:42:25+00:00,robots_blocked,
+890,72100,www.carlton.mercedesdealer.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.carlton.mercedesdealer.com', port=443): Max retries exceeded with url:"
+891,10351,http://www.kinney.subarudealer.com,2026-12-13T00:42:25+00:00,robots_blocked,
+892,114996,http://www.banksnh.com,2026-12-13T00:42:25+00:00,fetch_unavailable,HTTP 404
+893,60414,http://www.freedomchryslerjeepofharrisburg.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.heritagecdjrharrisburg.comrobots.txt', port=443): Max retries exceeded"
+894,1987,http://www.friendshipautos.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.friendshipautos.com', port=443): Max retries exceeded with url: /robot"
+895,195169,http://www.starkechevrolet.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.starkechevrolet.com', port=80): Max retries exceeded with url: /robots."
+896,177108,http://www.plazaomaha.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.plazaomaha.com', port=80): Max retries exceeded with url: /robots.txt ("
+897,231654,http://www.waschkechevrolet.com,2026-12-13T00:42:25+00:00,published_unverified,
+898,65258,http://www.bemidjichryslercenter.com,2026-12-13T00:42:25+00:00,robots_blocked,
+899,9976,http://www.automaxford.net,2026-12-13T00:42:25+00:00,fetch_unavailable,homepage_access_denied_http_403
+900,5076,www.miniofloveland.com,2026-12-13T00:42:25+00:00,robots_blocked,
+901,41063,http://www.robinsonscion.com,2026-12-13T00:42:25+00:00,not_found,
+902,407437,http://www.harpervw.com,2026-12-13T00:42:25+00:00,published_unverified,
+903,GA008,http://www.kiaofaugusta.com,2026-12-13T00:42:25+00:00,fetch_unavailable,homepage_access_denied_http_403
+904,25001,http://www.ronsayerschryslerjeepdodge.com,2026-12-13T00:42:25+00:00,published_unverified,
+905,51437,http://www.ilderton.com,2026-12-13T00:42:25+00:00,robots_blocked,
+906,39,http://www.centuryfordmtairy.com,2026-12-13T00:42:25+00:00,published_unverified,
+907,KY023,www.louisvillehyundai.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.louisvillehyundai.com', port=443): Max retries exceeded with url: /rob"
+908,5885,http://www.goldencircleford.net,2026-12-13T00:42:25+00:00,robots_blocked,
+909,20058,http://www.starlincolnofstreator.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.starlincolnofstreator.com', port=80): Max retries exceeded with url: /r"
+910,420324,http://www.volkswagenofsantafe.com,2026-12-13T00:42:25+00:00,robots_blocked,
+911,113083,http://www.dennymenholt.com,2026-12-13T00:42:25+00:00,robots_blocked,
+912,251277,http://www.milehighacura.com,2026-12-13T00:42:25+00:00,published_unverified,
+913,MD034,www.fitzwayhyundai.com,2026-12-13T00:42:25+00:00,published_unverified,
+914,2021,http://www.desertscionoftucson.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.desertscionoftucson.com', port=80): Max retries exceeded with url: /rob"
+915,117811,http://www.duttonmotorcompany.com,2026-12-13T00:42:25+00:00,published_unverified,
+916,6835,http://www.diffeeford.net,2026-12-13T00:42:25+00:00,fetch_unavailable,homepage_access_denied_http_403
+917,167884,http://www.barkerbuickgmc.com,2026-12-13T00:42:25+00:00,published_unverified,
+918,2947,http://nissan.noursefamily.com/,2026-12-13T00:42:25+00:00,robots_blocked,
+919,406436,http://www.wyomingvalleyvw.com,2026-12-13T00:42:25+00:00,fetch_unavailable,HTTP 409
+920,ND002,http://www.billbarthkia.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.billbarthkia.com', port=80): Max retries exceeded with url: /robots.txt"
+921,405069,http://www.charlottevw.com,2026-12-13T00:42:25+00:00,robots_blocked,
+922,40404,http://www.shelor.subaru.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.shelor.subaru.com', port=80): Max retries exceeded with url: /robots.tx"
+923,58081,http://www.waconiadodgechryslerjeep.com,2026-12-13T00:42:25+00:00,robots_blocked,
+924,75,http://www.thomassenford.net,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.thomassenford.net', port=80): Max retries exceeded with url: /robots.tx"
+925,49025,http://www.rockspringstoyota.com,2026-12-13T00:42:25+00:00,robots_blocked,
+926,196992,http://www.jacksonchevybuickgmc.com,2026-12-13T00:42:25+00:00,redirect_mismatch,
+927,158668,http://www.courtesyvp.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.courtesyvp.com', port=80): Max retries exceeded with url: /robots.txt ("
+928,11646,http://www.PompanoLincoln.net,2026-12-13T00:42:25+00:00,robots_blocked,
+929,KY014,http://www.walterskia.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.walterskia.com', port=80): Max retries exceeded with url: /robots.txt ("
+930,3212,http://www.denvillenissan.com,2026-12-13T00:42:25+00:00,not_found,
+931,43022,http://www.malonetoyota.com,2026-12-13T00:42:25+00:00,robots_blocked,
+932,113025,http://www.medvedchevroletcadillac.com,2026-12-13T00:42:25+00:00,not_found,
+933,112760,http://www.kerrychevrolet.com,2026-12-13T00:42:25+00:00,robots_blocked,
+934,37015,http://www.goodmannissan.com/,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.goodmannissan.com', port=80): Max retries exceeded with url: /robots.tx"
+935,FL137,www.headquarterhyundaiorlando.com,2026-12-13T00:42:25+00:00,robots_blocked,
+936,69179,http://www.lithiafiateugene.com,2026-12-13T00:42:25+00:00,robots_blocked,
+937,67198,http://www.tricitychryslerjeepdodge.com,2026-12-13T00:42:25+00:00,published_unverified,
+938,29087,http://www.crystalscion.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.crystalscion.com', port=80): Max retries exceeded with url: /robots.txt"
+939,251373,http://www.springfieldacura.com,2026-12-13T00:42:25+00:00,robots_blocked,
+940,405073,http://www.ftlauderdalevw.com,2026-12-13T00:42:25+00:00,robots_blocked,
+941,IL061,www.rosenhyundai.net,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.rosenhyundai.net', port=443): Max retries exceeded with url: /robots.t"
+942,8811,http://www.sentrylincolnofmedford.com,2026-12-13T00:42:25+00:00,robots_blocked,
+943,10022,http://www.lincolnfrederick.com,2026-12-13T00:42:25+00:00,not_found,
+944,45457,http://www.riveroakscjd.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.riveroakscjd.com', port=443): Max retries exceeded with url: /robots.t"
+945,42411,http://www.tristarchryslermotors.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.tristarchryslermotors.com', port=443): Max retries exceeded with url: "
+946,23276,http://www.BMWofSterling.com,2026-12-13T00:42:25+00:00,published_unverified,
+947,2867,http://teamnissandirect.com/,2026-12-13T00:42:25+00:00,published_unverified,
+948,201175,http://www.powergm.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.powergm.com', port=80): Max retries exceeded with url: /robots.txt (Cau"
+949,5225,http://www.FitzgeraldLincoln.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.fitzgeraldlincoln.com', port=80): Max retries exceeded with url: /robot"
+950,402184,http://www.vworland.com,2026-12-13T00:42:25+00:00,robots_blocked,
+951,60199,http://www.frankboucherchrysler.net,2026-12-13T00:42:25+00:00,fetch_unavailable,homepage_access_denied_http_403
+952,26202,http://www.franklinchrysler.net,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.franklinchrysler.net', port=443): Max retries exceeded with url: /robo"
+953,21614,http://www.bmwhudsonvalley.com,2026-12-13T00:42:25+00:00,fetch_unavailable,homepage_access_denied_http_403
+954,113297,http://www.raydennisonchevy.net,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.raydennisonchevy.net', port=80): Max retries exceeded with url: /robots"
+955,44708,http://www.owatonnachryslercenter.com,2026-12-13T00:42:25+00:00,published_unverified,
+956,215723,http://www.penskebuickgmc.com,2026-12-13T00:42:25+00:00,published_unverified,
+957,5426,http://www.antelopevalleylincoln.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.antelopevalleylincoln.com', port=80): Max retries exceeded with url: /r"
+958,10160,www.petemooremitsubishi.com,2026-12-13T00:42:25+00:00,fetch_unavailable,homepage_access_denied_http_403
+959,20301,http://www.sanderson-ford.com,2026-12-13T00:42:25+00:00,fetch_unavailable,homepage_access_denied_http_403
+960,45496,http://www.cottagegrovechryslerdodgejeepram.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPSConnectionPool(host='www.cottagegrovechryslerdodgejeepram.com', port=443): Max retries exceeded"
+961,45578,http://www.lovefieldchryslerdodgejeepram.com,2026-12-13T00:42:25+00:00,fetch_unavailable,"robots_unavailable: HTTPConnectionPool(host='www.lovefieldchryslerdodgejeepram.com', port=80): Max retries exceeded with"

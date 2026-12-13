@@ -11,4 +11,5 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      # Second wave: untested domains only
       - run: python inventory-engine/collector/remora-expansion.py

@@ -1,10 +1,6 @@
 name: Inventory engine offline checks
 on:
-  push:
-    branches: [inventory-engine-pilot]
-    paths:
-      - 'inventory-engine/**'
-      - '.github/workflows/inventory-engine-pilot.yml'
+  workflow_dispatch:
   pull_request:
     paths:
       - 'inventory-engine/**'

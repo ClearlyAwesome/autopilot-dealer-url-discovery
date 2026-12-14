@@ -18,7 +18,10 @@ catalog = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(catalog)
 
 MAX_IMAGE_CHECKS = 30  # Per market; deferred URLs are reported, never counted as verified.
-ALLOWED_QUERY_KEYS = frozenset({"impolicy", "w", "h", "width", "height", "quality", "format", "resize"})
+# Preserve provider-returned image URLs verbatim, including common CDN
+# cache parameters and the provider-supplied signature. Never mint signatures,
+# strip access controls, follow redirects, or log URL query values.
+ALLOWED_QUERY_KEYS = frozenset({"impolicy", "w", "h", "width", "height", "quality", "format", "resize", "a", "cb", "_", "sig"})
 
 
 def rows_by_vin(result):
@@ -56,7 +59,7 @@ def verify_image(url, blocked):
     """Return decoded image status, error category, and unreviewed query key names."""
     try:
         parts = urlsplit(url)
-        invalid = parts.hostname in blocked or parts.fragment or parts.port or not parts.hostname
+        invalid = (parts.scheme != "https" or parts.username or parts.password or parts.hostname in blocked or parts.fragment or parts.port or not parts.hostname or len(url) > 4096)
     except ValueError:
         return False, "skipped_url", set()
     if invalid:
@@ -74,8 +77,13 @@ def verify_image(url, blocked):
                 return False, "invalid_image_response", set()
             with Image.open(io.BytesIO(body)) as image:
                 size_ok = image.width >= 200 and image.height >= 150
+                if image.width * image.height > 30000000:
+                    return False, "pixel_limit", set()
                 image.verify()
-                return size_ok, None if size_ok else "undersized", set()
+            # verify() checks integrity; load() separately decodes pixel data.
+            with Image.open(io.BytesIO(body)) as decoded:
+                decoded.load()
+            return size_ok, None if size_ok else "undersized", set()
     except HTTPError as error:
         if error.code in (401, 403, 429):
             blocked.add(parts.hostname)

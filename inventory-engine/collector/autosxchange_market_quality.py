@@ -85,7 +85,7 @@ def verify_image(url, blocked):
         return size_ok, None if size_ok else "undersized", set()
     except ImageFetchError as error:
         if error.host:
-            print(json.dumps({"redirectHostForReview":error.host}), flush=True)
+            print(json.dumps({"redirectHostForReview":error.host,"sourceHost":urlsplit(url).hostname}), flush=True)
         return False, error.category, set()
     except (OSError, ValueError, TimeoutError, URLError) as error:
         return False, type(error).__name__, set()

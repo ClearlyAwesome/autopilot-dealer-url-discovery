@@ -1,11 +1,6 @@
 name: National coverage and robots diagnostics
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'src/national_diagnostics.py'
-      - '.github/workflows/national-diagnostics.yml'
 permissions:
   contents: read
 concurrency:

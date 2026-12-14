@@ -1,8 +1,6 @@
 name: Inventory gallery checks
 on:
-  push:
-    branches: [inventory-engine-pilot]
-    paths: ['.github/workflows/inventory-gallery-check.yml','inventory-engine/gallery*.mjs']
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:

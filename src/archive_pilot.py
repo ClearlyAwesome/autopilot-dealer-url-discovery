@@ -23,9 +23,11 @@ def main():
     index=json.loads(get('https://index.commoncrawl.org/collinfo.json'))[0]['cdx-api']
     if urllib.parse.urlsplit(index).hostname!='index.commoncrawl.org': raise ValueError('unexpected index host')
     counts=Counter(); seen=set()
+    checkpoint=out/'completed-domains.json'
+    completed=set(json.loads(checkpoint.read_text())) if checkpoint.exists() else set()
     with (out/'historical-candidates.jsonl').open('w') as f:
         stop=False
-        for domain,row in sorted(domains.items())[:10]:
+        for domain,row in [(d,r) for d,r in sorted(domains.items()) if d not in completed][:10]:
             for prefix in ('new-inventory','used-inventory','searchnew','searchused'):
                 q=urllib.parse.urlencode({'url':domain+'/'+prefix+'*','output':'json','filter':'status:200','pageSize':1})
                 counts['queries_attempted']+=1
@@ -43,7 +45,7 @@ def main():
                     counts['queries_successful']+=1
                 except urllib.error.HTTPError as e:
                     counts['http_'+str(e.code)]+=1
-                    if e.code in (401,403,429) or e.code>=500:
+                    if e.code not in (404,):
                         stop=True
                 except Exception as e:
                     counts[type(e).__name__]+=1
@@ -52,6 +54,9 @@ def main():
                 time.sleep(3)
             counts['domains_queried']+=1
             if stop: break
+            completed.add(domain)
+            checkpoint.write_text(json.dumps(sorted(completed)))
+    checkpoint.write_text(json.dumps(sorted(completed)))
     report={'counts':dict(counts),'eligible_domains':len(domains),'production_changed':False,'pilot_limit':10}
     (out/'report.json').write_text(json.dumps(report,indent=2)); print(json.dumps(report))
 if __name__=='__main__': main()

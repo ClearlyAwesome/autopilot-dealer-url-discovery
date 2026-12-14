@@ -11,7 +11,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlsplit
 from urllib.request import Request, build_opener
 
-from autosxchange_mcp import NoRedirect, search
+from autosxchange_mcp import search
+from safe_image_redirect import fetch_image, ImageFetchError
 
 spec = importlib.util.spec_from_file_location("catalog", Path(__file__).with_name("catalog-evaluation.py"))
 catalog = importlib.util.module_from_spec(spec)
@@ -20,7 +21,7 @@ spec.loader.exec_module(catalog)
 MAX_IMAGE_CHECKS = 30  # Per market; deferred URLs are reported, never counted as verified.
 # Preserve provider-returned image URLs verbatim, including common CDN
 # cache parameters and the provider-supplied signature. Never mint signatures,
-# strip access controls, follow redirects, or log URL query values.
+# strip access controls or log URL query values. Redirects are validated.
 ALLOWED_QUERY_KEYS = frozenset({"impolicy", "w", "h", "width", "height", "quality", "format", "resize", "a", "cb", "_", "sig"})
 
 
@@ -67,29 +68,28 @@ def verify_image(url, blocked):
     unknown = {key for key, _ in parse_qsl(parts.query, keep_blank_values=True)} - ALLOWED_QUERY_KEYS
     if unknown:
         return False, "unreviewed_query", unknown
+    def check_query(candidate):
+        keys = {key for key, _ in parse_qsl(urlsplit(candidate).query, keep_blank_values=True)} - ALLOWED_QUERY_KEYS
+        if keys:
+            raise ImageFetchError("unreviewed_redirect_query")
     try:
-        if not all(ipaddress.ip_address(addr[4][0]).is_global for addr in socket.getaddrinfo(parts.hostname, 443)):
-            return False, "nonpublic_dns", set()
         from PIL import Image
-        with build_opener(NoRedirect()).open(Request(url, headers={"Accept": "image/*", "User-Agent": "AutoPilotInventoryEvaluation/0.1"}), timeout=12) as response:
-            body = response.read(8000001)
-            if len(body) > 8000000 or not response.headers.get("Content-Type", "").startswith("image/"):
-                return False, "invalid_image_response", set()
-            with Image.open(io.BytesIO(body)) as image:
-                size_ok = image.width >= 200 and image.height >= 150
-                if image.width * image.height > 30000000:
-                    return False, "pixel_limit", set()
-                image.verify()
-            # verify() checks integrity; load() separately decodes pixel data.
-            with Image.open(io.BytesIO(body)) as decoded:
-                decoded.load()
-            return size_ok, None if size_ok else "undersized", set()
-    except HTTPError as error:
-        if error.code in (401, 403, 429):
-            blocked.add(parts.hostname)
-        return False, str(error.code), set()
+        body, hops = fetch_image(url, blocked, check_query)
+        with Image.open(io.BytesIO(body)) as image:
+            size_ok = image.width >= 200 and image.height >= 150
+            if image.width * image.height > 30000000:
+                return False, "pixel_limit", set()
+            image.verify()
+        with Image.open(io.BytesIO(body)) as decoded:
+            decoded.load()
+        return size_ok, None if size_ok else "undersized", set()
+    except ImageFetchError as error:
+        if error.host:
+            print(json.dumps({"redirectHostForReview":error.host}), flush=True)
+        return False, error.category, set()
     except (OSError, ValueError, TimeoutError, URLError) as error:
         return False, type(error).__name__, set()
+
 
 
 def audit(result, market, requested=10, verifier=verify_image):

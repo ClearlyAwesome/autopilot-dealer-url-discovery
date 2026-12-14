@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'src/integrity_check.py'
+      - 'src/national_diagnostics.py'
       - '.github/workflows/integrity.yml'
       - 'src/inventory_quality_audit.py'
       - 'tests/test_inventory_quality_audit.py'

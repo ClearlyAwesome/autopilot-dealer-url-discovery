@@ -1,5 +1,7 @@
 name: Common Crawl historical URL pilot
 on:
+  schedule:
+    - cron: '11,41 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -8,6 +10,7 @@ on:
       - '.github/workflows/archive-pilot.yml'
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: archive-readonly-pilot
   cancel-in-progress: false
@@ -22,6 +25,19 @@ jobs:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
       - run: python -m py_compile src/archive_pilot.py
+      - name: Restore previous successful checkpoint
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          prior=$(gh run list --workflow archive-pilot.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          if [[ -n "$prior" ]]; then
+            gh run download "$prior" --name archive-pilot --dir "$RUNNER_TEMP/archive-prior"
+            mkdir -p archive-staging
+            if [[ -f "$RUNNER_TEMP/archive-prior/completed-domains.json" ]]; then
+              cp "$RUNNER_TEMP/archive-prior/completed-domains.json" archive-staging/
+            fi
+          fi
       - run: python src/archive_pilot.py
       - uses: actions/upload-artifact@v6
         if: always()

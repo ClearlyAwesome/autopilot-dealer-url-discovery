@@ -95,6 +95,8 @@ def verify_image(url, blocked):
 def audit(result, market, requested=10, verifier=verify_image):
     rows = rows_by_vin(result)
     errors, unreviewed_keys, blocked = Counter(), Counter(), set()
+    field_gaps = Counter()
+    photo_gaps = Counter()
     with_urls = with_decoded = all_returned_decoded = usable = associations = evaluated = decoded = deferred = 0
     for records in rows.values():
         urls = returned_photo_urls(records)
@@ -114,7 +116,18 @@ def audit(result, market, requested=10, verifier=verify_image):
             unreviewed_keys.update(keys)
         with_decoded += bool(good)
         all_returned_decoded += bool(urls and good == len(urls))
-        complete_listing = any(r.get("year") and r.get("make") and r.get("model") and isinstance(r.get("price"), (int, float)) and r["price"] > 0 and r.get("seller") and r.get("listingUrl") for r in records)
+        def valid_field(r, field):
+            value = r.get(field)
+            if field == "price":
+                return type(value) in (int, float) and value > 0
+            return bool(value)
+        required = ("year", "make", "model", "price", "seller", "listingUrl")
+        for field in required:
+            if not any(valid_field(r, field) for r in records):
+                field_gaps[field] += 1
+        if not urls: photo_gaps["missing_url"] += 1
+        elif not good: photo_gaps["no_decoded_image"] += 1
+        complete_listing = any(all(valid_field(r, field) for field in required) for r in records)
         usable += bool(good and complete_listing)
     return {
         "market": market, "requested": requested, "validUniqueVins": len(rows),
@@ -124,6 +137,7 @@ def audit(result, market, requested=10, verifier=verify_image):
         "vehiclesWithAllReturnedPhotosDecoded": all_returned_decoded,
         "inventoryAndDecodedImage": usable, "technicalYieldPercent": 100 * usable / requested,
         "unreviewedQueryKeys": dict(unreviewed_keys), "imageErrors": dict(errors),
+        "missingRequiredFields": dict(field_gaps), "photoGaps": dict(photo_gaps),
         "sourceGalleryCompletenessVerified": False, "allSourcePhotosVerified": None,
         "visualVehicleMatchVerified": False, "fullAcceptancePercent": None,
         "productionDisplayEnabled": False,

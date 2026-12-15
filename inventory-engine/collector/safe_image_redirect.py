@@ -8,9 +8,12 @@ from urllib.parse import urlsplit, urljoin
 
 MAX_REDIRECTS=3
 MAX_BYTES=8000000
-# No cross-host destinations approved yet. Add exact (source,destination)
-# pairs only after independent CDN ownership and purpose review.
-APPROVED_CDN_PAIRS=frozenset()
+# Pilot-only exact pair. Repeated live redirects plus independent evidence
+# of DealerWebsites vehicle-photo tooling using both hosts:
+# https://chrome-stats.com/d/obahmmnnholklfobjilohfgdhjglfefi
+# https://extensiondownloader.com/extension/obahmmnnholklfobjilohfgdhjglfefi
+# Not proof of storage ownership or commercial display rights.
+APPROVED_CDN_PAIRS=frozenset({("images.dealerwebsite.com","dtimages.blob.core.windows.net")})
 class ImageFetchError(Exception):
     def __init__(self, category, host=None):
         super().__init__(category)

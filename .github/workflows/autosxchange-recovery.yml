@@ -1,0 +1,28 @@
+name: AutosXchange exact VIN recovery evaluation
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/autosxchange-recovery.yml']
+permissions:
+  contents: read
+jobs:
+  recovery:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - {market: Atlanta-GA, zip: '30303', make: Toyota, model: Camry}
+          - {market: Albuquerque-NM, zip: '87102', make: Ford, model: F-150}
+          - {market: New-York-NY, zip: '10001', make: Toyota, model: Camry}
+          - {market: Las-Vegas-NV, zip: '89146', make: Toyota, model: RAV4}
+          - {market: Miami-FL, zip: '33101', make: Honda, model: Civic}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==12.1.1
+      - run: python -u inventory-engine/collector/autosxchange_recovery.py "${{ matrix.market }}" "${{ matrix.zip }}" "${{ matrix.make }}" "${{ matrix.model }}"

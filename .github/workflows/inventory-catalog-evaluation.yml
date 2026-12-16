@@ -1,0 +1,15 @@
+name: Full catalog and photo coverage evaluation
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/inventory-catalog-evaluation.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: node inventory-engine/collector/api-adapter.test.mjs
+      - run: python inventory-engine/collector/catalog-evaluation.py

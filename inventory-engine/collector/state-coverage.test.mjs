@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {stateCoverage} from './state-coverage.mjs';
+const source={state:"NV",sourceId:"1",dealerId:"1",status:"approved",consumerDisplay:true,automatedCollection:true};
+const row={sourceId:"1",dealerId:"1",vin:"synthetic",freshness:"fresh",availability:"available",condition:"new"};
+const result=stateCoverage([source],[row,row]);
+assert.equal(Object.keys(result.states).length,50);
+assert.equal(result.states.NV.freshAvailableVins,1);
+assert.equal(result.states.NV.freshNewVins,1);
+assert.equal(result.statesWithFreshInventory,1);
+assert.equal(result.statesWithNewAndUsed,0);
+assert.equal(stateCoverage([source],[{...row,freshness:"stale"}]).statesWithFreshInventory,0);
+console.log("PASS 50-state reporting");

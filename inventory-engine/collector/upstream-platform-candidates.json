@@ -1,0 +1,697 @@
+[
+  {
+    "host": "www.frontierford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.frontierford.com/new-inventory/index.htm?model=Maverick&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "restricted",
+    "authorization": "unverified",
+    "nextAction": "seek express authorization or dealer feed",
+    "terms": "https://www.frontierford.com/terms.htm",
+    "reviewDate": "2026-12-12"
+  },
+  {
+    "host": "www.sunnyvaleford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.sunnyvaleford.com/new-inventory/index.htm?model=Maverick&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.putnamfordsanmateo.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.putnamfordsanmateo.com/all-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.serramonteford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.serramonteford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.fremontford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.fremontford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.fordsanleandro.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.fordsanleandro.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.livermoreford.net",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.livermoreford.net/new-inventory/ford-sale-livermore-ca.htm?make=Ford&model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.tracyford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.tracyford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.walnutcreekford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.walnutcreekford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.hilltopford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.hilltopford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "allstarford.net",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://allstarford.net/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.billbrandtford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.billbrandtford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.mantecafm.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.mantecafm.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bigvalleyford.biz",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.bigvalleyford.biz/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.riovistaford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.riovistaford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.henrycurtisford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.henrycurtisford.com/new-inventory/index.htm?reset=InventoryListing&make=Ford&model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.marincountyford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.marincountyford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.cypresscoastford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.cypresscoastford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.fordrazzari.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.fordrazzari.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.mcauleyford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.mcauleyford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.hanselford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.hanselford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.zumwaltford.net",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.zumwaltford.net/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.santamariaford.net",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.santamariaford.net/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.mullaheyford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.mullaheyford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.perryfordofsanluis.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.perryfordofsanluis.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.pasoford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.pasoford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.auburnford.net",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.auburnford.net/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.harroldford.net",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.harroldford.net/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.folsomlakeford.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.folsomlakeford.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.dtfords.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.dtfords.com/new-inventory/index.htm?model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.northbayford.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.northbayford.com/searchnew.aspx?Type=N&Year=2021&Make=Ford&Model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
+    "status": "restricted",
+    "authorization": "unverified",
+    "nextAction": "seek express authorization or dealer feed",
+    "currentPlatform": "dealerinspire",
+    "terms": "https://www.northbayford.com/terms-of-use/",
+    "reviewDate": "2026-12-12"
+  },
+  {
+    "host": "www.watsonvilleford.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.watsonvilleford.com/searchnew.aspx?Type=N&Year=2021&Make=Ford&Model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
+    "status": "current_site_verified",
+    "authorization": "unverified",
+    "nextAction": "locate applicable terms and verify platform",
+    "termsReview": "https://www.watsonvilleford.com/privacy-policy/",
+    "reviewDate": "2026-12-12"
+  },
+  {
+    "host": "www.fordstoremorganhill.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.fordstoremorganhill.com/car-dealer-san-jose-ca.html?Bodystyle=Premium&Model=Maverick&Year=2021",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.missionvalleyford.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.missionvalleyford.com/searchnew.aspx?Type=N&Make=Ford&Model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.jamesford.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.jamesford.com/searchnew.aspx?Type=N&Model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.futurefordofconcord.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.futurefordofconcord.com/searchnew.aspx?Make=Ford&Model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.napaford.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.napaford.com/cars-for-sale-napa-ca.html?Model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.santosford.net",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.santosford.net/searchnew.aspx?Model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.teamgreenwoodford.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.teamgreenwoodford.com/searchnew.aspx?Model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.woodlandford.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.woodlandford.com/searchnew.aspx?Model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.futureford.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.futureford.com/searchnew.aspx?Model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.futurefordofsacramento.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.futurefordofsacramento.com/searchnew.aspx?Model=Maverick",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.towneford.com",
+    "platformHint": "dealerinspire",
+    "historicalUrl": "https://www.towneford.com/new-vehicles/",
+    "evidence": "https://github.com/agelter/ford-scrape/blob/master/dealers/dealers/spiders/ford_dealerinspire.py",
+    "status": "current_site_verified",
+    "authorization": "unverified",
+    "nextAction": "verify platform and collection authorization",
+    "currentInventoryUrl": "https://www.towneford.com/searchall.aspx",
+    "reviewDate": "2026-12-12"
+  },
+  {
+    "host": "www.paulmillerbmw.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.paulmillerbmw.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwofbloomfield.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.bmwofbloomfield.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.parkavebmw.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.parkavebmw.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwramsey.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.bmwramsey.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.princetonbmw.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.princetonbmw.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwoffreehold.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.bmwoffreehold.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwofmtlaurel.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.bmwofmtlaurel.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwofwatertown.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.bmwofwatertown.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.thompsonbmw.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.thompsonbmw.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.danielsbmw.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.danielsbmw.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.westgermanbmw.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.westgermanbmw.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwmainline.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.bmwmainline.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.tomhesserbmw.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.tomhesserbmw.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwofdevon.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.bmwofdevon.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwofwyomingvalley.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.bmwofwyomingvalley.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwofreading.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.bmwofreading.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.unionparkbmw.com",
+    "platformHint": "dealercom",
+    "historicalUrl": "https://www.unionparkbmw.com/new-inventory/index.htm?model=X3&sortBy=internetPrice+desc&",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealercom.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.morristownbmw.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.morristownbmw.com/searchnew.aspx?pn=100&Model=X3&st=Price+desc",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwrox.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.bmwrox.com/searchnew.aspx?pn=100&Model=X3&st=Price+desc",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwnewton.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.bmwnewton.com/searchnew.aspx?pn=100&Model=X3&st=Price+desc",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwedison.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.bmwedison.com/searchnew.aspx?pn=100&Model=X3&st=Price+desc",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.flemingtonbmw.com",
+    "platformHint": "dealeron",
+    "historicalUrl": "https://www.flemingtonbmw.com/searchnew.aspx?pn=100&Model=X3&st=Price+desc",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealeron.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwofspringfieldnj.com",
+    "platformHint": "dealerinspire",
+    "historicalUrl": "https://www.bmwofspringfieldnj.com/new-vehicles/x3/",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealerinspire.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwoftenafly.com",
+    "platformHint": "dealerinspire",
+    "historicalUrl": "https://www.bmwoftenafly.com/new-vehicles/x3/",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealerinspire.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.circlebmw.com",
+    "platformHint": "dealerinspire",
+    "historicalUrl": "https://www.circlebmw.com/new-vehicles/x3/",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealerinspire.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwofturnersville.com",
+    "platformHint": "dealerinspire",
+    "historicalUrl": "https://www.bmwofturnersville.com/new-vehicles/x3/",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealerinspire.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwatlanticcity.com",
+    "platformHint": "dealerinspire",
+    "historicalUrl": "https://www.bmwatlanticcity.com/new-vehicles/x3/",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealerinspire.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwofgreenwich.com",
+    "platformHint": "dealerinspire",
+    "historicalUrl": "https://www.bmwofgreenwich.com/new-vehicles/x3/",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealerinspire.py",
+    "status": "restricted",
+    "authorization": "unverified",
+    "nextAction": "seek commercial authorization",
+    "terms": "https://www.bmwofgreenwich.com/penske-terms-of-use/",
+    "reviewDate": "2026-12-12"
+  },
+  {
+    "host": "www.bmwdarien.com",
+    "platformHint": "dealerinspire",
+    "historicalUrl": "https://www.bmwdarien.com/new-vehicles/x3/",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealerinspire.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwofridgefield.com",
+    "platformHint": "dealerinspire",
+    "historicalUrl": "https://www.bmwofridgefield.com/new-vehicles/x3/",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealerinspire.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwofbridgeport.com",
+    "platformHint": "dealerinspire",
+    "historicalUrl": "https://www.bmwofbridgeport.com/new-vehicles/x3/",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealerinspire.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.bmwofnorthhaven.com",
+    "platformHint": "dealerinspire",
+    "historicalUrl": "https://www.bmwofnorthhaven.com/new-vehicles/x3/",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealerinspire.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  },
+  {
+    "host": "www.ottosbmw.com",
+    "platformHint": "dealerinspire",
+    "historicalUrl": "https://www.ottosbmw.com/new-car/x3/",
+    "evidence": "https://github.com/ucabvas/bimmer-scrape/blob/master/dealers/dealers/spiders/bimmer_dealerinspire.py",
+    "status": "historical_candidate",
+    "authorization": "unverified",
+    "nextAction": "verify current platform, terms, exact approved URL and collection scope"
+  }
+]

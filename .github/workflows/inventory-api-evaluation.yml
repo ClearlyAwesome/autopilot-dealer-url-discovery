@@ -1,0 +1,16 @@
+name: One-shot public inventory API evaluation
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths:
+      - '.github/workflows/inventory-api-evaluation.yml'
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+      - name: Evaluate documented read endpoint once (aggregate diagnostics only)
+        run: python inventory-engine/collector/probe-public-api.py

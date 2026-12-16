@@ -1,0 +1,26 @@
+name: Parallel new dealership evaluation
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/remora-parallel-expansion.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - run: python inventory-engine/collector/remora-expansion.py --shard ${{ matrix.shard }} --shards 4
+  platform:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python inventory-engine/collector/platform_fingerprint.py
+      - run: node inventory-engine/collector/api-adapter.test.mjs

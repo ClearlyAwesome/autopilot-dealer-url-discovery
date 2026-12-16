@@ -1,0 +1,13 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {join} from 'node:path';
+import {createHash} from 'node:crypto';
+import {parseCSV,census} from './census.mjs';
+const input=process.argv[2]||'results/discoveries.csv';
+const output=process.argv[3]||'inventory-engine/local-output';
+const data=await readFile(input,'utf8');
+const result=census(parseCSV(data));
+const sourceSha256=createHash('sha256').update(data).digest('hex');
+await mkdir(output,{recursive:true});
+await writeFile(join(output,'census-report.json'),JSON.stringify({sourceSha256,...result.summary},null,2)+'\n');
+await writeFile(join(output,'pilot-candidates.json'),JSON.stringify({sourceSha256,notice:'Unverified candidates; no collection authorization.',candidates:result.cohort},null,2)+'\n');
+console.log(JSON.stringify(result.summary,null,2));

@@ -18,6 +18,9 @@ jobs:
       max-parallel: 2
       matrix:
         include:
+          - {market: Las-Vegas-NV, zip: '89146', make: Toyota, model: RAV4}
+          - {market: Albuquerque-NM, zip: '87102', make: Ford, model: F-150}
+          - {market: Atlanta-GA, zip: '30303', make: Toyota, model: Camry}
           - {market: Phoenix-AZ, zip: '85004', make: Toyota, model: RAV4}
           - {market: Los-Angeles-CA, zip: '90001', make: Honda, model: CR-V}
           - {market: Miami-FL, zip: '33101', make: Honda, model: Civic}

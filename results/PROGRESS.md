@@ -1,13 +1,13 @@
 # Auto Pilot inventory URL discovery
 
-Last run (UTC): **2026-12-17T16:52:59+00:00**
+Last run (UTC): **2026-12-17T20:51:12+00:00**
 
 - Dealerships in directory: **97,645**
 - Dealerships with both URLs: **6,590**
 - New inventory URLs: **7,291**
 - Used inventory URLs: **10,755**
 - Lease specials URLs: **1,677**
-- Dealerships checked this run: **8**
+- Dealerships checked this run: **0**
 - Total checks logged: **216,144**
 - Unique dealerships researched: **97,645** (100.0%)
 - Never checked remaining: **0**

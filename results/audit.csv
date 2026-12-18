@@ -216223,3 +216223,36 @@ Sheet Row,Source ID,Dealership,Website,Checked At UTC,Status,New Inventory URL,U
 6525,72254,Willis Infiniti,http://www.willisinfiniti.com,2026-12-18T16:45:06+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-18T16:45:06+00:00
 6554,TX125,Round Rock Kia,http://www.roundrockkia.com/,2026-12-18T16:45:06+00:00,no_matching_links,,,,,http://www.roundrockkia.com/,,,,2026-12-18T16:45:06+00:00
 6556,26929,Sacramento Chrysler Dodge Jeep Ram,http://www.sacsuperstore.com,2026-12-18T16:45:06+00:00,no_matching_links,,,,,https://www.carvanacdjrsacramento.com/,,,,2026-12-18T16:45:06+00:00
+4476,117076,Jim Harris Buick Gmc,http://www.jimharrisauto.com,2026-12-18T20:51:17+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-18T20:51:17+00:00
+8348,7472,Red Wing Ford,http://www.fordofredwing.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8402,64106,Lexus of Knoxville,http://www.lexusofknoxville.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8436,32132,Stevenson Toyota Scion,http://www.stevensontoyota.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8492,5534,Friendly Ford,http://www.friendlyfordlasvegas.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8504,CA080,Kia Country,http://www.kiacountry.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8543,408212,"Burlington Volkswagen, Inc.",http://www.burlingtonvw.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8570,114804,Lee Hoffpauir Inc.,http://www.lhauto.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8578,TX102,Bob Utter Kia,http://www.bobutterkia.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8579,23052,Allen Toyota,http://www.allentoyota.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8625,469,Bondy's Ford Lincoln,http://www.bondyslincolndothan.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8651,3893,Vista Ford Lincoln of Oxnard,http://www.vistalincolnoxnard.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8662,63131,Lexus of Southampton,http://www.lexusofsouthampton.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8713,61749,Roberson Motors,http://www.robersonmotorschryslerjeep.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8749,583,Younker Nissan,http://www.younkernissan.com/,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8766,11035,Teton Toyota,http://www.tetontoyota.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8804,409149,Antwerpen Volkswagen,http://www.antwerpenvw.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+8805,70507,Infiniti Of Tacoma At Fife,http://www.infinitioftacoma.com/,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+24208,overture:b3f232c6-6a2d-480b-bbf9-de70f2879d47,Unique Motor Sports,https://theuniquemotors.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+24935,overture:ae6a1be4-79b7-4d93-9d15-bcea1a8b5fd3,Minas Car,https://minascar.com,2026-12-18T20:51:17+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:17+00:00
+25269,overture:ed123f5f-3b7a-4336-aaa9-12722ccf584b,Custom Cars,https://customcars.org,2026-12-18T20:51:19+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:19+00:00
+26065,overture:c95a3e23-3548-4608-b9fb-e0c89584c4cd,Billy Sims Trailer Town,https://anrv4u.net,2026-12-18T20:51:19+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:19+00:00
+26254,overture:fee81523-14d9-43d4-9abd-81afb6c3c8c1,Southwest Autosports Inc.,https://southwestautosports.com,2026-12-18T20:51:19+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:19+00:00
+26960,overture:9c645810-b40e-4d82-98a8-269a0f4ad8ad,Quality Rv Inc,https://qualityrv.net,2026-12-18T20:51:19+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:19+00:00
+27821,overture:acb48b7e-6fc4-4c55-a3f7-5ec030846b87,Texas Country RV,https://texascountryrv.com,2026-12-18T20:51:19+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-18T20:51:19+00:00
+28627,overture:af969869-3aef-46bb-afe1-0625ec6dca3c,Jessica at Mac Haik CDJR,https://machaikdodge.com,2026-12-18T20:51:19+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:19+00:00
+30641,overture:70e48ecb-2fd6-4e1f-8f74-cce402b9b731,Mikes Auto Trade,https://mikesautotrade.com,2026-12-18T20:51:19+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:19+00:00
+32400,overture:eae440ee-8e06-4e63-9c81-c3b15a72281d,Nomadic Trans,https://nomadictraveling.com,2026-12-18T20:51:19+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:19+00:00
+34291,overture:388e8082-011b-4b37-99f6-f46ab716a488,Whiskey Mountain RV,https://whiskeymountainrv.com,2026-12-18T20:51:19+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:19+00:00
+34371,overture:ff055d09-1a03-46ee-b19c-d95711126219,Liberty Trail RV Denton,https://libertytrailrv.com,2026-12-18T20:51:19+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:19+00:00
+35141,overture:efd10d5f-f2a4-463a-a369-2b52155115ed,Auto Depot Remarketing,https://driveautodepot.com,2026-12-18T20:51:19+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:19+00:00
+35333,overture:e0ab56fd-dab0-4df3-b334-65eb28cccb9c,RV Masters Sales and Service,https://rvmasters.net,2026-12-18T20:51:19+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:19+00:00
+45168,overture:4d17ab47-48f0-403a-b5a3-2df4f679a2bf,Camper Maxx,https://campermaxx.com,2026-12-18T20:51:19+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-18T20:51:19+00:00

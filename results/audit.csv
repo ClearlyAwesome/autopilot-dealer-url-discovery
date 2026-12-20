@@ -216589,3 +216589,7 @@ Sheet Row,Source ID,Dealership,Website,Checked At UTC,Status,New Inventory URL,U
 18767,118373,"James Matthews, Inc.",http://www.drivematthews.com,2026-12-20T06:06:04+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-20T06:06:04+00:00
 18787,60149,Planet Chrysler Jeep Dodge Ram,http://www.planetchryslerjeepdodge.net,2026-12-20T06:06:04+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-20T06:06:04+00:00
 18802,44771,Griffin's Hub Chrysler Jeep Dodge,http://www.griffinshubchryslerjeepdodge.com,2026-12-20T06:06:04+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-20T06:06:04+00:00
+45261,overture:668017a0-5ab3-4903-9c22-6612e32cea77,Birmingham Broker,https://bhambroker.com,2026-12-20T11:59:29+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-20T11:59:29+00:00
+67406,overture:c62c9f93-54ed-4fe6-bed6-e02cc9833d6f,El Paso Outdoor Center,https://elpasooutdoor.com,2026-12-20T11:59:29+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-20T11:59:29+00:00
+69879,overture:11852efb-89f2-4225-827e-b4a57b191e19,Len Ebert & Sons,https://lenebert.com,2026-12-20T11:59:29+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-20T11:59:29+00:00
+93146,overture:63edade7-d38d-4b50-8127-32e0fd826fb5,Long Island Cars Direct,https://licarsdirect.com,2026-12-20T11:59:29+00:00,homepage_blocked,,,,,,homepage_access_denied_http_403,,,2026-12-20T11:59:29+00:00

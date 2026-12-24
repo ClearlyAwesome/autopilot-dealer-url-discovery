@@ -6239,3 +6239,123 @@ Sheet Row,Source ID,Website,Checked At UTC,Status,Notes
 6247,4501018,http://leith.porschedealer.com,2026-12-24T00:45:58+00:00,fetch_unavailable,robots_unavailable: connection_failure
 6248,60279,http://www.lithiachryslerjeepdodgeofgrandforks.net,2026-12-24T00:45:58+00:00,fetch_unavailable,robots_unavailable: tls_error
 6249,235336,http://www.friendlyfridleychevy.com,2026-12-24T00:45:58+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6250,9483,http://www.krantzford.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6251,4992,http://www.autonationford-jacksonville.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6252,69180,http://www.fiatusaofwilliston.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6253,69119,http://www.fiatusaofwallingford.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6254,44114,www.randallmitsubishi.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6255,31069,http://www.hoseltontoyota.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6256,233731,http://www.chevroletnaperville.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6257,114541,http://www.danhofchevy.net,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6258,408126,http://www.legendvw.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6259,196979,http://www.randyreedchevy.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: tls_error
+6260,60536,http://www.oxmoorchryslerdodgejeepram.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6261,6050,http://www.hartfordtoyota.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6262,1522,http://www.manleyfordbelvidere.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6263,4303,http://www.toyotasantamonica.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6264,115366,http://www.molye.com,2026-12-24T06:49:05+00:00,fetch_unavailable,HTTP 400
+6265,4433,http://www.griffithford.net,2026-12-24T06:49:05+00:00,published_unverified,
+6266,AD87V,http://www.vitivolvo.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6267,5490,http://nissanofsacramento.com,2026-12-24T06:49:05+00:00,fetch_unavailable,HTTP 409
+6268,70145,http://www.cliffwall.subaru.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6269,60419,http://www.keyeslexus.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6270,205415,http://www.gengras.gmpsdealer.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6271,5482,http://www.fallsfordcorbin.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6272,22044,http://www.millstoyota.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6273,5922,http://www.NatchezLincoln.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6274,24029,www.whitebearmitsu.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6275,10063,http://www.sandersonlincoln.net,2026-12-24T06:49:05+00:00,published_unverified,
+6276,17073,http://www.hixsontoyota.com,2026-12-24T06:49:05+00:00,published_unverified,
+6277,4521,http://www.tiptonford.net,2026-12-24T06:49:05+00:00,published_unverified,
+6278,251372,http://www.criswellacura.com,2026-12-24T06:49:05+00:00,published_unverified,
+6279,426002,http://www.serramontevolkswagen.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: tls_error
+6280,AA7RM,http://www.mtkiscovolvo.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: tls_error
+6281,74121,www.collierville.mercedesdealer.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: connect_timeout
+6282,j5395,www.jaguarwestashley.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6283,5505,,2026-12-24T06:49:05+00:00,missing_website,
+6284,119061,http://www.autonationcadillacportrichey.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6285,7743,http://www.BillMcRaelincoln.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6286,420001,http://www.hoyfoxvw.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6287,535,http://www.fedukeford.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: connect_timeout
+6288,2163,http://www.klabenlincoln.com,2026-12-24T06:49:05+00:00,published_unverified,
+6289,61004,http://www.chathamparkwaylexus.net,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6290,281165,http://www.donfranklincampbellsville.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6291,SC030,www.fortmillhyundai.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6292,2934,http://www.royobrien.net,2026-12-24T06:49:05+00:00,published_unverified,
+6293,289387,http://www.lbjchevroletinc.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6294,408382,http://www.vwofhuntington.com,2026-12-24T06:49:05+00:00,published_unverified,
+6295,234833,http://www.holmancadillac.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6296,NJ053,www.davishyundai.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6297,64602,http://www.lexusofbellevue.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6298,14053,http://www.motorinntoyotaofcarroll.com,2026-12-24T06:49:05+00:00,published_unverified,
+6299,2116,http://www.struckmanford.net,2026-12-24T06:49:05+00:00,robots_blocked,
+6300,409110,http://www.sharrettvolkswagen.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6301,112773,http://www.davekehlchevrolet.com,2026-12-24T06:49:05+00:00,published_unverified,
+6302,MO013,http://www.roperkia.com,2026-12-24T06:49:05+00:00,published_unverified,
+6303,20051,http://www.dahlforddavenport.com,2026-12-24T06:49:05+00:00,published_unverified,
+6304,44155,http://www.dodgeofwinterhaven.net,2026-12-24T06:49:05+00:00,published_unverified,
+6305,68479,http://www.naberchryslerdodgejeep.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: tls_error
+6306,115057,http://www.cargillchevy.biz,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6307,20648,http://www.hinkleyandsons.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6308,32037,http://www.southlakenissan.com/,2026-12-24T06:49:05+00:00,robots_blocked,
+6309,403068,http://www.bettenvolkswagen.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6310,45338,http://www.johnlsullivandodgechrysler.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6311,42561,http://www.berlincitysdodgejeepchrysler.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6312,43048,www.wallacemitsubishicars.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6313,140676,http://www.cascade-or.subaru.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6314,4500413,http://ed-carroll.porschedealer.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: connection_failure
+6315,113193,http://www.billwalshstreator.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6316,5137,http://www.applefordva.net,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6317,701,http://www.douglassford.net,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6318,403C23,www.audiofrochesterhills.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: tls_error
+6319,4500577,http://international-autos.porschedealer.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6320,MA008,http://www.kiaofwestspringfield.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6321,4893,http://www.midwaymiami.com,2026-12-24T06:49:05+00:00,published_unverified,
+6322,71119,http://www.motorwerksinfiniti.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6323,16718,http://www.theautomasterbmw.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6324,3261,http://www.lianissanenfield.com/,2026-12-24T06:49:05+00:00,published_unverified,
+6325,5955,http://www.vernonfordsales.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6326,2054,http://www.scionofsurprise.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6327,43417,http://www.oxendalechryslerdodgejeep.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6328,407458,http://www.vwcoolsprings.com,2026-12-24T06:49:05+00:00,redirect_mismatch,
+6329,38006,www.somitsubishi.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6330,14051,http://www.rickcollinsscion.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6331,3445,http://www.razzari-nissan.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6332,113461,http://www.tomhenrychevy.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: connect_timeout
+6333,1007,http://www.billpenneyscion.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6334,VA037,http://blackwellkia.com,2026-12-24T06:49:05+00:00,published_unverified,
+6335,6996,http://www.larryhmillerprovofl.com,2026-12-24T06:49:05+00:00,published_unverified,
+6336,402F09,www.zimbrickaudiofmadison.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_500
+6337,113814,http://www.lucaschev.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6338,22800,http://www.competitionbmw.com,2026-12-24T06:49:05+00:00,published_unverified,
+6339,401059,http://www.mattievw.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6340,20666,http://www.feussnersford.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6341,466,http://www.waybrothersford.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6342,j5787,www.alvarezjaguar.net,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: tls_error
+6343,43599,http://www.barrychryslerdodgejeep.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: tls_error
+6344,116263,http://www.groverchevybuick.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6345,69163,http://www.fiatusaofbatonrouge.net,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6346,117527,http://www.kingflorencegm.com,2026-12-24T06:49:05+00:00,published_unverified,
+6347,45057,http://www.haleytoyota.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6348,68387,http://www.mjmcguire.net,2026-12-24T06:49:05+00:00,published_unverified,
+6349,117725,http://www.grovergm.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6350,5390,www.sanrafaelmitsubishi.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6351,114794,http://www.grandprizechevrolet.net,2026-12-24T06:49:05+00:00,redirect_mismatch,
+6352,112382,http://www.eischenchevrolet.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6353,40451,http://www.rk-virginia.subaru.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6354,44207,,2026-12-24T06:49:05+00:00,missing_website,
+6355,67679,http://www.beckchryslerdodgejeep.com,2026-12-24T06:49:05+00:00,fetch_unavailable,rate_limited_http_429
+6356,112840,http://www.vosschevy.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6357,45612,http://www.ramcountrychryslerdodgejeepram.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6358,AA7YM,http://www.bettenvolvo.com/index.htm,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429
+6359,20523,http://www.familyfd.com,2026-12-24T06:49:05+00:00,not_found,
+6360,33027,http://www.minottoyota.com,2026-12-24T06:49:05+00:00,fetch_unavailable,homepage_access_denied_http_403
+6361,31167,http://www.scionofbatavia.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6362,5196,http://www.nissanmankato.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6363,4926,http://www.dgccf.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6364,60905,http://www.jmlexus.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6365,4528,http://www.northbakersfieldtoyota.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6366,NJ043,http://www.kiakrazy.com,2026-12-24T06:49:05+00:00,robots_blocked,
+6367,CA252,http://www.premierkiaoffremont.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_unavailable: dns_failure
+6368,3182,http://www.westernslopelincoln.com,2026-12-24T06:49:05+00:00,redirect_mismatch,
+6369,4501444,http://euroclassics.porschedealer.com,2026-12-24T06:49:05+00:00,fetch_unavailable,robots_http_429

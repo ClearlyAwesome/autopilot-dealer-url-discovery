@@ -220847,3 +220847,11 @@ Sheet Row,Source ID,Dealership,Website,Checked At UTC,Status,New Inventory URL,U
 8274,119417,"Rotman Motor Co., Inc.",http://www.rotmanmotor.net,2026-12-26T16:37:22+00:00,no_matching_links,,,,,https://www.rotmanmotor.net/,,,,2026-12-26T16:37:22+00:00
 8281,5388,Jenkins Nissan Of Brunswick,http://JENKINSNISSANOFBRUNSWICK.COM,2026-12-26T16:37:22+00:00,no_matching_links,,,,,https://www.jenkinsnissanofbrunswick.com/,,,,2026-12-26T16:37:22+00:00
 6702,113928,"K & L Auto Sales, Inc.",http://www.klautoinc.com,2026-12-26T20:24:03+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-26T20:24:03+00:00
+8373,2524,Horace Nissan,http://www.horacenissan.com,2026-12-27T05:29:07+00:00,no_matching_links,,,,,http://www.horacenissan.com/,,,,2026-12-27T05:29:07+00:00
+8379,12152,Galesburg Scion,http://www.galesburgscion.com,2026-12-27T05:29:07+00:00,no_matching_links,,,,,https://www.galesburgscion.com/,,,,2026-12-27T05:29:07+00:00
+8424,6715,"Advantage Ford Lincoln, Inc.",http://www.advantageford.net,2026-12-27T05:29:07+00:00,no_matching_links,,,,,https://advantageford.net/,,,,2026-12-27T05:29:07+00:00
+8426,6787,Lake Elsinore Ford,http://www.lakeelsinoreford.net,2026-12-27T05:29:07+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-27T05:29:07+00:00
+8455,8139,"Guetterman Motors, Inc.",http://www.guettermanmotors.com,2026-12-27T05:29:07+00:00,robots_unavailable,,,,,,robots_unavailable: connection_failure,,,2026-12-27T05:29:07+00:00
+8460,26998,Doug Smith Chrysler Dodge Jeep Ram,http://www.dougsmithspanishfork.com,2026-12-27T05:29:07+00:00,no_matching_links,,,,,https://dougsmithspanishfork.com/,,,,2026-12-27T05:29:07+00:00
+8470,5034,Stevinson Toyota West and Scion,http://www.stevinsonscionwest.com,2026-12-27T05:29:07+00:00,no_matching_links,,,,,http://www.stevinsonscionwest.com/,,,,2026-12-27T05:29:07+00:00
+8494,7777,Future Ford of Clovis,http://www.futurefordclovis.net,2026-12-27T05:29:07+00:00,found_used_only,,https://www.futurefordclovis.com/inventory/used-vehicles/,,homepage navigation; live category page,https://www.futurefordclovis.com/,,https://www.futurefordclovis.com/new-specials/,sitemap; live lease specials page,2026-12-27T05:29:07+00:00

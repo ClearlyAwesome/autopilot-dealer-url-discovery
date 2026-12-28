@@ -1272,7 +1272,7 @@ Sheet Row,Source ID,Dealership,Website,Email,Role,Email Source URL,Email Evidenc
 12934,7469,"Show Low Ford, Inc.",http://www.showlowford.net,,,,,https://www.showlowford.com/contactus.aspx,2026-11-28T10:40:15+00:00,form_url_only
 12948,115036,"Ron Currier'S Hilltop Chevrolet, Inc.",http://www.hilltopchevy.com,,,,,https://www.hilltopchevy.com/contactus.aspx,2026-11-28T10:40:20+00:00,form_url_only
 12950,9156,Ed Morse Delray Toyota,http://www.delraytoyota.com,info@edmorse.com,general,https://www.delraytoyota.com/contactus.aspx,public website; mailbox not verified,https://www.delraytoyota.com/contactus.aspx,2026-11-28T10:40:20+00:00,published_only_not_deliverability_verified
-12960,2300,George Waikem Ford Inc,http://www.georgewaikemford.com,,,,,https://georgewaikemford.com/ContactUs,2026-11-28T10:40:23+00:00,form_url_only
+12960,2300,George Waikem Ford Inc,http://www.georgewaikemford.com,,,,,https://georgewaikemford.com/ContactUs,2026-12-28T20:23:48+00:00,form_url_only
 12963,2910,Wallwork Truck Center,http://www.wallworktrucks-ford.com,,,,,http://www.wallworktrucks-ford.com/contact-us/,2026-11-28T10:40:25+00:00,form_url_only
 12970,62590,Twin Rivers Chrysler Jeep Dodge,http://www.twinriverschryslerjeepdodge.com,,,,,https://www.twinriverschryslerjeepdodge.com/contactus.aspx,2026-11-28T10:40:26+00:00,form_url_only
 12980,3776,Landers Nissan,http://www.landersnissan.com,,,,,https://www.landersnissan.com/contact/,2026-11-28T10:40:31+00:00,form_url_only
@@ -1410,14 +1410,14 @@ Sheet Row,Source ID,Dealership,Website,Email,Role,Email Source URL,Email Evidenc
 13779,TN024,Russell Barnett Kia,http://www.russellbarnett.com,,,,,https://www.russellbarnett.com/contactus.aspx,2026-11-28T10:46:37+00:00,form_url_only
 13797,45641,Sumter Chrysler Dodge Jeep Ram,http://www.sumterchryslerdodgejeepram.com,,,,,https://www.sumterchryslerdodgejeepram.com/contactus.aspx,2026-11-28T10:46:43+00:00,form_url_only
 13800,113144,Sax Motor Co.,http://www.saxmotordickinson.com,,,,,https://www.saxmotor.com/contactus.aspx,2026-11-28T10:46:43+00:00,form_url_only
-13801,7102,"Harry K Ford Store, Inc.",http://www.harrykford.com,marketing@harrykford.com,general,http://www.harrykford.com/,public website; mailbox not verified,http://www.harrykford.com/about/contact,2026-11-28T10:46:44+00:00,published_only_not_deliverability_verified
+13801,7102,"Harry K Ford Store, Inc.",http://www.harrykford.com,marketing@harrykford.com,general,http://www.harrykford.com/,public website; mailbox not verified,http://www.harrykford.com/about/contact,2026-12-28T20:24:12+00:00,published_only_not_deliverability_verified
 13804,251224,Southern Motors Acura,http://www.southernmotorsacura.com,,,,,https://www.southernmotorsacura.com:443/contact-us,2026-11-28T10:46:44+00:00,form_url_only
 13806,117443,"Ken Waschke Auto Plaza, Inc.",http://www.kensautoplaza.com,,,,,https://www.kensautoplaza.com/contactus.aspx,2026-11-28T10:46:46+00:00,form_url_only
 13816,133067,"Heritage Chevrolet, Inc.",http://www.heritagechev.com,,,,,https://www.heritagechev.com/contactus.aspx,2026-11-28T10:46:48+00:00,form_url_only
 13836,112001,"Tripe Motor Company, Inc.",http://www.tripechevrolet.com,,,,,https://www.tripechevrolet.com/contactus.aspx,2026-11-28T10:46:56+00:00,form_url_only
 13840,9098,Ted Britt Chantilly Ford Lincoln,http://www.tedbrittchantilly.com,,,,,https://www.tedbrittchantilly.com/contactus.aspx,2026-11-28T10:48:15+00:00,form_url_only
 13841,6442,Pugmire Ford of Cartersville,http://www.pugmirefordcartersville.com,,,,,https://www.pugmirefordcartersville.com/contactus.aspx,2026-11-28T10:48:15+00:00,form_url_only
-13868,162244,Kitahara Gmc Buick,http://www.kitaharabuickgmc.com,,,,,https://kitaharabuickgmc.com/?page=contact,2026-11-28T10:48:24+00:00,form_url_only
+13868,162244,Kitahara Gmc Buick,http://www.kitaharabuickgmc.com,,,,,https://kitaharabuickgmc.com/?page=contact,2026-12-28T20:23:53+00:00,form_url_only
 13876,215752,Northtown Automotive,http://www.northtownusa.com,,,,,https://www.northtownusa.com/contactus.aspx,2026-11-28T10:48:25+00:00,form_url_only
 13880,114059,Sir Walter Chevrolet Company,http://www.raleighchevy.com,,,,,https://www.sirwalter.com/contactus.aspx,2026-11-28T10:48:29+00:00,form_url_only
 13882,113636,"R. D. Banks Chevrolet, Inc.",http://www.rdbankschevrolet.com,,,,,https://www.rdbankschevrolet.com/contactus.aspx,2026-11-28T10:48:29+00:00,form_url_only
@@ -1430,6 +1430,7 @@ Sheet Row,Source ID,Dealership,Website,Email,Role,Email Source URL,Email Evidenc
 13933,IL064,Bob Rohrman Schaumburg Kia,http://www.schaumburgkia.com,bill.mitchell@rohrmanauto.com,general,https://www.schaumburgkia.com/staff.aspx,public website; mailbox not verified,https://www.schaumburgkia.com/contactus.html,2026-11-28T10:48:48+00:00,published_only_not_deliverability_verified
 13937,115171,Randy Wise Chevrolet,http://www.randywisechevy.com,,,,,https://www.randywisechevy.com/contactus.aspx,2026-11-28T10:48:50+00:00,form_url_only
 13945,NJ065,Toms River Kia,http://tomsriverkia.com,,,,,https://www.mattblattkiatr.com/contactus.aspx,2026-11-28T10:48:53+00:00,form_url_only
+13953,7933,Worthington Ford,http://www.worthingtonfordnewcars.com,,,,,https://worthingtonfordnewcars.com/contact/,2026-12-28T20:23:54+00:00,form_url_only
 13954,45113,Briggs Dodge,http://www.briggsdodge.net,,,,,https://www.briggsdodge.net/contactus.aspx,2026-11-28T10:48:58+00:00,form_url_only
 13964,9801,"Midland Ford Lincoln, Inc.",http://www.midlandford.com,,,,,https://www.midlandford.com/contactus.aspx,2026-12-05T13:48:49+00:00,form_url_only
 13965,2414,"Billingsley Ford, LLC",http://www.fordok.com,,,,,https://www.fordok.com/contactus,2026-11-28T10:49:01+00:00,form_url_only
@@ -1540,7 +1541,7 @@ Sheet Row,Source ID,Dealership,Website,Email,Role,Email Source URL,Email Evidenc
 14754,112438,Stevens 5-Star Car & Truck Center,http://www.stevens5star.com,,,,,https://www.stevens5star.com/contactus.aspx,2026-11-28T10:55:01+00:00,form_url_only
 14756,5100,Blue Springs Ford,http://www.bluespringsford.net,,,,,https://www.bluespringsford.com/contactus,2026-11-28T10:55:03+00:00,form_url_only
 14765,115136,Midway Chevrolet,http://www.midwayplainwell.com,,,,,https://www.midwayplainwell.com/contactus.aspx,2026-11-28T10:55:07+00:00,form_url_only
-14767,45062,Priority Toyota,http://www.prioritytoyota.com,,,,,https://www.prioritytoyota.com/contactus.aspx,2026-11-28T10:55:07+00:00,form_url_only
+14767,45062,Priority Toyota,http://www.prioritytoyota.com,,,,,https://www.prioritytoyota.com/contactus.aspx,2026-12-28T20:23:57+00:00,form_url_only
 14779,20360,Bell Ford,http://www.bellford.net,websitecompliance@bergegroup.com,general,https://www.bellford.com:443/,public website; mailbox not verified,https://www.bellford.com/contact-us/,2026-12-05T13:48:55+00:00,published_only_not_deliverability_verified
 14795,114952,Central Chevrolet Inc,http://www.centralchevyauto.com,marketing@centralchevyauto.com,general,https://www.centralchevyauto.com/contactus.aspx,public website; mailbox not verified,https://www.centralchevyauto.com/contactus.aspx,2026-11-28T10:55:18+00:00,published_only_not_deliverability_verified
 14800,26968,Lia Chrysler Jeep Dodge Ram Northampton,http://www.liachryslerjeepdodgeramnorthampton.com,,,,,https://www.liachryslerjeepdodgeramnorthampton.com/contactus.aspx,2026-11-28T10:55:19+00:00,form_url_only
@@ -1684,7 +1685,7 @@ Sheet Row,Source ID,Dealership,Website,Email,Role,Email Source URL,Email Evidenc
 15794,PA059,Kia Of West Chester,http://www.kiaofwestchester.com,info@kiaofwestchester.com,general,https://www.kiaofwestchester.com/contact-service.html,public website; mailbox not verified,https://www.kiaofwestchester.com/contact-service.html,2026-11-28T18:41:47+00:00,published_only_not_deliverability_verified
 15797,210165,Pogue Chevrolet Buick Gmc,http://www.poguechevrolet.com,,,,,https://www.poguechevrolet.com/contactus.aspx,2026-11-28T18:41:51+00:00,form_url_only
 15802,9469,Randall Reed's Prestige Ford,http://www.randallreedsprestigeford.com,,,,,https://www.randallreedsplanetford635.com/contact-us/,2026-11-28T18:41:52+00:00,form_url_only
-15806,259504,Permian Chevrolet Buick Gmc Cadillac,http://www.permianauto.com,ojohn@ojohn.com,general,https://permianauto.com/,public website; mailbox not verified,,2026-11-28T18:41:56+00:00,published_only_not_deliverability_verified
+15806,259504,Permian Chevrolet Buick Gmc Cadillac,http://www.permianauto.com,ojohn@ojohn.com,general,https://permianauto.com/,public website; mailbox not verified,,2026-12-28T20:24:06+00:00,published_only_not_deliverability_verified
 15811,114330,"Springhill Motor Co., Inc.",http://www.springhillmotorco.com,,,,,https://www.springhillmotorco.com/contactus.aspx,2026-11-28T18:41:57+00:00,form_url_only
 15818,234225,Chevrolet Cadillac Of Bellevue,http://www.chevroletcadillacofbellevue.com,,,,,https://www.chevroletofbellevue.com/contactus.aspx,2026-11-28T18:42:01+00:00,form_url_only
 15825,402420,Volkswagen of Duluth,http://www.vwofduluth.com/,,,,,https://www.vwofduluth.com/contactus,2026-11-28T18:42:03+00:00,form_url_only
@@ -1734,7 +1735,7 @@ Sheet Row,Source ID,Dealership,Website,Email,Role,Email Source URL,Email Evidenc
 16097,977,Ed Hicks Nissan,http://www.edhicksnissan.com/,,,,,https://www.edhicksnissan.com/contactus,2026-12-05T18:53:21+00:00,form_url_only
 16103,280295,Poage Chevrolet,http://www.poagechevrolet.com,,,,,https://www.poagechevrolet.com/contactus.aspx,2026-11-28T18:44:42+00:00,form_url_only
 16108,189510,Flow Buick-Gmc,http://www.flowfayettevillebuickgmc.com,,,,,https://www.flowfayettevillebuickgmc.com/contactus.aspx,2026-11-28T18:44:43+00:00,form_url_only
-16110,CT025,Quality Hyundai,www.myqualityhyundai.com,business@hbz-violet.com,general,https://www.myqualityhyundai.com/,public website; mailbox not verified,,2026-11-28T18:44:43+00:00,published_only_not_deliverability_verified
+16110,CT025,Quality Hyundai,www.myqualityhyundai.com,business@hbz-violet.com,general,https://www.myqualityhyundai.com/,public website; mailbox not verified,,2026-12-28T20:24:09+00:00,published_only_not_deliverability_verified
 16122,17027,Van-Trow Toyota,http://www.vantrowtoyota.com,,,,,https://www.vantrowtoyota.com/contactus.aspx,2026-11-28T18:44:47+00:00,form_url_only
 16136,116627,"Gay Buick Gmc, Inc.",http://www.gaybuickgmc.com,,,,,https://www.gaybuickgmc.com/contactus.aspx,2026-11-28T18:44:51+00:00,form_url_only
 16157,115101,"George Matick Chevrolet, Inc.",http://www.matickchevy.com,,,,,https://www.matickchevy.com/contactus.aspx,2026-11-28T18:44:59+00:00,form_url_only

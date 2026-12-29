@@ -221250,3 +221250,7 @@ Sheet Row,Source ID,Dealership,Website,Checked At UTC,Status,New Inventory URL,U
 6953,3782,Rye Ford Inc,http://www.ryeford.com,2026-12-29T18:20:17+00:00,robots_unavailable,,,,,,robots_http_503,,,2026-12-29T18:20:17+00:00
 8692,j5768,Jaguar of Tampa,www.jaguaroftampa.net,2026-12-29T18:20:17+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-29T18:20:17+00:00
 8781,45527,Concord Chrysler Dodge Jeep Ram,http://www.concordchryslerdodgejeepram.com,2026-12-29T18:20:17+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-29T18:20:17+00:00
+9267,111929,Deter Motor Co.,http://www.determotorcompany.com,2026-12-29T23:47:16+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-29T23:47:16+00:00
+9512,5361,Glendale Mitsubishi-Ca,www.glendalemitsubishi.com,2026-12-29T23:47:16+00:00,no_matching_links,,,,,https://www.glendalemitsubishi.com/,,,,2026-12-29T23:47:16+00:00
+10321,37127,Colonial Toyota,http://www.colonialtoyotapa.com,2026-12-29T23:47:16+00:00,robots_unavailable,,,,,,robots_unavailable: connect_timeout,,,2026-12-29T23:47:16+00:00
+10664,3520,O'Brien Nissan,http://www.myobriennissan.com/,2026-12-29T23:47:16+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-29T23:47:16+00:00

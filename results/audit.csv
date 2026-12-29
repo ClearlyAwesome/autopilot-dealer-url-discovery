@@ -221247,3 +221247,6 @@ Sheet Row,Source ID,Dealership,Website,Checked At UTC,Status,New Inventory URL,U
 19087,42182,Kinsel Toyota,http://www.kinseltoyota.com,2026-12-29T10:44:40+00:00,no_matching_links,,,,,http://www.kinseltoyota.com/,,,,2026-12-29T10:44:40+00:00
 19147,45160,Landers Dodge Chrysler Jeep Ram,http://www.landersdodgechryslerjeep.net,2026-12-29T10:44:40+00:00,robots_unavailable,,,,,,robots_unavailable: connection_refused,,,2026-12-29T10:44:40+00:00
 19167,60455,Lexus Escondido,http://www.lexusescondido.com,2026-12-29T10:44:40+00:00,no_matching_links,,,,,https://lexusescondido.com/,,,,2026-12-29T10:44:40+00:00
+6953,3782,Rye Ford Inc,http://www.ryeford.com,2026-12-29T18:20:17+00:00,robots_unavailable,,,,,,robots_http_503,,,2026-12-29T18:20:17+00:00
+8692,j5768,Jaguar of Tampa,www.jaguaroftampa.net,2026-12-29T18:20:17+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-29T18:20:17+00:00
+8781,45527,Concord Chrysler Dodge Jeep Ram,http://www.concordchryslerdodgejeepram.com,2026-12-29T18:20:17+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-29T18:20:17+00:00

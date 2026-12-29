@@ -221237,3 +221237,13 @@ Sheet Row,Source ID,Dealership,Website,Checked At UTC,Status,New Inventory URL,U
 18731,1405,Sands Ford of Red Hill,http://www.sandsfordofredhill.com,2026-12-29T03:04:36+00:00,no_matching_links,,,,,https://www.sandsfordofredhill.com/,,,,2026-12-29T03:04:36+00:00
 18777,6644,Williamsburg Motors Inc,http://www.williamsburgford.com,2026-12-29T03:04:36+00:00,no_matching_links,,,,,https://www.williamsburgford.com/,,,,2026-12-29T03:04:36+00:00
 18786,420158,Al Serra Volkswagen,http://www.alserravw.com,2026-12-29T03:04:36+00:00,no_matching_links,,,,,http://www.alserravw.com/,,,,2026-12-29T03:04:36+00:00
+8426,6787,Lake Elsinore Ford,http://www.lakeelsinoreford.net,2026-12-29T10:44:40+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-29T10:44:40+00:00
+8455,8139,"Guetterman Motors, Inc.",http://www.guettermanmotors.com,2026-12-29T10:44:40+00:00,robots_unavailable,,,,,,robots_unavailable: connection_failure,,,2026-12-29T10:44:40+00:00
+18843,116908,Knight Buick Gmc,http://www.knightauto.com,2026-12-29T10:44:40+00:00,no_matching_links,,,,,https://www.knightauto.com/,,,,2026-12-29T10:44:40+00:00
+18970,194073,Providence Autos,http://www.providencegmc.com,2026-12-29T10:44:40+00:00,no_matching_links,,,,,https://providencegmc.com/,,,,2026-12-29T10:44:40+00:00
+18979,402635,Frank Boucher VW of Janesville,http://www.janesvillevw.com,2026-12-29T10:44:40+00:00,no_matching_links,,,,,https://www.janesvillevw.com/,,,,2026-12-29T10:44:40+00:00
+18994,31016,Lovering Mitsubishi,www.loveringmitsubishi.com,2026-12-29T10:44:40+00:00,no_matching_links,,,,,https://loveringmitsubishi.com/,,,,2026-12-29T10:44:40+00:00
+19055,203356,Adams Motor Company,http://www.adamsmotorcompany.com,2026-12-29T10:44:40+00:00,no_matching_links,,,,,http://www.adamsmotorcompany.com/,,,,2026-12-29T10:44:40+00:00
+19087,42182,Kinsel Toyota,http://www.kinseltoyota.com,2026-12-29T10:44:40+00:00,no_matching_links,,,,,http://www.kinseltoyota.com/,,,,2026-12-29T10:44:40+00:00
+19147,45160,Landers Dodge Chrysler Jeep Ram,http://www.landersdodgechryslerjeep.net,2026-12-29T10:44:40+00:00,robots_unavailable,,,,,,robots_unavailable: connection_refused,,,2026-12-29T10:44:40+00:00
+19167,60455,Lexus Escondido,http://www.lexusescondido.com,2026-12-29T10:44:40+00:00,no_matching_links,,,,,https://lexusescondido.com/,,,,2026-12-29T10:44:40+00:00

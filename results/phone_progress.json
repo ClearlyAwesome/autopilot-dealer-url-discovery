@@ -1,18 +1,18 @@
 {
   "directory_count": 97645,
-  "with_phone": 78181,
-  "missing_phone": 19464,
-  "added_this_run": 40,
+  "with_phone": 78196,
+  "missing_phone": 19449,
+  "added_this_run": 14,
   "web_attempted_this_run": 120,
   "status_counts": {
-    "robots_blocked": 17,
-    "published_unverified": 40,
-    "redirect_mismatch": 2,
-    "fetch_unavailable": 55,
     "missing_website": 1,
-    "not_found": 5
+    "robots_blocked": 39,
+    "not_found": 11,
+    "redirect_mismatch": 4,
+    "fetch_unavailable": 51,
+    "published_unverified": 14
   },
-  "next_web_candidates": 12317,
-  "checked_at_utc": "2026-12-28T20:25:49+00:00",
+  "next_web_candidates": 12196,
+  "checked_at_utc": "2026-12-29T03:05:03+00:00",
   "note": "Licensed directory and published website phone numbers are not dialability verified."
 }

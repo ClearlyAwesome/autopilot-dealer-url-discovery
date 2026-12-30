@@ -221254,3 +221254,10 @@ Sheet Row,Source ID,Dealership,Website,Checked At UTC,Status,New Inventory URL,U
 9512,5361,Glendale Mitsubishi-Ca,www.glendalemitsubishi.com,2026-12-29T23:47:16+00:00,no_matching_links,,,,,https://www.glendalemitsubishi.com/,,,,2026-12-29T23:47:16+00:00
 10321,37127,Colonial Toyota,http://www.colonialtoyotapa.com,2026-12-29T23:47:16+00:00,robots_unavailable,,,,,,robots_unavailable: connect_timeout,,,2026-12-29T23:47:16+00:00
 10664,3520,O'Brien Nissan,http://www.myobriennissan.com/,2026-12-29T23:47:16+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-29T23:47:16+00:00
+10927,10123,Toyota of McDonough,http://www.toyotaofmcdonough.com,2026-12-30T11:21:00+00:00,robots_unavailable,,,,,,robots_unavailable: tls_error,,,2026-12-30T11:21:00+00:00
+11169,409D03,Audi Chantilly,www.audichantilly.com,2026-12-30T11:21:00+00:00,robots_unavailable,,,,,,robots_http_500,,,2026-12-30T11:21:00+00:00
+11693,251557,Barber Acura,http://www.barberacura.com,2026-12-30T11:21:00+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T11:21:00+00:00
+12169,3565,Gene Messer Ford Lincoln,http://www.GeneMesserofAmarillolincoln.com,2026-12-30T11:21:00+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T11:21:00+00:00
+12281,j5794,Jaguar Louisville,www.jaguarlouisville.net,2026-12-30T11:21:00+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T11:21:00+00:00
+12669,8882,"Bowen's Garage, Inc.",http://www.bowensgarage.com,2026-12-30T11:21:00+00:00,robots_unavailable,,,,,,robots_unavailable: read_timeout,,,2026-12-30T11:21:00+00:00
+12791,37101,Sloane Scion of Glenside,http://www.sloanescionglenside.com,2026-12-30T11:21:00+00:00,robots_unavailable,,,,,,robots_unavailable: connection_refused,,,2026-12-30T11:21:00+00:00

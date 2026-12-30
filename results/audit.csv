@@ -221261,3 +221261,47 @@ Sheet Row,Source ID,Dealership,Website,Checked At UTC,Status,New Inventory URL,U
 12281,j5794,Jaguar Louisville,www.jaguarlouisville.net,2026-12-30T11:21:00+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T11:21:00+00:00
 12669,8882,"Bowen's Garage, Inc.",http://www.bowensgarage.com,2026-12-30T11:21:00+00:00,robots_unavailable,,,,,,robots_unavailable: read_timeout,,,2026-12-30T11:21:00+00:00
 12791,37101,Sloane Scion of Glenside,http://www.sloanescionglenside.com,2026-12-30T11:21:00+00:00,robots_unavailable,,,,,,robots_unavailable: connection_refused,,,2026-12-30T11:21:00+00:00
+7691,45636,State Line Chrysler Dodge Jeep Ram,http://www.statelinechryslerdodgeramjeep.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T23:05:32+00:00
+7743,2483,Stowe Ford Inc,http://www.stoweford.com,2026-12-30T23:05:41+00:00,no_matching_links,,,,,http://www.stoweford.com/,,,,2026-12-30T23:05:41+00:00
+7894,72499,Infiniti Of Riverside,http://www.infinitiofriverside.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T23:05:32+00:00
+12904,5074,Griffin Nissan,http://www.griffinnissan.com/,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:32+00:00
+12920,PA074,Battlefield Kia,http://www.battlefieldkia.com/,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T23:05:32+00:00
+12932,36722,BMW of Florence,http://www.bmwofflorence.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:32+00:00
+12965,VT001,"Berlin City Kia, Burlington",http://www.berlincitykiavt.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:32+00:00
+12995,20721,Peake BMW,http://www.peakebmw.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:32+00:00
+13048,72060,Gregory Infiniti,http://gregoryinfiniti.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:32+00:00
+13073,68745,Jeff Wyler Chrysler Jeep Dodge Truck - Fort Thomas,http://www.jeffwylerfortthomas.net,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:32+00:00
+13145,66999,Ed Voyles Chrysler Jeep Dodge,http://www.edvoyleschryslerjeep.net,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:32+00:00
+13168,63906,Lexus of Greenville,http://www.lexusofgreenville.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:32+00:00
+13210,5958,"Gilbert & Baugh Ford, Inc.",http://www.gilbertbakerford.net,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T23:05:32+00:00
+13385,60906,Lexus of Orlando,http://www.lexusoforlando.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:32+00:00
+13389,NY130,Hyundai Of Long Island City,www.longislandcityhyundai.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_unavailable: tls_error,,,2026-12-30T23:05:32+00:00
+13558,26869,Victory Chrysler Dodge Jeep Ram,http://www.victorychryslerdodgejeepram.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:32+00:00
+13653,16003,Morris Motors,http://www.morrisnissan.com/,2026-12-30T23:05:32+00:00,no_matching_links,,,,,https://morrisnissan.com/,,,,2026-12-30T23:05:32+00:00
+13948,7532,Dublin Ford Lincoln,http://www.dublinlincoln.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T23:05:32+00:00
+14396,3493,"Union Auto, Inc.",http://www.unionautoford.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_unavailable: read_timeout,,,2026-12-30T23:05:32+00:00
+14578,70059,Dreyer & Reinbold Infiniti,http://www.infinitinorth.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:32+00:00
+14622,70559,Infiniti Of Akron,http://www.infinitiofakron.com,2026-12-30T23:05:32+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:32+00:00
+14652,5403,Riverside Mitsubishi-Ca,www.riversidemitsubishi.com,2026-12-30T23:05:37+00:00,robots_unavailable,,,,,,robots_unavailable: tls_error,,,2026-12-30T23:05:37+00:00
+14659,36032,Ron Marhofer Mitsubishi,www.akronmitsubishi.com,2026-12-30T23:05:37+00:00,robots_unavailable,,,,,,robots_unavailable: tls_error,,,2026-12-30T23:05:37+00:00
+14827,115986,"Mike Swaney Buick-Gmc, Inc.",http://www.mikeswaney.com,2026-12-30T23:05:37+00:00,no_matching_links,,,,,http://www.mikeswaney.com/,,,,2026-12-30T23:05:37+00:00
+15037,24083,Kirksville Toyota,http://www.kirksvilletoyota.com,2026-12-30T23:05:37+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:37+00:00
+15234,64202,Lexus of Austin,http://www.lexusofaustin.com,2026-12-30T23:05:37+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:37+00:00
+15258,17074,Toyota of Bastrop,http://www.toyotaofbastrop.com,2026-12-30T23:05:37+00:00,robots_blocked,,,,,,robots disallow,,,2026-12-30T23:05:37+00:00
+15315,268844,Shamaley Buick Gmc,http://www.shamaleygm.com,2026-12-30T23:05:37+00:00,homepage_error,,,,,,HTTP 444,,,2026-12-30T23:05:37+00:00
+15339,63404,Classic Lexus,http://www.classiclexus.com,2026-12-30T23:05:37+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:37+00:00
+15376,798,Nevada FLM Auto Mall,http://www.nevadafordautomall.com,2026-12-30T23:05:37+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T23:05:37+00:00
+15400,64053,Adirondack Auto Service,http://www.adirondackautoserv.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
+15583,37077,Performance Motors Toyota,http://www.performancetoyotapa.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
+15658,119260,Van Buren Buick Gmc,http://www.vanburenauto.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
+15664,63930,Hilton Head Lexus,http://www.hiltonheadlexus.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
+15678,35071,Jackie Cooper MINI,www.jackiecoopermini.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
+15815,68183,Lakeshore Chrysler Dodge Jeep,http://www.lakeshorechryslerdodgejeep.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
+15972,226837,John Roberts Motor Works Company,http://www.johnrobertsmotorworks.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_unavailable: read_timeout,,,2026-12-30T23:05:38+00:00
+16019,63431,Germain Lexus of Easton,http://www.lexusofeaston.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
+16065,28006,Leith Mitsubishi-Raleigh Nc,www.leithmitsubishi.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T23:05:38+00:00
+16258,3773,Nissan Of Elk Grove,http://nissanofelkgrove.com/,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
+16410,3733,Legacy Nissan Of London,http://www.legacynissan.com/,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
+16432,35298,MINI of Des Moines,www.miniofdesmoines.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
+16454,2428,O'Neil Nissan,http://www.oneilnissan.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
+16743,4721,"Courtesy Ford Lincoln, Inc.",http://www.courtesylincolnofDanville.com,2026-12-30T23:05:41+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T23:05:41+00:00

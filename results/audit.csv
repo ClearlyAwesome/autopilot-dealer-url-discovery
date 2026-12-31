@@ -221305,3 +221305,8 @@ Sheet Row,Source ID,Dealership,Website,Checked At UTC,Status,New Inventory URL,U
 16432,35298,MINI of Des Moines,www.miniofdesmoines.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
 16454,2428,O'Neil Nissan,http://www.oneilnissan.com,2026-12-30T23:05:38+00:00,robots_unavailable,,,,,,robots_http_502,,,2026-12-30T23:05:38+00:00
 16743,4721,"Courtesy Ford Lincoln, Inc.",http://www.courtesylincolnofDanville.com,2026-12-30T23:05:41+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-30T23:05:41+00:00
+16912,116594,Oakley Chevrolet Buick,http://www.oakleychevroletbuick.com,2026-12-31T06:00:07+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-31T06:00:07+00:00
+17323,6422,Butch Oustalet Ford,http://www.butchoustaletford.com,2026-12-31T06:00:07+00:00,homepage_error,,,,,,HTTP 410,,,2026-12-31T06:00:07+00:00
+18199,j5635,"Kempthorn Motors, Inc.",www.kempthornmotorsjaguar.com,2026-12-31T06:00:07+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-31T06:00:07+00:00
+18494,9641,Moore Motor Sales,http://www.MooreLincolnMotorSales.com,2026-12-31T06:00:07+00:00,robots_unavailable,,,,,,robots_unavailable: dns_failure,,,2026-12-31T06:00:07+00:00
+18591,7436,Butler County Ford,http://www.butlercountyford.net,2026-12-31T06:00:07+00:00,robots_unavailable,,,,,,robots_unavailable: connection_failure,,,2026-12-31T06:00:07+00:00

@@ -1,0 +1,33 @@
+{
+  "asOf": "2026-12-12",
+  "notice": "Historical observations, not a live unique catalog. Counts must not be interpreted as production inventory.",
+  "sources": [
+    {
+      "id": "autosxchange",
+      "reported": 430402,
+      "previewRows": 50,
+      "validVinObservations": 0,
+      "fullFeed": "gated",
+      "documentation": "https://autos-xchange.com/api/docs",
+      "nextAction": "request licensed evaluation feed and VIN/photo rights"
+    },
+    {
+      "id": "previously-evaluated",
+      "reported": 78101,
+      "validVinObservations": 3262,
+      "observationsWithPhotoUrls": 2126,
+      "photoUrlAssociations": 30362,
+      "globalUniqueVins": null,
+      "nextAction": "obtain scoped catalog access and deduplicate actual records"
+    },
+    {
+      "id": "carhandshake",
+      "reported": null,
+      "validVinObservations": null,
+      "commercialScope": "unconfirmed",
+      "documentation": "https://carhandshake.com/terms",
+      "nextAction": "request buyer-agent evaluation and test dealership"
+    }
+  ],
+  "productionEligibleConfirmed": 0
+}

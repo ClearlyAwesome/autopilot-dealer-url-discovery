@@ -1,0 +1,26 @@
+name: Independent network expansion
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/inventory-independent-expansion.yml']
+permissions:
+  contents: read
+jobs:
+  independent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python inventory-engine/collector/independent-network-evaluation.py
+  readiness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python inventory-engine/collector/expansion-readiness.py
+  geography:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node inventory-engine/collector/directory-geography.mjs

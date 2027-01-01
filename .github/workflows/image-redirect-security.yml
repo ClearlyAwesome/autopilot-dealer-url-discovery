@@ -1,0 +1,19 @@
+name: Image redirect security checks
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths:
+      - '.github/workflows/image-redirect-security.yml'
+      - 'inventory-engine/collector/safe_image_redirect.py'
+      - 'inventory-engine/collector/test_safe_image_redirect.py'
+permissions:
+  contents: read
+jobs:
+  security:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s inventory-engine/collector -p test_safe_image_redirect.py

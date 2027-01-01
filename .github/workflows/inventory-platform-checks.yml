@@ -1,0 +1,16 @@
+name: Open source inventory platform checks
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/inventory-platform-checks.yml','inventory-engine/collector/platform_fingerprint.py']
+permissions:
+  contents: read
+jobs:
+  platform:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python inventory-engine/collector/platform_fingerprint.py
+      - run: node inventory-engine/collector/api-adapter.test.mjs
+      - run: python inventory-engine/collector/expansion-readiness.py

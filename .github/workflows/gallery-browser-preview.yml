@@ -1,0 +1,19 @@
+name: Toyota gallery mobile browser verification
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/gallery-browser-preview.yml']
+permissions:
+  contents: read
+jobs:
+  mobile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python -u inventory-engine/collector/gallery_browser_test.py

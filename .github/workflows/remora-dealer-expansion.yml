@@ -1,0 +1,15 @@
+name: New Remora dealer expansion
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/remora-dealer-expansion.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      # Second wave: untested domains only
+      - run: python inventory-engine/collector/remora-expansion.py

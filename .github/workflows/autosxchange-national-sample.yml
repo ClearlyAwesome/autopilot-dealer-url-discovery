@@ -1,0 +1,59 @@
+name: AutosXchange remaining 33 states photo pilot
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/autosxchange-national-sample.yml']
+permissions:
+  contents: read
+concurrency:
+  group: autosxchange-national-sample
+  cancel-in-progress: false
+jobs:
+  market:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - {market: Birmingham-AL, zip: '35203', make: Toyota, model: RAV4}
+          - {market: Anchorage-AK, zip: '99501', make: Honda, model: CR-V}
+          - {market: Little-Rock-AR, zip: '72201', make: Ford, model: F-150}
+          - {market: Bridgeport-CT, zip: '06604', make: Toyota, model: Camry}
+          - {market: Wilmington-DE, zip: '19801', make: Toyota, model: RAV4}
+          - {market: Honolulu-HI, zip: '96813', make: Honda, model: CR-V}
+          - {market: Indianapolis-IN, zip: '46204', make: Ford, model: F-150}
+          - {market: Des-Moines-IA, zip: '50309', make: Toyota, model: Camry}
+          - {market: Wichita-KS, zip: '67202', make: Toyota, model: RAV4}
+          - {market: Louisville-KY, zip: '40202', make: Honda, model: CR-V}
+          - {market: New-Orleans-LA, zip: '70112', make: Ford, model: F-150}
+          - {market: Portland-ME, zip: '04101', make: Toyota, model: Camry}
+          - {market: Baltimore-MD, zip: '21201', make: Toyota, model: RAV4}
+          - {market: Minneapolis-MN, zip: '55401', make: Honda, model: CR-V}
+          - {market: Jackson-MS, zip: '39201', make: Ford, model: F-150}
+          - {market: Kansas-City-MO, zip: '64106', make: Toyota, model: Camry}
+          - {market: Billings-MT, zip: '59101', make: Toyota, model: RAV4}
+          - {market: Omaha-NE, zip: '68102', make: Honda, model: CR-V}
+          - {market: Manchester-NH, zip: '03101', make: Ford, model: F-150}
+          - {market: Newark-NJ, zip: '07102', make: Toyota, model: Camry}
+          - {market: Fargo-ND, zip: '58102', make: Toyota, model: RAV4}
+          - {market: Columbus-OH, zip: '43215', make: Honda, model: CR-V}
+          - {market: Oklahoma-City-OK, zip: '73102', make: Ford, model: F-150}
+          - {market: Philadelphia-PA, zip: '19103', make: Toyota, model: Camry}
+          - {market: Providence-RI, zip: '02903', make: Toyota, model: RAV4}
+          - {market: Charleston-SC, zip: '29401', make: Honda, model: CR-V}
+          - {market: Sioux-Falls-SD, zip: '57104', make: Ford, model: F-150}
+          - {market: Nashville-TN, zip: '37219', make: Toyota, model: Camry}
+          - {market: Burlington-VT, zip: '05401', make: Toyota, model: RAV4}
+          - {market: Richmond-VA, zip: '23219', make: Honda, model: CR-V}
+          - {market: Charleston-WV, zip: '25301', make: Ford, model: F-150}
+          - {market: Milwaukee-WI, zip: '53202', make: Toyota, model: Camry}
+          - {market: Cheyenne-WY, zip: '82001', make: Toyota, model: RAV4}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==12.1.1
+      - run: python -u inventory-engine/collector/autosxchange_market_quality.py "${{ matrix.market }}" "${{ matrix.zip }}" "${{ matrix.make }}" "${{ matrix.model }}"

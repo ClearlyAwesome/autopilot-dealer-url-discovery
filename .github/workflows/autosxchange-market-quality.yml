@@ -1,0 +1,36 @@
+name: AutosXchange multi-state photo quality pilot
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths:
+      - '.github/workflows/autosxchange-market-quality.yml'
+      - 'inventory-engine/collector/autosxchange_market_quality.py'
+      - 'inventory-engine/collector/catalog-evaluation.py'
+      - 'inventory-engine/collector/autosxchange_mcp.py'
+permissions:
+  contents: read
+jobs:
+  market:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - {market: Las-Vegas-NV, zip: '89146', make: Toyota, model: RAV4}
+          - {market: Albuquerque-NM, zip: '87102', make: Ford, model: F-150}
+          - {market: Atlanta-GA, zip: '30303', make: Toyota, model: Camry}
+          - {market: Phoenix-AZ, zip: '85004', make: Toyota, model: RAV4}
+          - {market: Los-Angeles-CA, zip: '90001', make: Honda, model: CR-V}
+          - {market: Miami-FL, zip: '33101', make: Honda, model: Civic}
+          - {market: New-York-NY, zip: '10001', make: Toyota, model: Camry}
+          - {market: Chicago-IL, zip: '60601', make: Ford, model: F-150}
+          - {market: Seattle-WA, zip: '98101', make: Subaru, model: Outback}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==12.1.1
+      - run: python -u inventory-engine/collector/autosxchange_market_quality.py "${{ matrix.market }}" "${{ matrix.zip }}" "${{ matrix.make }}" "${{ matrix.model }}"

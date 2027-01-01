@@ -1,0 +1,43 @@
+name: Inventory layered adapter development
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/inventory-eight-layers.yml','inventory-engine/collector/platform_adapter.py']
+permissions:
+  contents: read
+jobs:
+  adapter:
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [dealercom, dealeron, dealerinspire]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r inventory-engine/collector/requirements.txt
+      - run: python inventory-engine/collector/platform_adapter.py ${{ matrix.platform }}
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -r inventory-engine/collector/requirements.txt
+      - run: python -m unittest discover -s inventory-engine/collector -p 'test_*.py'
+      - run: node inventory-engine/normalize.test.mjs
+      - run: node inventory-engine/collector/api-adapter.test.mjs
+  geography:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node inventory-engine/collector/directory-geography.mjs
+  readiness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python inventory-engine/collector/expansion-readiness.py

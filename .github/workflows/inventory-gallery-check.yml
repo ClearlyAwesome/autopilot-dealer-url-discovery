@@ -1,0 +1,11 @@
+name: Inventory gallery checks
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gallery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node inventory-engine/gallery.test.mjs

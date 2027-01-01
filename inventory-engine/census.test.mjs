@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {parseCSV,urlInfo,census} from './census.mjs';
+assert.deepEqual(parseCSV('a,b\r\n"x,y","a""b"\r\n'),[{a:'x,y',b:'a"b'}]);
+assert.equal(urlInfo('https://a.example/used/2026-jeep','https://a.example','used').bucket,'likely_vehicle_detail');
+assert.equal(urlInfo('https://a.example/searchused.aspx','https://a.example','used').bucket,'category_candidate');
+assert.equal(urlInfo('https://b.example/used','https://a.example','used').bucket,'invalid_or_cross_host');
+assert.equal(urlInfo('https://a.example/searchused.aspx?vin=123','https://a.example','used').bucket,'likely_vehicle_detail');
+const rows=[{'Source ID':'1',Website:'https://a.example','Used Inventory URL':'https://a.example/searchused.aspx'},{'Source ID':'1',Website:'https://a.example','Used Inventory URL':'https://a.example/searchused.aspx'}];
+const result=census(rows);
+assert.equal(result.summary.rawUrls,2);
+assert.equal(result.summary.duplicateIdRows,1);
+assert.equal(result.summary.distinctCandidateUrls,1);
+assert.equal(result.cohort.length,1);
+assert.equal(result.cohort[0].access,'unknown');
+console.log('PASS census assertions');

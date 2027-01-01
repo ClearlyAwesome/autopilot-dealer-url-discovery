@@ -1,0 +1,31 @@
+name: AutosXchange regional expansion photo pilot
+on:
+  push:
+    branches: [inventory-engine-pilot]
+    paths: ['.github/workflows/autosxchange-regional-expansion.yml']
+permissions:
+  contents: read
+jobs:
+  market:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - {market: Denver-CO, zip: '80202', make: Subaru, model: Outback}
+          - {market: Portland-OR, zip: '97201', make: Honda, model: CR-V}
+          - {market: Boise-ID, zip: '83702', make: Toyota, model: RAV4}
+          - {market: Albuquerque-NM, zip: '87102', make: Ford, model: F-150}
+          - {market: Atlanta-GA, zip: '30303', make: Toyota, model: Camry}
+          - {market: Charlotte-NC, zip: '28202', make: Honda, model: Civic}
+          - {market: Boston-MA, zip: '02108', make: Toyota, model: RAV4}
+          - {market: Detroit-MI, zip: '48226', make: Ford, model: F-150}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==12.1.1
+      - run: python -u inventory-engine/collector/autosxchange_market_quality.py "${{ matrix.market }}" "${{ matrix.zip }}" "${{ matrix.make }}" "${{ matrix.model }}"

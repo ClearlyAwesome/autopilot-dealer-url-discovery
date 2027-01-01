@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {ingestDealerCSV} from './dealer-csv.mjs';
+const url='https://example.invalid/feed.csv',now='2026-12-11T00:00:00Z';
+const registry=[{sourceId:'test',dealerId:'test',kind:'dealer_feed',status:'approved',evidenceRef:'synthetic fixture',approvedBy:'test',consumerDisplay:true,photoDisplay:true,automatedCollection:true,urls:[url],expiresAt:'2027-01-01T00:00:00Z'}];
+const request={sourceId:'test',url,observedAt:now,currency:'USD',mileageUnit:'mi'};
+const mapping={vin:'VIN',condition:'Condition',price:'Price',status:'Status',photos:'Photos'};
+const csv='VIN,Condition,Price,Status,Photos\n1M8GDM9AXKP042788,used,21000,available,https://example.invalid/photo.jpg\n';
+const result=ingestDealerCSV(registry,request,csv,mapping);
+assert.equal(result.records.length,1);
+assert.equal(result.records[0].condition,'used');
+assert.deepEqual(result.records[0].photoUrls,['https://example.invalid/photo.jpg']);
+assert.equal(result.completeSnapshot,false);
+assert.throws(()=>ingestDealerCSV([],request,csv,mapping));
+assert.throws(()=>ingestDealerCSV(registry,request,'Other\n1\n',mapping));
+assert.equal(ingestDealerCSV(registry,request,'VIN,Condition,Price,Status,Photos\n',mapping).status,'unexplained_zero');
+console.log('PASS authorized dealer CSV adapter');
